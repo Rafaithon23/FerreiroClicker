@@ -1,0 +1,48 @@
+FERREIRO CLICKER — APRESENTAÇÃO DE 5 MINUTOS
+
+0:00–0:35 | Rafael — pitch
+"E se a oficina que você melhora também precisasse ser defendida? Ferreiro Clicker combina a satisfação de evoluir uma produção com encontros de defesa que podem ser jogados em dupla, no mesmo computador. Cada melhoria ajuda a preparar a oficina para o próximo desafio."
+
+0:35–1:15 | Luiz — escolhas de design
+Mostre o clicker: pegar martelo, golpear e gastar resistência. Explique o equilíbrio entre ação manual e produção automática. Mostre a loja. Fale da ambientação medieval e das quatro cores por onda na arena, usadas para diferenciar as etapas.
+
+1:15–2:00 | Yuri — arquitetura
+Mostre MainMenu, SampleScene e ForgeDefense no projeto. Explique que GameManager cuida da economia, LocalHordeFlow transporta o resultado e ForgeSimulation calcula o combate separadamente da apresentação. O modo atual é local: não apresentem salas online como funcionalidade pronta.
+
+2:00–4:20 | Gameplay da versão final
+Execute a build, pegue o martelo, mostre ouro e resistência, compre uma melhoria e avance até a defesa. Prepare antes um progresso legítimo próximo de um marco para não gastar a gravação clicando. Mostre P1 e P2, entrada com Start/F2, movimento independente, martelada e dash. Se houver tempo, demonstre vitória e escolha de bônus; não prometa mostrar uma partida inteira dentro desse intervalo.
+
+4:20–5:00 | Fechamento
+Mostre o link público e o GitHub. Explique que foram executados testes de economia, salvamento, combate e fluxo local, e cite os limites da validação. Finalize convidando a testar o jogo. Cronometrem e ensaiem: o arquivo precisa ter cinco minutos; este roteiro não é uma gravação.
+
+Q&A — RESPOSTAS PARA ESTUDAR
+- Por que separar simulação e visual? Para testar as regras de combate sem depender de câmera, sprites ou interface.
+- Como evitam recompensa duplicada? O resultado do encontro é guardado e consumido uma única vez; há testes específicos.
+- Como o parceiro entra? Start em controle disponível ou F2 no teclado durante a defesa local.
+- Onde fica o save? Preferências locais do Unity; testes usam perfis próprios para não alterar o progresso normal.
+- O que acontece ao sair da defesa? O fluxo trata como derrota e aplica o resultado ao retornar ao clicker.
+- Por que há código de rede? É legado de uma etapa anterior; o modo entregue usa coop local.
+- Dá para garantir zero bugs? Não. Os testes cobrem caminhos e condições definidos, com evidências e limitações registradas.
+
+TEXTO PARA A PÁGINA ITCH.IO
+Título: Ferreiro Clicker
+Resumo: Evolua sua oficina medieval e proteja a forja em batalhas solo ou cooperativas locais.
+Descrição: Pegue o martelo, transforme golpes em ouro e invista em melhorias. Ao alcançar marcos de progresso, defenda a forja em cinco ondas de inimigos. Jogue sozinho ou chame um amigo para entrar na mesma máquina. As ondas usam paletas de quatro cores e personagens com ataques de martelo e dash.
+Plataforma do pacote: Windows. Não anunciar versão Web, Linux ou macOS sem compilação e teste próprios.
+Instalação: baixe e extraia todo o ZIP; execute FerreiroClicker.exe sem separar os arquivos acompanhantes.
+Controles: mouse no clicker. Defesa P1: WASD, Espaço/clique, Shift, E. P2: F2 para entrar, setas, Enter, Shift direito e Ctrl direito. Controle: Start para entrar; analógico esquerdo para mover; botões inferior/direito/esquerdo para atacar/dash/reanimar.
+Autores: Rafael Bernardes Mota, Luiz Felipe de Faria e Yuri Ogrizio Medeiros.
+
+PUBLICAÇÃO E ENTREGA
+1. Entrar na conta Itch.io e criar um projeto para download, plataforma Windows.
+2. Usar o título e texto acima, enviar o ZIP completo e imagens atuais da gameplay.
+3. Marcar acesso público, salvar e abrir o endereço em uma sessão sem login para conferir o download.
+4. Inserir o link público na entrega e na documentação; conferir também acesso público ao GitHub.
+5. Gravar a apresentação de cinco minutos. Não apresentar este roteiro como vídeo pronto.
+6. Até 04/12/2026, enviar Documentacao_FerreiroClicker.pdf, link GitHub e link público de hospedagem; incluir o vídeo conforme o canal combinado com o professor.
+
+PENDÊNCIAS REAIS
+- Página pública ainda não criada/verificada.
+- Vídeo ainda precisa ser gravado pelos integrantes.
+- Alterações locais do projeto precisam ser versionadas e enviadas ao GitHub; o histórico existente não prova que a versão atual já foi enviada.
+- Conferir créditos/licenças de sprites e áudio antes de publicar; este material não faz uma auditoria jurídica dos assets.

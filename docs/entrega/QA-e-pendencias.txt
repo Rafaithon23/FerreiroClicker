@@ -1,0 +1,33 @@
+QA — 03/12/2026
+
+Versão avaliada: cópia atual de Assets, Packages e ProjectSettings do FerreiroClicker, sem substituir seus visuais. Unity 6000.5.9f1, Windows, 1280x720. Progresso normal preservado com perfis isolados.
+
+RESULTADOS
+- Compilação Development Windows: sucesso.
+- 16 verificações de regressão de economia/save: passaram (save inválido, valores não finitos, limites, compras, persistência e formatação).
+- 14 verificações de lógica local: passaram.
+- Testes de simulação, combate, direção, dash, reanimação e serialização: passaram. Não somados como casos individuais sem contador confiável.
+- 13 verificações no executável do ciclo local: passaram. Incluem entrada Start, dois movimentos independentes, reconexão, vitória, recompensa única, segundo encontro e derrota ao sair.
+- 9 verificações no executável do clicker: passaram. Incluem menu, cena, loja, produção, compra, bloqueio modal e salvamento.
+- Capturas do clicker e loja produzidas nesta rodada.
+- ZIP para distribuição: 227 arquivos, CRC íntegro; extraído em pasta nova e testado em 1600x900. O fluxo local passou novamente em 13 verificações. Esse resultado repete casos anteriores em outro contexto; não representa 13 casos inéditos.
+
+ACHADOS
+1. O teste ReviewGameSmoke estava desatualizado: exigia botão COOP no menu e hordas antigas. O cenário foi atualizado para o fluxo atual; o teste local cobre o ciclo substituto.
+2. Faltava README principal com instruções e imagens. Preparado e adicionado.
+3. Há documentação legada do modo online, e muitas alterações locais ainda não estão no último commit. Antes de apresentar, usar a documentação atual de coop local e enviar a versão correta ao GitHub.
+4. Hospedagem pública ausente. É um entregável obrigatório e continua pendente até publicar e testar o download sem login.
+
+LIMITES
+Não foi feito teste físico com dois controles reais, matriz de outros computadores/GPUs, ensaio prolongado de várias horas, teste de todos os níveis de campanha via gameplay humano, medição formal de FPS/latência, auditoria de licenças de assets, nem publicação pública verificada. As entradas de controle do teste são dispositivos simulados. O teste do golpe chama a regra diretamente; não comprova sozinho a precisão de todos os pixels do cursor.
+Não declarar que todo bug possível foi eliminado. Não foram alteradas sprites ou regras de gameplay nesta rodada.
+
+EVIDÊNCIAS
+Pasta irmã qa-dec03: build-final.log, clicker.log, local.log, local-result.txt e clicker/passed.txt. Backup do teste anterior em qa-dec03/backup.
+
+CRITÉRIOS DO PROFESSOR
+PDF (2,0): preparado com capa, integrantes, data, GDD, controles, tecnologias e conclusão.
+GitHub (2,5): repositório informado; README e screenshots preparados localmente. Push e clone externo da versão atual ainda precisam ser verificados.
+Hospedagem (3,5): pacote preparado; página pública não concluída.
+Apresentação (2,0): roteiro de 5 minutos e perguntas técnicas preparados; vídeo precisa ser gravado pelo grupo.
+Prazo: sexta-feira, 04/12/2026. Percentual de multa do enunciado não está preenchido; confirmar com o professor se necessário.

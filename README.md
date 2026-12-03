@@ -1,0 +1,71 @@
+# Ferreiro Clicker
+
+Jogo 2D de oficina medieval: golpeie a bigorna, melhore a produção e defenda a forja em encontros solo ou cooperativos locais para dois jogadores.
+
+![Clicker](docs/screenshots/clicker.png)
+![Loja](docs/screenshots/loja.png)
+
+## Executar
+
+Windows: extraia **todo** o ZIP da versão e abra `FerreiroClicker.exe`. Mantenha a pasta `FerreiroClicker_Data`, as DLLs e os demais arquivos ao lado do executável. Internet não é necessária para jogar o modo local.
+
+## Abrir e compilar o código
+
+Requisitos: Unity Hub, **Unity 6000.5.9f1**, módulo Windows Build Support, Git e Git LFS.
+
+```sh
+git lfs install
+git clone https://github.com/Rafaithon23/FerreiroClicker.git
+cd FerreiroClicker
+git lfs pull
+```
+
+Adicione a pasta no Unity Hub e abra com a versão indicada. Aguarde a importação dos pacotes. Abra `Assets/Scenes/MainMenu.unity` e pressione Play. Para gerar uma versão Windows, use File > Build Profiles, selecione Windows e inclua MainMenu, SampleScene e ForgeDefense, com MainMenu primeiro. O método de editor `ForgeSetup.Build` também automatiza a geração em `Builds/ForgeDefense`.
+
+## Como jogar
+
+No clicker, pegue o martelo no suporte e clique na bigorna. Golpes rendem ouro e consomem resistência, que se recupera. Devolva o martelo para abrir a loja e adquirir melhorias. Marcos de ouro iniciam a Defesa da Forja automaticamente. Vença as cinco ondas, proteja a forja e escolha uma recompensa ao retornar.
+
+| Ação | Jogador 1 | Jogador 2 no teclado |
+|---|---|---|
+| Entrar na defesa | Automático | F2 |
+| Mover | WASD | Setas |
+| Atacar | Espaço ou clique esquerdo | Enter |
+| Dash | Shift esquerdo ou clique direito | Shift direito |
+| Reanimar | E | Ctrl direito |
+
+No controle, Start permite entrar como segundo jogador; analógico esquerdo/direcional move, botão inferior ataca, botão direito faz dash e botão esquerdo reanima. A tela de ajuda da defesa mostra os controles. O coop é local, na mesma máquina, sem salas online.
+
+## Estrutura
+
+- `Assets/Scripts`: economia, interface, progressão e entrada.
+- `Assets/Scripts/ForgeDefense`: simulação e apresentação da defesa local; arquivos legados de rede permanecem no código.
+- `Assets/Scenes`: menu, clicker e arena.
+- `Assets/Resources`, `Assets/Sprites`: arte e recursos.
+- `Assets/Editor`: ferramentas de montagem e testes de regressão.
+- `Packages`: dependências versionadas; `ProjectSettings`: configuração do Unity.
+
+Tecnologias: C#, Unity, URP 2D, Input System e uGUI. Os pacotes de rede presentes no projeto pertencem a uma implementação anterior; o fluxo atual de coop funciona localmente.
+
+## Testes
+
+Em uma cópia do projeto e fora do Play, execute os métodos de editor `ReviewRegressionTests.Run`, `ForgeSetup.SmokeTests`, `ForgeGameplayTests.Run` e `LocalHordeTests.Run`. O último também gera uma compilação. Não confundir os testes antigos do modo online com os requisitos do coop local.
+
+Os testes de executável exigem uma Development Build e `-reviewProfile NOME` para isolar os dados. Exemplo: `FerreiroClicker.exe -reviewProfile qa-local -localHordeSmoke resultado.txt -logFile qa.log`.
+
+Não versione `Library`, `Temp`, `Logs` ou `Builds`. Não substitua os arquivos `.meta`: eles preservam referências entre cenas e assets. A configuração de Git LFS é necessária para recuperar as imagens completas.
+
+## Autores
+
+Rafael Bernardes Mota, Luiz Felipe de Faria e Yuri Ogrizio Medeiros.
+
+Projeto acadêmico. A página pública de download será informada após a publicação. Consulte os créditos e licenças dos recursos antes de redistribuí-los separadamente.
+
+## Documentação da entrega
+
+- [PDF do jogo](docs/entrega/Documentacao_FerreiroClicker.pdf)
+- [Roteiro de apresentação](docs/entrega/Apresentacao-e-publicacao.txt)
+- [Resultados de QA e limites](docs/entrega/QA-e-pendencias.txt)
+
+A pasta docs/historico registra etapas anteriores e decisões antigas, incluindo o modo online substituído pelo coop local. Para jogar a versão atual, use as instruções deste README.
+
