@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 1ccae8d49215f824bbcfc0b840314652
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3273319798971259161
+    second: BlacksmithWalk_0
+  - first:
+      213: -6069471033382496697
+    second: BlacksmithWalk_1
+  - first:
+      213: 292084668180060004
+    second: BlacksmithWalk_2
+  - first:
+      213: -4518279997522555304
+    second: BlacksmithWalk_3
+  - first:
+      213: -2900434293835588732
+    second: BlacksmithWalk_4
+  - first:
+      213: -4605939043612854512
+    second: BlacksmithWalk_5
+  - first:
+      213: -6038962814035239821
+    second: BlacksmithWalk_6
+  - first:
+      213: 8357733795437801863
+    second: BlacksmithWalk_7
+  - first:
+      213: 2482878918343963073
+    second: BlacksmithWalk_8
+  - first:
+      213: 5614877670956494395
+    second: BlacksmithWalk_9
+  - first:
+      213: 5525524703945043547
+    second: BlacksmithWalk_10
+  - first:
+      213: 85577176488888761
+    second: BlacksmithWalk_11
+  - first:
+      213: 1152691915042412887
+    second: BlacksmithWalk_12
+  - first:
+      213: -8392823310229907639
+    second: BlacksmithWalk_13
+  - first:
+      213: 5020402990960181116
+    second: BlacksmithWalk_14
+  - first:
+      213: 2128465480444359443
+    second: BlacksmithWalk_15
+  - first:
+      213: -8732259683739473432
+    second: BlacksmithWalk_16
+  - first:
+      213: -7874833495073221580
+    second: BlacksmithWalk_17
+  - first:
+      213: -8818764132449616920
+    second: BlacksmithWalk_18
+  - first:
+      213: -4767335436594929297
+    second: BlacksmithWalk_19
+  - first:
+      213: 2874673811671552090
+    second: BlacksmithWalk_20
+  - first:
+      213: 8087499467580369334
+    second: BlacksmithWalk_21
+  - first:
+      213: -4796032948859071224
+    second: BlacksmithWalk_22
+  - first:
+      213: -1102656768482211053
+    second: BlacksmithWalk_23
+  - first:
+      213: 483049356791823607
+    second: BlacksmithWalk_24
+  - first:
+      213: 4408370092057554724
+    second: BlacksmithWalk_25
+  - first:
+      213: -6975391226829153435
+    second: BlacksmithWalk_26
+  - first:
+      213: 2325101946258428955
+    second: BlacksmithWalk_27
+  - first:
+      213: -6387475067195047821
+    second: BlacksmithWalk_28
+  - first:
+      213: -3493531568533027833
+    second: BlacksmithWalk_29
+  - first:
+      213: -7144533742222919728
+    second: BlacksmithWalk_30
+  - first:
+      213: -7739862807351937792
+    second: BlacksmithWalk_31
+  - first:
+      213: -8585432625946722910
+    second: BlacksmithWalk_32
+  - first:
+      213: -1993641213636228912
+    second: BlacksmithWalk_33
+  - first:
+      213: 4870462727605688045
+    second: BlacksmithWalk_34
+  - first:
+      213: 3392332309095365545
+    second: BlacksmithWalk_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlacksmithWalk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 620
+        width: 174
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6a0125cf4d292d0800000000000000
+      internalID: -3273319798971259161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1090
+        width: 137
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74696b8a048e4cba0800000000000000
+      internalID: -6069471033382496697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_2
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 928
+        width: 160
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467d53b4571bd0400800000000000000
+      internalID: 292084668180060004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_3
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 927
+        width: 155
+        height: 313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e4ae7f748db41c0800000000000000
+      internalID: -4518279997522555304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_4
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 621
+        width: 154
+        height: 616
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b919d70669fb7d0800000000000000
+      internalID: -2900434293835588732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_5
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 927
+        width: 140
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0177a58d7da6410c0800000000000000
+      internalID: -4605939043612854512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_6
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 928
+        width: 135
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cd2a1015b413ca0800000000000000
+      internalID: -6038962814035239821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_7
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1088
+        width: 124
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781f8541b92acf370800000000000000
+      internalID: 8357733795437801863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_8
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 622
+        width: 158
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1b23ca835f47220800000000000000
+      internalID: 2482878918343963073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_9
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1084
+        width: 141
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e62aa2e7d0ced40800000000000000
+      internalID: 5614877670956494395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_10
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1054
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e2a48517b9eac40800000000000000
+      internalID: 5525524703945043547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_11
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 614
+        width: 133
+        height: 467
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b940851df7003100800000000000000
+      internalID: 85577176488888761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_12
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 767
+        width: 135
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7595193803f2fff00800000000000000
+      internalID: 1152691915042412887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_13
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 623
+        width: 123
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947d02b9aa3b68b80800000000000000
+      internalID: -8392823310229907639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_14
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 616
+        width: 146
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f7d79cbed0ca540800000000000000
+      internalID: 5020402990960181116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_15
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 616
+        width: 152
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313319ec314d98d10800000000000000
+      internalID: 2128465480444359443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_16
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 788
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e96e384518c0d680800000000000000
+      internalID: -8732259683739473432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_17
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 316
+        width: 170
+        height: 459
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43410dca8a8f6b290800000000000000
+      internalID: -7874833495073221580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_18
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 614
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb726fceb47d9580800000000000000
+      internalID: -8818764132449616920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_19
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 623
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61a0a8cda507ddb0800000000000000
+      internalID: -4767335436594929297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_20
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 620
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a501dcdd994e4e720800000000000000
+      internalID: 2874673811671552090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 182
+        height: 614
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9e9469ae19c3070800000000000000
+      internalID: 8087499467580369334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_22
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 451
+        height: 619
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8059f288171117db0800000000000000
+      internalID: -4796032948859071224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_23
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 606
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b007dd28392b0f0800000000000000
+      internalID: -1102656768482211053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_24
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 0
+        width: 290
+        height: 615
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcbe88a4d224b600800000000000000
+      internalID: 483049356791823607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_25
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 0
+        width: 179
+        height: 616
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42feb8ffd3dad2d30800000000000000
+      internalID: 4408370092057554724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_26
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 329
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bd87be2ae623f90800000000000000
+      internalID: -6975391226829153435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_27
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 128
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b149d45b6eb644020800000000000000
+      internalID: 2325101946258428955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_28
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 0
+        width: 161
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370cc28c4412b57a0800000000000000
+      internalID: -6387475067195047821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_29
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 13
+        width: 154
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704c9f54c8b748fc0800000000000000
+      internalID: -3493531568533027833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_30
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 13
+        width: 161
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7b2013a6489dc90800000000000000
+      internalID: -7144533742222919728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_31
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 13
+        width: 150
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005b785c8cb769490800000000000000
+      internalID: -7739862807351937792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_32
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 105
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad7567a38a6ad880800000000000000
+      internalID: -8585432625946722910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_33
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 85
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d842a301e92554e0800000000000000
+      internalID: -1993641213636228912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_34
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 0
+        width: 49
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de697b2cb0c579340800000000000000
+      internalID: 4870462727605688045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithWalk_35
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 0
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abb5b3034cf31f20800000000000000
+      internalID: 3392332309095365545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlacksmithWalk_0: -3273319798971259161
+      BlacksmithWalk_1: -6069471033382496697
+      BlacksmithWalk_10: 5525524703945043547
+      BlacksmithWalk_11: 85577176488888761
+      BlacksmithWalk_12: 1152691915042412887
+      BlacksmithWalk_13: -8392823310229907639
+      BlacksmithWalk_14: 5020402990960181116
+      BlacksmithWalk_15: 2128465480444359443
+      BlacksmithWalk_16: -8732259683739473432
+      BlacksmithWalk_17: -7874833495073221580
+      BlacksmithWalk_18: -8818764132449616920
+      BlacksmithWalk_19: -4767335436594929297
+      BlacksmithWalk_2: 292084668180060004
+      BlacksmithWalk_20: 2874673811671552090
+      BlacksmithWalk_21: 8087499467580369334
+      BlacksmithWalk_22: -4796032948859071224
+      BlacksmithWalk_23: -1102656768482211053
+      BlacksmithWalk_24: 483049356791823607
+      BlacksmithWalk_25: 4408370092057554724
+      BlacksmithWalk_26: -6975391226829153435
+      BlacksmithWalk_27: 2325101946258428955
+      BlacksmithWalk_28: -6387475067195047821
+      BlacksmithWalk_29: -3493531568533027833
+      BlacksmithWalk_3: -4518279997522555304
+      BlacksmithWalk_30: -7144533742222919728
+      BlacksmithWalk_31: -7739862807351937792
+      BlacksmithWalk_32: -8585432625946722910
+      BlacksmithWalk_33: -1993641213636228912
+      BlacksmithWalk_34: 4870462727605688045
+      BlacksmithWalk_35: 3392332309095365545
+      BlacksmithWalk_4: -2900434293835588732
+      BlacksmithWalk_5: -4605939043612854512
+      BlacksmithWalk_6: -6038962814035239821
+      BlacksmithWalk_7: 8357733795437801863
+      BlacksmithWalk_8: 2482878918343963073
+      BlacksmithWalk_9: 5614877670956494395
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

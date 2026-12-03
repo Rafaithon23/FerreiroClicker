@@ -3,7 +3,6 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-// Removes export padding in UI without changing textures or existing scene references.
 public static class SpriteFraming
 {
     private static readonly Dictionary<Sprite, Sprite> framed = new Dictionary<Sprite, Sprite>();
@@ -24,6 +23,7 @@ public static class SpriteFraming
         SceneManager.sceneLoaded += Apply;
     }
 
+    // Recorta as margens dos sprites usados na interface.
     private static void Apply(Scene scene, LoadSceneMode mode)
     {
         foreach (GameObject root in scene.GetRootGameObjects())

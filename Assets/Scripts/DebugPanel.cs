@@ -2,18 +2,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
 
-/// <summary>
-/// FERRAMENTA DE DEBUG - so pra testar mais rapido durante o desenvolvimento
-/// (adicionar ouro sem ficar martelando, pra testar as hordas/dificuldade
-/// mais rapido). Builda a propria UI em runtime e nao e referenciado por
-/// NENHUM outro script do jogo - pra tirar isso do jogo antes de
-/// apresentar, basta deletar o GameObject "DebugPanel" da cena (ou
-/// desativa-lo) e, se quiser, apagar este arquivo. Nao bugza nem muda
-/// nada do que ja existe.
-///
-/// COMO USAR: cria um GameObject vazio na cena (ex: "DebugPanel") e
-/// arrasta este script nele. Nao precisa configurar nada.
-/// </summary>
 public class DebugPanel : MonoBehaviour
 {
     [Tooltip("Valores de ouro que cada botao adiciona de uma vez.")]
@@ -61,7 +49,7 @@ public class DebugPanel : MonoBehaviour
 
         foreach (double amount in amounts)
         {
-            double amountCopy = amount; // evita captura da variavel de loop
+            double amountCopy = amount;  
             CreateButton(panelGo.transform, "+" + UIManager.FormatNumber(amountCopy), () =>
             {
                 GameManager.Instance?.AddBonusGold(amountCopy);

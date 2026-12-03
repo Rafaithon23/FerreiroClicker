@@ -1,0 +1,3094 @@
+fileFormatVersion: 2
+guid: c90c01a9d33ef66449bb667ce4c0408d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7835434050490508658
+    second: ForgeIdle_0
+  - first:
+      213: -366161120910346093
+    second: ForgeIdle_1
+  - first:
+      213: 8656129736910238961
+    second: ForgeIdle_2
+  - first:
+      213: 7714906497058800992
+    second: ForgeIdle_3
+  - first:
+      213: 9194239751125117923
+    second: ForgeIdle_4
+  - first:
+      213: 2720565197238277849
+    second: ForgeIdle_5
+  - first:
+      213: -968725205886179491
+    second: ForgeIdle_6
+  - first:
+      213: -3254481192422282074
+    second: ForgeIdle_7
+  - first:
+      213: -8626745562566506739
+    second: ForgeIdle_8
+  - first:
+      213: 8070953404601899674
+    second: ForgeIdle_9
+  - first:
+      213: 5138018692839837348
+    second: ForgeIdle_10
+  - first:
+      213: -1486764685150082104
+    second: ForgeIdle_11
+  - first:
+      213: 2790940231406763439
+    second: ForgeIdle_12
+  - first:
+      213: 6085869579466226447
+    second: ForgeIdle_13
+  - first:
+      213: 3720996682571654274
+    second: ForgeIdle_14
+  - first:
+      213: 7883759712967674998
+    second: ForgeIdle_15
+  - first:
+      213: 7577319150779136686
+    second: ForgeIdle_16
+  - first:
+      213: -7364039264057197131
+    second: ForgeIdle_17
+  - first:
+      213: -4304286796638228627
+    second: ForgeIdle_18
+  - first:
+      213: -2435341762979755648
+    second: ForgeIdle_19
+  - first:
+      213: 936307149913668062
+    second: ForgeIdle_20
+  - first:
+      213: -3596734778939151436
+    second: ForgeIdle_21
+  - first:
+      213: -8118799670739418964
+    second: ForgeIdle_22
+  - first:
+      213: 8273662925455538208
+    second: ForgeIdle_23
+  - first:
+      213: 1011878617603982755
+    second: ForgeIdle_24
+  - first:
+      213: 1721048766381464574
+    second: ForgeIdle_25
+  - first:
+      213: 5078112021113374660
+    second: ForgeIdle_26
+  - first:
+      213: -2922562454284934400
+    second: ForgeIdle_27
+  - first:
+      213: 4273981994040122146
+    second: ForgeIdle_28
+  - first:
+      213: -2222232564025117960
+    second: ForgeIdle_29
+  - first:
+      213: -2709105606358563509
+    second: ForgeIdle_30
+  - first:
+      213: 3015548042656354690
+    second: ForgeIdle_31
+  - first:
+      213: 6907710141066181898
+    second: ForgeIdle_32
+  - first:
+      213: 2176338385080324555
+    second: ForgeIdle_33
+  - first:
+      213: 2563724832277151733
+    second: ForgeIdle_34
+  - first:
+      213: -3977744773394297
+    second: ForgeIdle_35
+  - first:
+      213: 4188204557975372100
+    second: ForgeIdle_36
+  - first:
+      213: -7199850573606246914
+    second: ForgeIdle_37
+  - first:
+      213: 5417443153002313243
+    second: ForgeIdle_38
+  - first:
+      213: 6490183857102950509
+    second: ForgeIdle_39
+  - first:
+      213: -803028792616334457
+    second: ForgeIdle_40
+  - first:
+      213: 8378342573793236292
+    second: ForgeIdle_41
+  - first:
+      213: -4742054629992780746
+    second: ForgeIdle_42
+  - first:
+      213: 235142197623302283
+    second: ForgeIdle_43
+  - first:
+      213: -1493192902798650130
+    second: ForgeIdle_44
+  - first:
+      213: 6039788843238160244
+    second: ForgeIdle_45
+  - first:
+      213: 3847738827149012009
+    second: ForgeIdle_46
+  - first:
+      213: 5529340220426109056
+    second: ForgeIdle_47
+  - first:
+      213: 7246344016300921167
+    second: ForgeIdle_48
+  - first:
+      213: 2668789669172294317
+    second: ForgeIdle_49
+  - first:
+      213: 285614233813686012
+    second: ForgeIdle_50
+  - first:
+      213: -5250570870872293428
+    second: ForgeIdle_51
+  - first:
+      213: -8807765427629264278
+    second: ForgeIdle_52
+  - first:
+      213: -7562946455398951090
+    second: ForgeIdle_53
+  - first:
+      213: 9022592954604951221
+    second: ForgeIdle_54
+  - first:
+      213: -5162073601295453476
+    second: ForgeIdle_55
+  - first:
+      213: 3482947014438697318
+    second: ForgeIdle_56
+  - first:
+      213: -1216139538045311952
+    second: ForgeIdle_57
+  - first:
+      213: 3232792324847759342
+    second: ForgeIdle_58
+  - first:
+      213: -1709487677864014207
+    second: ForgeIdle_59
+  - first:
+      213: 8280841831636974508
+    second: ForgeIdle_60
+  - first:
+      213: -5780980398926982446
+    second: ForgeIdle_61
+  - first:
+      213: -4608777204171159875
+    second: ForgeIdle_62
+  - first:
+      213: -5745495872435350004
+    second: ForgeIdle_63
+  - first:
+      213: -5818909076231872307
+    second: ForgeIdle_64
+  - first:
+      213: -8856612590476575510
+    second: ForgeIdle_65
+  - first:
+      213: -5549328529123804487
+    second: ForgeIdle_66
+  - first:
+      213: -7624361289357894086
+    second: ForgeIdle_67
+  - first:
+      213: 4507986977179119900
+    second: ForgeIdle_68
+  - first:
+      213: 5874858850431705691
+    second: ForgeIdle_69
+  - first:
+      213: -2179497027847142709
+    second: ForgeIdle_70
+  - first:
+      213: -7755573128762994139
+    second: ForgeIdle_71
+  - first:
+      213: 1108894807453475564
+    second: ForgeIdle_72
+  - first:
+      213: -4320198815133777594
+    second: ForgeIdle_73
+  - first:
+      213: 4836077595518572818
+    second: ForgeIdle_74
+  - first:
+      213: -7577293865471573866
+    second: ForgeIdle_75
+  - first:
+      213: -3315257752458473375
+    second: ForgeIdle_76
+  - first:
+      213: 7961656917443255897
+    second: ForgeIdle_77
+  - first:
+      213: 3992967961321961509
+    second: ForgeIdle_78
+  - first:
+      213: 4248998388733741586
+    second: ForgeIdle_79
+  - first:
+      213: 3269207573817879370
+    second: ForgeIdle_80
+  - first:
+      213: -787977876308899688
+    second: ForgeIdle_81
+  - first:
+      213: -8794365893835591346
+    second: ForgeIdle_82
+  - first:
+      213: -5897744569342999554
+    second: ForgeIdle_83
+  - first:
+      213: -1629942357348781966
+    second: ForgeIdle_84
+  - first:
+      213: -4110419160248849708
+    second: ForgeIdle_85
+  - first:
+      213: 5915400695208901185
+    second: ForgeIdle_86
+  - first:
+      213: -9141649542577773425
+    second: ForgeIdle_87
+  - first:
+      213: 3429051937856220260
+    second: ForgeIdle_88
+  - first:
+      213: 5499300461761272212
+    second: ForgeIdle_89
+  - first:
+      213: -550550971320841324
+    second: ForgeIdle_90
+  - first:
+      213: 1058885569496157301
+    second: ForgeIdle_91
+  - first:
+      213: -8733857816403801176
+    second: ForgeIdle_92
+  - first:
+      213: -8299773455348980598
+    second: ForgeIdle_93
+  - first:
+      213: 1867725371064128633
+    second: ForgeIdle_94
+  - first:
+      213: -8678888120720727170
+    second: ForgeIdle_95
+  - first:
+      213: -8242121520097692848
+    second: ForgeIdle_96
+  - first:
+      213: -6231541700248184011
+    second: ForgeIdle_97
+  - first:
+      213: 1459925491880429861
+    second: ForgeIdle_98
+  - first:
+      213: -8886065470631072184
+    second: ForgeIdle_99
+  - first:
+      213: 7997407508144790203
+    second: ForgeIdle_100
+  - first:
+      213: 1594792197692602727
+    second: ForgeIdle_101
+  - first:
+      213: 8590278064889062313
+    second: ForgeIdle_102
+  - first:
+      213: 95554447293403057
+    second: ForgeIdle_103
+  - first:
+      213: -1137505990058671412
+    second: ForgeIdle_104
+  - first:
+      213: 7214424421970152419
+    second: ForgeIdle_105
+  - first:
+      213: 8932474500396146400
+    second: ForgeIdle_106
+  - first:
+      213: 3708831132953059371
+    second: ForgeIdle_107
+  - first:
+      213: -1658825329498543722
+    second: ForgeIdle_108
+  - first:
+      213: 1045693211140487882
+    second: ForgeIdle_109
+  - first:
+      213: -4422829574805434984
+    second: ForgeIdle_110
+  - first:
+      213: -6036904246029470373
+    second: ForgeIdle_111
+  - first:
+      213: 7344717263005109470
+    second: ForgeIdle_112
+  - first:
+      213: 3029236586429792855
+    second: ForgeIdle_113
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ForgeIdle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 434
+        width: 449
+        height: 433
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275ac7841cd0dbc60800000000000000
+      internalID: 7835434050490508658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_1
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 858
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398749986622beaf0800000000000000
+      internalID: -366161120910346093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_2
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 829
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4fa323220c02870800000000000000
+      internalID: 8656129736910238961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_3
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 434
+        width: 424
+        height: 453
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0650b80759ad01b60800000000000000
+      internalID: 7714906497058800992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_4
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 832
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eba6992750889f70800000000000000
+      internalID: 9194239751125117923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_5
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 418
+        width: 442
+        height: 455
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d69da9f1a361c520800000000000000
+      internalID: 2720565197238277849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_6
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 807
+        width: 41
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57ef2ace856e82f0800000000000000
+      internalID: -968725205886179491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_7
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 380
+        width: 452
+        height: 497
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6acea753992c5d2d0800000000000000
+      internalID: -3254481192422282074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_8
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 862
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07cb870e94a74880800000000000000
+      internalID: -8626745562566506739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_9
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 823
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a96081c59c10070800000000000000
+      internalID: 8070953404601899674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_10
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 836
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae090c57c8ed4740800000000000000
+      internalID: 5138018692839837348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_11
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 840
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cba8056563fd5be0800000000000000
+      internalID: -1486764685150082104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_12
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 838
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadb85a7a596bb620800000000000000
+      internalID: 2790940231406763439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_13
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 827
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bb071632a557450800000000000000
+      internalID: 6085869579466226447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_14
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 779
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2842713a4c2a3a330800000000000000
+      internalID: 3720996682571654274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_15
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 773
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c49f160bdb86d60800000000000000
+      internalID: 7883759712967674998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_16
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 733
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa74fb0f9b082960800000000000000
+      internalID: 7577319150779136686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_17
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 749
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd77d14e4dadc990800000000000000
+      internalID: -7364039264057197131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_18
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 730
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f69faa6f91444c0800000000000000
+      internalID: -4304286796638228627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_19
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 729
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0890beec19de33ed0800000000000000
+      internalID: -2435341762979755648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_20
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 731
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9334f546e6efc00800000000000000
+      internalID: 936307149913668062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_21
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 731
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbe90e56c4d51ec0800000000000000
+      internalID: -3596734778939151436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_22
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 715
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0c407f6ba345f80800000000000000
+      internalID: -8118799670739418964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_23
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 723
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 028b81f4894f1d270800000000000000
+      internalID: 8273662925455538208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_24
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 701
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a54916dd3aea0e00800000000000000
+      internalID: 1011878617603982755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_25
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 678
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb9a490cb462e710800000000000000
+      internalID: 1721048766381464574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_26
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 711
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c78a1c6af3197640800000000000000
+      internalID: 5078112021113374660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_27
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 707
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003e376aee8f077d0800000000000000
+      internalID: -2922562454284934400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_28
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 700
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b5d23aafb305b30800000000000000
+      internalID: 4273981994040122146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_29
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 684
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f23af4c14b0921e0800000000000000
+      internalID: -2222232564025117960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_30
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 688
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b458af1fdc2576ad0800000000000000
+      internalID: -2709105606358563509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_31
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 693
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28118adb7f069d920800000000000000
+      internalID: 3015548042656354690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_32
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 686
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dfc9156cd1ddf50800000000000000
+      internalID: 6907710141066181898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_33
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 660
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc192c10b38e33e10800000000000000
+      internalID: 2176338385080324555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_34
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 635
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff3ab9d62e249320800000000000000
+      internalID: 2563724832277151733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_35
+      rect:
+        serializedVersion: 2
+        x: 1274
+        y: 628
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78056cf134ed1fff0800000000000000
+      internalID: -3977744773394297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_36
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 637
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4414bccfadd7f1a30800000000000000
+      internalID: 4188204557975372100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_37
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 620
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5ae4cbc0ef41c90800000000000000
+      internalID: -7199850573606246914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_38
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 603
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16339548df9e2b40800000000000000
+      internalID: 5417443153002313243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_39
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 588
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d609891e4d3c11a50800000000000000
+      internalID: 6490183857102950509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_40
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 586
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b41b751911bd4f0800000000000000
+      internalID: -803028792616334457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_41
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 555
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4455a753e2ad54470800000000000000
+      internalID: 8378342573793236292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_42
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 571
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ca8c14076d03eb0800000000000000
+      internalID: -4742054629992780746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_43
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 559
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88aa093594634300800000000000000
+      internalID: 235142197623302283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_44
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 483
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee45d8757fc174be0800000000000000
+      internalID: -1493192902798650130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_45
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 483
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477f397e3f3a1d350800000000000000
+      internalID: 6039788843238160244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_46
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 489
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ce1bcb31ae56530800000000000000
+      internalID: 3847738827149012009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_47
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 491
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08047c082a92cbc40800000000000000
+      internalID: 5529340220426109056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_48
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 457
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41d4e37d7f209460800000000000000
+      internalID: 7246344016300921167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_49
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 416
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da23f337012790520800000000000000
+      internalID: 2668789669172294317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_50
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 388
+        width: 41
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf69245e1a4b6f300800000000000000
+      internalID: 285614233813686012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_51
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 457
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfb4a59c993227b0800000000000000
+      internalID: -5250570870872293428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_52
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 459
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62f035520884c580800000000000000
+      internalID: -8807765427629264278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_53
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 434
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4755aed4440b0790800000000000000
+      internalID: -7562946455398951090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_54
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 459
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b69b2c0d70b63d70800000000000000
+      internalID: 9022592954604951221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_55
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 430
+        height: 448
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2fc52d861ac58b0800000000000000
+      internalID: -5162073601295453476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_56
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 448
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669302f2bd9e55030800000000000000
+      internalID: 3482947014438697318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_57
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 440
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034608598876f1fe0800000000000000
+      internalID: -1216139538045311952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_58
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 442
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefe82bcd7f2ddc20800000000000000
+      internalID: 3232792324847759342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_59
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 442
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e0205a30ea648e0800000000000000
+      internalID: -1709487677864014207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_60
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 430
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabbae7a5c57be270800000000000000
+      internalID: 8280841831636974508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_61
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 446
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d21674c4f4d5cfa0800000000000000
+      internalID: -5780980398926982446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_62
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 442
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6c5781d855a00c0800000000000000
+      internalID: -4608777204171159875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_63
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 448
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c069409e1f5e340b0800000000000000
+      internalID: -5745495872435350004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_64
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 438
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc027ea66051f3fa0800000000000000
+      internalID: -5818909076231872307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_65
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 0
+        width: 459
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec3467f5cdf61580800000000000000
+      internalID: -8856612590476575510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_66
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 428
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba72a7ba13dcf2b0800000000000000
+      internalID: -5549328529123804487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_67
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 425
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e559c8dc3d03690800000000000000
+      internalID: -7624361289357894086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_68
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 428
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1139da75469f8e30800000000000000
+      internalID: 4507986977179119900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_69
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 430
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52aa858ff0b78150800000000000000
+      internalID: 5874858850431705691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_70
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 428
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2c62a200fd0c1e0800000000000000
+      internalID: -2179497027847142709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_71
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 440
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5225486845bae5490800000000000000
+      internalID: -7755573128762994139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_72
+      rect:
+        serializedVersion: 2
+        x: 1586
+        y: 434
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce22a83c3f5936f00800000000000000
+      internalID: 1108894807453475564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_73
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 0
+        width: 453
+        height: 426
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64143e821129b04c0800000000000000
+      internalID: -4320198815133777594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_74
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 398
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2191c1353f23d1340800000000000000
+      internalID: 4836077595518572818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_75
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 420
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69002d5206b08d690800000000000000
+      internalID: -7577293865471573866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_76
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 0
+        width: 453
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1605add93a6ddf1d0800000000000000
+      internalID: -3315257752458473375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_77
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 394
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e9cb3a8cc7d7e60800000000000000
+      internalID: 7961656917443255897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_78
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 358
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5287c16843fd96730800000000000000
+      internalID: 3992967961321961509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_79
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 303
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a8eabb58977fa30800000000000000
+      internalID: 4248998388733741586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_80
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 309
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b6e66a7fe8e5d20800000000000000
+      internalID: 3269207573817879370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_81
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 269
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898cdbfdb4a8015f0800000000000000
+      internalID: -787977876308899688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_82
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 284
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e417e1960d224f580800000000000000
+      internalID: -8794365893835591346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_83
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 258
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef34250df80072ea0800000000000000
+      internalID: -5897744569342999554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_84
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 261
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270fcd1df084169e0800000000000000
+      internalID: -1629942357348781966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_85
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 261
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da686b3d8bd4f6c0800000000000000
+      internalID: -4110419160248849708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_86
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 227
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a76065799b71250800000000000000
+      internalID: 5915400695208901185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_87
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 228
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f842a81fc26522180800000000000000
+      internalID: -9141649542577773425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_88
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 233
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ce840d190769f20800000000000000
+      internalID: 3429051937856220260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_89
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 215
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4991c6822a0715c40800000000000000
+      internalID: 5499300461761272212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_90
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 192
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bccabfecc0c58f0800000000000000
+      internalID: -550550971320841324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_91
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 162
+        width: 21
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c0b93b0dae1be00800000000000000
+      internalID: 1058885569496157301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_92
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 154
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab8b76079a1bc680800000000000000
+      internalID: -8733857816403801176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_93
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 160
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8425b5340841dc80800000000000000
+      internalID: -8299773455348980598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_94
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 154
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9741340545e7be910800000000000000
+      internalID: 1867725371064128633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_95
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 128
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e736517ac356e8780800000000000000
+      internalID: -8678888120720727170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_96
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 135
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05379f6652a1e9d80800000000000000
+      internalID: -8242121520097692848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_97
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 126
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b5ca9f6dd1589a0800000000000000
+      internalID: -6231541700248184011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_98
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 88
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5290216ff72b24410800000000000000
+      internalID: 1459925491880429861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_99
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 102
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84eab2ce88a5ea480800000000000000
+      internalID: -8886065470631072184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_100
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 96
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba130fa1cf7cfe60800000000000000
+      internalID: 7997407508144790203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_101
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 62
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7693802ed07d12610800000000000000
+      internalID: 1594792197692602727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_102
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 63
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3ea83036cc63770800000000000000
+      internalID: 8590278064889062313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_103
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 47
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfc1a7734a735100800000000000000
+      internalID: 95554447293403057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_104
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 60
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc28cac2454c630f0800000000000000
+      internalID: -1137505990058671412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_105
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 67
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb0f62c9c8ce1460800000000000000
+      internalID: 7214424421970152419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_106
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 49
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eed8595b3686fb70800000000000000
+      internalID: 8932474500396146400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_107
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 59
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20a393e34a687330800000000000000
+      internalID: 3708831132953059371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_108
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 49
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699a1d2d62baaf8e0800000000000000
+      internalID: -1658825329498543722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_109
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 29
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acaf01a6f6c038e00800000000000000
+      internalID: 1045693211140487882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_110
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 23
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d41a35fe3fe92c0800000000000000
+      internalID: -4422829574805434984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_111
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 11
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55bd58b29b983ca0800000000000000
+      internalID: -6036904246029470373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_112
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 37
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc491dcf6dade560800000000000000
+      internalID: 7344717263005109470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeIdle_113
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 23
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752c3c230a20a0a20800000000000000
+      internalID: 3029236586429792855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ForgeIdle_0: 7835434050490508658
+      ForgeIdle_1: -366161120910346093
+      ForgeIdle_10: 5138018692839837348
+      ForgeIdle_100: 7997407508144790203
+      ForgeIdle_101: 1594792197692602727
+      ForgeIdle_102: 8590278064889062313
+      ForgeIdle_103: 95554447293403057
+      ForgeIdle_104: -1137505990058671412
+      ForgeIdle_105: 7214424421970152419
+      ForgeIdle_106: 8932474500396146400
+      ForgeIdle_107: 3708831132953059371
+      ForgeIdle_108: -1658825329498543722
+      ForgeIdle_109: 1045693211140487882
+      ForgeIdle_11: -1486764685150082104
+      ForgeIdle_110: -4422829574805434984
+      ForgeIdle_111: -6036904246029470373
+      ForgeIdle_112: 7344717263005109470
+      ForgeIdle_113: 3029236586429792855
+      ForgeIdle_12: 2790940231406763439
+      ForgeIdle_13: 6085869579466226447
+      ForgeIdle_14: 3720996682571654274
+      ForgeIdle_15: 7883759712967674998
+      ForgeIdle_16: 7577319150779136686
+      ForgeIdle_17: -7364039264057197131
+      ForgeIdle_18: -4304286796638228627
+      ForgeIdle_19: -2435341762979755648
+      ForgeIdle_2: 8656129736910238961
+      ForgeIdle_20: 936307149913668062
+      ForgeIdle_21: -3596734778939151436
+      ForgeIdle_22: -8118799670739418964
+      ForgeIdle_23: 8273662925455538208
+      ForgeIdle_24: 1011878617603982755
+      ForgeIdle_25: 1721048766381464574
+      ForgeIdle_26: 5078112021113374660
+      ForgeIdle_27: -2922562454284934400
+      ForgeIdle_28: 4273981994040122146
+      ForgeIdle_29: -2222232564025117960
+      ForgeIdle_3: 7714906497058800992
+      ForgeIdle_30: -2709105606358563509
+      ForgeIdle_31: 3015548042656354690
+      ForgeIdle_32: 6907710141066181898
+      ForgeIdle_33: 2176338385080324555
+      ForgeIdle_34: 2563724832277151733
+      ForgeIdle_35: -3977744773394297
+      ForgeIdle_36: 4188204557975372100
+      ForgeIdle_37: -7199850573606246914
+      ForgeIdle_38: 5417443153002313243
+      ForgeIdle_39: 6490183857102950509
+      ForgeIdle_4: 9194239751125117923
+      ForgeIdle_40: -803028792616334457
+      ForgeIdle_41: 8378342573793236292
+      ForgeIdle_42: -4742054629992780746
+      ForgeIdle_43: 235142197623302283
+      ForgeIdle_44: -1493192902798650130
+      ForgeIdle_45: 6039788843238160244
+      ForgeIdle_46: 3847738827149012009
+      ForgeIdle_47: 5529340220426109056
+      ForgeIdle_48: 7246344016300921167
+      ForgeIdle_49: 2668789669172294317
+      ForgeIdle_5: 2720565197238277849
+      ForgeIdle_50: 285614233813686012
+      ForgeIdle_51: -5250570870872293428
+      ForgeIdle_52: -8807765427629264278
+      ForgeIdle_53: -7562946455398951090
+      ForgeIdle_54: 9022592954604951221
+      ForgeIdle_55: -5162073601295453476
+      ForgeIdle_56: 3482947014438697318
+      ForgeIdle_57: -1216139538045311952
+      ForgeIdle_58: 3232792324847759342
+      ForgeIdle_59: -1709487677864014207
+      ForgeIdle_6: -968725205886179491
+      ForgeIdle_60: 8280841831636974508
+      ForgeIdle_61: -5780980398926982446
+      ForgeIdle_62: -4608777204171159875
+      ForgeIdle_63: -5745495872435350004
+      ForgeIdle_64: -5818909076231872307
+      ForgeIdle_65: -8856612590476575510
+      ForgeIdle_66: -5549328529123804487
+      ForgeIdle_67: -7624361289357894086
+      ForgeIdle_68: 4507986977179119900
+      ForgeIdle_69: 5874858850431705691
+      ForgeIdle_7: -3254481192422282074
+      ForgeIdle_70: -2179497027847142709
+      ForgeIdle_71: -7755573128762994139
+      ForgeIdle_72: 1108894807453475564
+      ForgeIdle_73: -4320198815133777594
+      ForgeIdle_74: 4836077595518572818
+      ForgeIdle_75: -7577293865471573866
+      ForgeIdle_76: -3315257752458473375
+      ForgeIdle_77: 7961656917443255897
+      ForgeIdle_78: 3992967961321961509
+      ForgeIdle_79: 4248998388733741586
+      ForgeIdle_8: -8626745562566506739
+      ForgeIdle_80: 3269207573817879370
+      ForgeIdle_81: -787977876308899688
+      ForgeIdle_82: -8794365893835591346
+      ForgeIdle_83: -5897744569342999554
+      ForgeIdle_84: -1629942357348781966
+      ForgeIdle_85: -4110419160248849708
+      ForgeIdle_86: 5915400695208901185
+      ForgeIdle_87: -9141649542577773425
+      ForgeIdle_88: 3429051937856220260
+      ForgeIdle_89: 5499300461761272212
+      ForgeIdle_9: 8070953404601899674
+      ForgeIdle_90: -550550971320841324
+      ForgeIdle_91: 1058885569496157301
+      ForgeIdle_92: -8733857816403801176
+      ForgeIdle_93: -8299773455348980598
+      ForgeIdle_94: 1867725371064128633
+      ForgeIdle_95: -8678888120720727170
+      ForgeIdle_96: -8242121520097692848
+      ForgeIdle_97: -6231541700248184011
+      ForgeIdle_98: 1459925491880429861
+      ForgeIdle_99: -8886065470631072184
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

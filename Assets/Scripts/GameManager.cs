@@ -3,24 +3,16 @@ using System.Collections.Generic;
 using System.Globalization;
 using UnityEngine;
 
-/// <summary>
-/// Tipo de efeito que um upgrade da loja aplica ao jogo.
-/// </summary>
 public enum UpgradeEffect
 {
-    GoldPerClick,         // aumenta o ouro ganho por martelada
-    CritChance,           // aumenta a chance de golpe critico
-    GoldPerSecond,        // aumenta a producao passiva de ouro
-    StaminaCostReduction, // reduz o gasto de resistencia por martelada
-    MaxStaminaIncrease,   // aumenta a resistencia maxima do braco
-    HammerUpgrade         // compra de tier de martelo (nao soma generico - ver GameManager.HammerTier)
+    GoldPerClick,          
+    CritChance,            
+    GoldPerSecond,         
+    StaminaCostReduction,  
+    MaxStaminaIncrease,    
+    HammerUpgrade          
 }
 
-/// <summary>
-/// Definicao de um item da loja de upgrades. O catalogo inteiro e montado
-/// em codigo (GameManager.BuildCatalog), entao nao precisa configurar nada
-/// no Inspector - so arrastar as referencias de UI nos outros scripts.
-/// </summary>
 [Serializable]
 public class UpgradeDefinition
 {
@@ -31,7 +23,7 @@ public class UpgradeDefinition
     public double baseCost;
     public float costMultiplier = 1.15f;
     public double perLevelAmount = 1;
-    public int maxLevel = 0; // 0 = sem limite
+    public int maxLevel = 0; // Zero indica nível sem limite.  
 
     [Tooltip("Id de outro upgrade que precisa estar no nivel minimo pra este desbloquear")]
     public string requiresUpgradeId = "";
@@ -43,13 +35,6 @@ public class UpgradeDefinition
     public double currentCost;
 }
 
-/// <summary>
-/// Guarda todo o estado do jogo: ouro, resistencia do braco (obstaculo) e
-/// o catalogo de upgrades da loja (martelo, golpe critico, aprendizes,
-/// forja automatica, fole e luvas). Salva/carrega com PlayerPrefs e avisa
-/// a UI quando algo muda.
-/// Coloque este script em um GameObject vazio chamado "GameManager".
-/// </summary>
 public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
@@ -71,7 +56,6 @@ public class GameManager : MonoBehaviour
     public float minStaminaCostPerHit = 5f;
     public float staminaRegenPerSecond = 18f;
 
-    /// <summary>Catalogo completo da loja. Montado em Awake.</summary>
     public List<UpgradeDefinition> Upgrades { get; private set; }
 
     public bool CampaignCompleted { get; private set; }
@@ -83,53 +67,31 @@ public class GameManager : MonoBehaviour
     private float currentStamina;
     private bool lastHitWasCrit;
 
-    // Multiplicadores temporarios (nao usados pela Horda atualmente, mas
-    // ficam disponiveis pra outros efeitos futuros). Ficam em 1 (sem efeito)
-    // o tempo todo, exceto durante a janela de um buff.
     private float tempGoldPerClickMultiplier = 1f;
     private float tempGoldPerSecondMultiplier = 1f;
     private float tempStaminaCostMultiplier = 1f;
 
-    // Bonus PERMANENTE (em %) escolhido pelo jogador ao vencer uma Horda -
-    // ver HordeManager. Diferente dos multiplicadores temporarios acima,
-    // esse nunca reseta sozinho e e salvo no jogo.
     private float goldPerClickBonusPercent;
     private float goldPerSecondBonusPercent;
 
-    // Em vez de gravar no PlayerPrefs a cada martelada (o que forca uma escrita
-    // em disco por clique e pode engasgar o jogo), guardamos as mudancas na
-    // memoria e salvamos de tempos em tempos (ver Update/autosave abaixo), alem
-    // de sempre salvar ao comprar upgrade, pausar ou fechar o jogo.
     private bool hasUnsavedChanges;
     private float autosaveTimer;
     private const float AUTOSAVE_INTERVAL = 10f;
+    public const double MaxEconomyValue = 1e100;
 
     private const string KEY_GOLD = "bc_gold";
     private const string KEY_TOTAL_GOLD_EARNED = "bc_total_gold_earned";
     private const string KEY_HORDE_CLICK_BONUS = "bc_horde_click_bonus_pct";
     private const string KEY_HORDE_SECOND_BONUS = "bc_horde_second_bonus_pct";
 
-    /// <summary>Disparado sempre que o total de ouro muda. UI escuta este evento.</summary>
     public event Action<double> OnGoldChanged;
 
-    /// <summary>
-    /// Disparado sempre que o ouro TOTAL ganho na partida (nunca diminui, mesmo
-    /// comprando upgrade) muda. A HordeManager escuta isso pra saber quando
-    /// cruzar um marco de 10 mil e disparar uma horda.
-    /// </summary>
     public event Action<double> OnTotalGoldEarnedChanged;
 
-    /// <summary>Disparado quando algum upgrade da loja e comprado.</summary>
     public event Action OnUpgradeChanged;
 
-    /// <summary>
-    /// Disparado quando o tier do martelo muda (compra do Martelo Reforcado ou
-    /// do Martelo Lendario). HammerPickup/HammerFollowMouse escutam isso pra
-    /// trocar a sprite do martelo (suporte e luva) na hora.
-    /// </summary>
     public event Action<int> OnHammerTierChanged;
 
-    /// <summary>Disparado quando a resistencia do braco muda (current, max).</summary>
     public event Action<float, float> OnStaminaChanged;
 
     public double Gold => gold;
@@ -144,11 +106,6 @@ public class GameManager : MonoBehaviour
     public int GoldPerClick => Mathf.Max(1, Mathf.RoundToInt((startingGoldPerClick + (int)GetEffectTotal(UpgradeEffect.GoldPerClick)) * tempGoldPerClickMultiplier * (1f + goldPerClickBonusPercent / 100f)));
     public float CritChance => Mathf.Min(maxCritChance, (float)GetEffectTotal(UpgradeEffect.CritChance) + HammerCritBonusPercent);
 
-    /// <summary>
-    /// Tier atual do martelo: 1 = martelo base (sempre), 2 = Martelo Reforcado,
-    /// 3 = Martelo Lendario. Usado pelo dano contra hordas, pelo bonus de
-    /// critico acima e pela troca de sprite (HammerPickup/HammerFollowMouse).
-    /// </summary>
     public int HammerTier
     {
         get
@@ -163,7 +120,6 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    /// <summary>Dano (em "vida") que cada martelada tira de um inimigo de horda, conforme o tier do martelo.</summary>
     public int HammerDamagePerHit
     {
         get
@@ -177,7 +133,6 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    /// <summary>Bonus de chance de critico (fracao, ex: 0.03 = +3%) concedido pelo tier do martelo.</summary>
     private float HammerCritBonusPercent
     {
         get
@@ -210,21 +165,14 @@ public class GameManager : MonoBehaviour
     private void Update()
     {
         if (CampaignCompleted) return;
-        // Regenera a resistencia do braco aos poucos.
+
         if (currentStamina < MaxStamina)
         {
             currentStamina = Mathf.Min(MaxStamina, currentStamina + staminaRegenPerSecond * Time.deltaTime);
             OnStaminaChanged?.Invoke(currentStamina, MaxStamina);
         }
 
-        // Producao passiva de ouro (aprendizes + forja automatica).
-        // Pausa durante uma horde ativa: o jogador fica martelando os
-        // inimigos nesse meio tempo, nao faz sentido o ouro continuar
-        // subindo sozinho (e isso tambem evita estourar o proximo
-        // limiar de horde por causa so do tempo passado na luta).
-        // Congela a partir do EXATO instante em que a horda e disparada
-        // (nao so durante a luta): e isso que mantem o numero na tela
-        // parado no valor certo enquanto a horda acontece.
+        // A produção automática pausa durante o evento de horda.
         bool hordeInProgress = HordeManager.Instance != null && HordeManager.Instance.IsHordeInProgress;
         double perSecond = GoldPerSecond;
         if (perSecond > 0 && !hordeInProgress)
@@ -237,9 +185,6 @@ public class GameManager : MonoBehaviour
             hasUnsavedChanges = true;
         }
 
-        // Autosave: grava no PlayerPrefs de tempos em tempos em vez de a
-        // cada martelada/tick de ouro passivo (evita travadinha por excesso
-        // de escrita em disco). Tambem salva ao pausar/fechar o jogo.
         if (hasUnsavedChanges)
         {
             autosaveTimer += Time.deltaTime;
@@ -251,7 +196,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    /// <summary>Monta o catalogo de upgrades da loja (regras e valores do jogo).</summary>
+    // Define os efeitos, preços e requisitos das melhorias.
     private void BuildCatalog()
     {
         Upgrades = new List<UpgradeDefinition>
@@ -355,6 +300,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    // Soma os efeitos das melhorias compradas.
     private double GetEffectTotal(UpgradeEffect effect)
     {
         double total = 0;
@@ -370,7 +316,7 @@ public class GameManager : MonoBehaviour
         return Upgrades.Find(u => u.id == id);
     }
 
-    /// <summary>Se um upgrade tem pre-requisito, verifica se ja foi cumprido.</summary>
+    // Verifica os requisitos para desbloquear a melhoria.
     public bool IsUnlocked(UpgradeDefinition u)
     {
         if (string.IsNullOrEmpty(u.requiresUpgradeId)) return true;
@@ -378,7 +324,7 @@ public class GameManager : MonoBehaviour
         return req != null && req.level >= u.requiresUpgradeLevel;
     }
 
-    /// <summary>Actual before/after values for one purchase, including caps and horde bonuses.</summary>
+    // Calcula o efeito da próxima compra.
     public string GetNextUpgradePreview(UpgradeDefinition u)
     {
         if (u == null) return "";
@@ -408,15 +354,16 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    // Verifica o desbloqueio, o limite de nível e o ouro disponível.
     public bool CanBuy(UpgradeDefinition u)
     {
         if (CampaignCompleted || u == null) return false;
         if (!IsUnlocked(u)) return false;
         if (u.maxLevel > 0 && u.level >= u.maxLevel) return false;
-        return gold >= u.currentCost;
+        return !double.IsNaN(u.currentCost) && !double.IsInfinity(u.currentCost) && u.currentCost>0 && gold >= u.currentCost;
     }
 
-    /// <summary>Chamado pelos botoes da loja.</summary>
+    // Compra a melhoria e atualiza o nível, o preço e o save.
     public bool TryBuyUpgrade(string id)
     {
         var u = GetUpgrade(id);
@@ -427,7 +374,7 @@ public class GameManager : MonoBehaviour
 
         gold -= u.currentCost;
         u.level += 1;
-        u.currentCost = Math.Ceiling(u.currentCost * u.costMultiplier);
+        u.currentCost = Math.Min(MaxEconomyValue, Math.Ceiling(u.currentCost * u.costMultiplier));
 
         OnGoldChanged?.Invoke(gold);
         OnUpgradeChanged?.Invoke();
@@ -443,25 +390,20 @@ public class GameManager : MonoBehaviour
         return true;
     }
 
-    /// <summary>Verifica se tem resistencia suficiente pra bater de novo (regra/obstaculo).</summary>
+    // Verifica se há resistência suficiente para um golpe.
     public bool HasStamina()
     {
         return currentStamina >= StaminaCostPerHit;
     }
 
-    /// <summary>Gasta a resistencia de uma martelada. So chamar quando HasStamina() for true.</summary>
+    // Desconta a resistência da martelada.
     public void ConsumeStaminaForHit()
     {
         currentStamina = Mathf.Max(0f, currentStamina - StaminaCostPerHit);
         OnStaminaChanged?.Invoke(currentStamina, MaxStamina);
     }
 
-    /// <summary>
-    /// Chamado pelo AnvilClicker toda vez que uma martelada acerta com sucesso.
-    /// Sorteia o golpe critico, soma o ouro e retorna o valor ganho (ja com o
-    /// bonus de critico aplicado, se for o caso). Consulte LastHitWasCrit logo
-    /// em seguida pra saber se foi critico.
-    /// </summary>
+    // Calcula o crítico e adiciona o ouro do golpe.
     public int RegisterHit()
     {
         int amount = GoldPerClick;
@@ -480,15 +422,11 @@ public class GameManager : MonoBehaviour
         return amount;
     }
 
-    /// <summary>
-    /// Multiplicadores temporarios usados pelos buffs de recompensa da Horda
-    /// (ver HordeManager). Passe 1 pra remover o efeito quando o buff acabar.
-    /// </summary>
     public void SetGoldPerClickMultiplier(float multiplier) => tempGoldPerClickMultiplier = multiplier;
     public void SetGoldPerSecondMultiplier(float multiplier) => tempGoldPerSecondMultiplier = multiplier;
     public void SetStaminaCostMultiplier(float multiplier) => tempStaminaCostMultiplier = multiplier;
 
-    /// <summary>Concede permanentemente +percent% de ouro por martelada (escolha da tela pos-Horda).</summary>
+    // Aplica o bônus permanente de ouro por golpe.
     public void AddGoldPerClickBonusPercent(float percent)
     {
         goldPerClickBonusPercent += percent;
@@ -497,7 +435,7 @@ public class GameManager : MonoBehaviour
         SaveGame();
     }
 
-    /// <summary>Concede permanentemente +percent% de ouro por segundo (escolha da tela pos-Horda).</summary>
+    // Aplica o bônus permanente de produção automática.
     public void AddGoldPerSecondBonusPercent(float percent)
     {
         goldPerSecondBonusPercent += percent;
@@ -506,28 +444,28 @@ public class GameManager : MonoBehaviour
         SaveGame();
     }
 
-    /// <summary>Concede ouro bonus (ex: recompensa por limpar uma Horda). Conta como ouro total ganho.</summary>
     public void AddBonusGold(double amount)
     {
-        if (amount <= 0) return;
+        if (amount <= 0 || double.IsNaN(amount) || double.IsInfinity(amount)) return;
 
-        gold += amount;
-        totalGoldEarned += amount;
+        gold = Math.Min(MaxEconomyValue,gold+amount);
+        totalGoldEarned = Math.Min(MaxEconomyValue,totalGoldEarned+amount);
         OnGoldChanged?.Invoke(gold);
         OnTotalGoldEarnedChanged?.Invoke(totalGoldEarned);
         hasUnsavedChanges = true;
     }
 
-    /// <summary>Remove ouro (ex: penalidade por falhar uma Horda). Nao mexe no total ganho (historico).</summary>
+    // Desconta ouro sem alterar o histórico de ganhos.
     public void RemoveGold(double amount)
     {
-        if (amount <= 0) return;
+        if (amount <= 0 || double.IsNaN(amount) || double.IsInfinity(amount)) return;
 
         gold = Math.Max(0, gold - amount);
         OnGoldChanged?.Invoke(gold);
         hasUnsavedChanges = true;
     }
 
+    // Registra a vitória quando a condição final é cumprida.
     public bool TryCompleteCampaign(int defeatedEnemyTier)
     {
         if (CampaignCompleted || !CampaignRules.IsVictory(HammerTier, defeatedEnemyTier, true)) return false;
@@ -538,55 +476,62 @@ public class GameManager : MonoBehaviour
         return true;
     }
 
+    // Salva o ouro, as melhorias e a conclusão da campanha.
+    public void SaveProgress() => SaveGame();
+
     private void SaveGame()
     {
-        PlayerPrefs.SetInt(KEY_CAMPAIGN_COMPLETED, CampaignCompleted ? 1 : 0);
-        // Usamos string (InvariantCulture) em vez de float pra nao perder precisao
-        // quando o numero de ouro ficar bem grande.
-        PlayerPrefs.SetString(KEY_GOLD, gold.ToString(CultureInfo.InvariantCulture));
-        PlayerPrefs.SetString(KEY_TOTAL_GOLD_EARNED, totalGoldEarned.ToString(CultureInfo.InvariantCulture));
-        PlayerPrefs.SetString(KEY_HORDE_CLICK_BONUS, goldPerClickBonusPercent.ToString(CultureInfo.InvariantCulture));
-        PlayerPrefs.SetString(KEY_HORDE_SECOND_BONUS, goldPerSecondBonusPercent.ToString(CultureInfo.InvariantCulture));
+        if(Upgrades==null || Instance!=this)return;
+        ProgressPrefs.SetInt(KEY_CAMPAIGN_COMPLETED, CampaignCompleted ? 1 : 0);
+
+        ProgressPrefs.SetString(KEY_GOLD, gold.ToString(CultureInfo.InvariantCulture));
+        ProgressPrefs.SetString(KEY_TOTAL_GOLD_EARNED, totalGoldEarned.ToString(CultureInfo.InvariantCulture));
+        ProgressPrefs.SetString(KEY_HORDE_CLICK_BONUS, goldPerClickBonusPercent.ToString(CultureInfo.InvariantCulture));
+        ProgressPrefs.SetString(KEY_HORDE_SECOND_BONUS, goldPerSecondBonusPercent.ToString(CultureInfo.InvariantCulture));
 
         foreach (var u in Upgrades)
         {
-            PlayerPrefs.SetInt("up_" + u.id + "_level", u.level);
-            PlayerPrefs.SetString("up_" + u.id + "_cost", u.currentCost.ToString(CultureInfo.InvariantCulture));
+            ProgressPrefs.SetInt("up_" + u.id + "_level", u.level);
+            ProgressPrefs.SetString("up_" + u.id + "_cost", u.currentCost.ToString(CultureInfo.InvariantCulture));
         }
 
-        PlayerPrefs.Save();
+        ProgressPrefs.Save();
+        hasUnsavedChanges=false;autosaveTimer=0;
     }
 
+    static double ReadSavedNumber(string key,double fallback)
+    {
+        if(!double.TryParse(ProgressPrefs.GetString(key,""),NumberStyles.Float,CultureInfo.InvariantCulture,out double value)
+            || double.IsNaN(value)||double.IsInfinity(value)||value<0)return fallback;
+        return Math.Min(MaxEconomyValue,value);
+    }
+    static double RebuildCost(UpgradeDefinition upgrade)
+    {
+        double cost=upgrade.baseCost;
+        for(int i=0;i<upgrade.level;i++)
+        {cost=Math.Ceiling(cost*upgrade.costMultiplier);if(cost>=MaxEconomyValue)return MaxEconomyValue;}
+        return cost;
+    }
+
+    // Carrega o progresso salvo.
     private void LoadGame()
     {
-        CampaignCompleted = PlayerPrefs.GetInt(KEY_CAMPAIGN_COMPLETED, 0) == 1;
-        gold = PlayerPrefs.HasKey(KEY_GOLD)
-            ? double.Parse(PlayerPrefs.GetString(KEY_GOLD), CultureInfo.InvariantCulture)
-            : 0;
+        CampaignCompleted = ProgressPrefs.GetInt(KEY_CAMPAIGN_COMPLETED, 0) == 1;
+        gold = ReadSavedNumber(KEY_GOLD,0);
 
-        // Jogos salvos antes da Horda existir nao tem esse valor gravado -
-        // nesse caso comeca do ouro atual (nao do zero), pra nao forcar o
-        // jogador a esperar 10k de novo so porque atualizou o jogo.
-        totalGoldEarned = PlayerPrefs.HasKey(KEY_TOTAL_GOLD_EARNED)
-            ? double.Parse(PlayerPrefs.GetString(KEY_TOTAL_GOLD_EARNED), CultureInfo.InvariantCulture)
-            : gold;
+        totalGoldEarned = Math.Max(gold,ReadSavedNumber(KEY_TOTAL_GOLD_EARNED,gold));
 
-        goldPerClickBonusPercent = PlayerPrefs.HasKey(KEY_HORDE_CLICK_BONUS)
-            ? float.Parse(PlayerPrefs.GetString(KEY_HORDE_CLICK_BONUS), CultureInfo.InvariantCulture)
-            : 0f;
-        goldPerSecondBonusPercent = PlayerPrefs.HasKey(KEY_HORDE_SECOND_BONUS)
-            ? float.Parse(PlayerPrefs.GetString(KEY_HORDE_SECOND_BONUS), CultureInfo.InvariantCulture)
-            : 0f;
+        goldPerClickBonusPercent = (float)Math.Min(1000000,ReadSavedNumber(KEY_HORDE_CLICK_BONUS,0));
+        goldPerSecondBonusPercent = (float)Math.Min(1000000,ReadSavedNumber(KEY_HORDE_SECOND_BONUS,0));
 
         foreach (var u in Upgrades)
         {
             string levelKey = "up_" + u.id + "_level";
             string costKey = "up_" + u.id + "_cost";
 
-            u.level = PlayerPrefs.HasKey(levelKey) ? PlayerPrefs.GetInt(levelKey) : 0;
-            u.currentCost = PlayerPrefs.HasKey(costKey)
-                ? double.Parse(PlayerPrefs.GetString(costKey), CultureInfo.InvariantCulture)
-                : u.baseCost;
+            u.level = Mathf.Clamp(ProgressPrefs.GetInt(levelKey,0),0,u.maxLevel>0?u.maxLevel:1000000);
+            u.currentCost = ReadSavedNumber(costKey,-1);
+            if(u.currentCost<u.baseCost)u.currentCost=RebuildCost(u);
         }
     }
 
@@ -600,11 +545,18 @@ public class GameManager : MonoBehaviour
         SaveGame();
     }
 
-    /// <summary>Util pra zerar o progresso durante testes (nao chamado por nada ainda).</summary>
+    private void OnDestroy()
+    {
+        if(Instance!=this)return;
+        SaveGame();Instance=null;
+    }
+
     [ContextMenu("Resetar progresso")]
+    // Zera o progresso da partida.
     public void ResetProgress()
     {
-        PlayerPrefs.DeleteAll();
+        foreach(string key in new[]{KEY_CAMPAIGN_COMPLETED,KEY_GOLD,KEY_TOTAL_GOLD_EARNED,KEY_HORDE_CLICK_BONUS,KEY_HORDE_SECOND_BONUS,"bc_next_horde","forge_pending_gold","forge_last_reward","local_horde_encounter","local_horde_result","local_horde_tier"})ProgressPrefs.DeleteKey(key);
+        foreach(var upgrade in Upgrades){ProgressPrefs.DeleteKey("up_"+upgrade.id+"_level");ProgressPrefs.DeleteKey("up_"+upgrade.id+"_cost");}
         CampaignCompleted = false;
         BuildCatalog();
         gold = 0;
@@ -619,5 +571,7 @@ public class GameManager : MonoBehaviour
         OnTotalGoldEarnedChanged?.Invoke(totalGoldEarned);
         OnUpgradeChanged?.Invoke();
         OnStaminaChanged?.Invoke(currentStamina, MaxStamina);
+        SaveGame();
     }
 }
+

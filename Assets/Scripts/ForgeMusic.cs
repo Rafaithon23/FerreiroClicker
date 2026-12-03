@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-/// <summary>Trilha persistente com volumes por contexto e sobreposição nos loops.</summary>
 public sealed class ForgeMusic : MonoBehaviour
 {
     public static ForgeMusic Instance { get; private set; }
@@ -23,6 +22,7 @@ public sealed class ForgeMusic : MonoBehaviour
     private static void ResetInstance() { Instance = null; }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
+    // Cria o controlador de música.
     private static void Bootstrap()
     {
         if (Instance == null) new GameObject("ForgeMusic").AddComponent<ForgeMusic>();
@@ -54,7 +54,7 @@ public sealed class ForgeMusic : MonoBehaviour
         battleMix = Mathf.MoveTowards(battleMix, combat ? 1f : 0f, dt / Mathf.Max(.1f, battleTransitionSeconds));
         daybreakLevel = Mathf.MoveTowards(daybreakLevel, menu ? menuVolume : gameVolume,
             dt * Mathf.Max(menuVolume, gameVolume) / Mathf.Max(.1f, volumeTransitionSeconds));
-        // Curva suave nas extremidades, sem somar os dois volumes máximos no meio.
+
         float blend = Mathf.SmoothStep(0f, 1f, battleMix);
         daybreak.Tick(daybreakLevel * (1f - blend) * introduction, true);
         valor.Tick(battleVolume * blend * introduction, combat || battleMix > 0f);
@@ -83,8 +83,7 @@ public sealed class ForgeMusic : MonoBehaviour
             this.clip = clip;
             start = 0f;
             end = Mathf.Min(clip.length, loopEnd);
-            // Valores medidos antes da otimização: não percorre milhões de
-            // amostras nem descomprime as duas músicas na abertura.
+
             gain = normalization;
             overlap = Mathf.Min(Mathf.Max(.1f, fade), (end - start) / 4f);
             for (int i = 0; i < sources.Length; i++)
@@ -104,6 +103,7 @@ public sealed class ForgeMusic : MonoBehaviour
                 "s, ganho " + gain.ToString("F2"));
         }
 
+        // Controla a reprodução e a sobreposição entre os loops.
         public void Tick(float volume, bool running)
         {
             if (!Available || clip.loadState == AudioDataLoadState.Failed) return;
@@ -119,7 +119,7 @@ public sealed class ForgeMusic : MonoBehaviour
                 sources[current].Play();
                 started = true;
                 paused = false;
-                return; // Deixa o stream iniciar antes de verificar o fim do loop.
+                return;  
             }
             else if (paused)
             {

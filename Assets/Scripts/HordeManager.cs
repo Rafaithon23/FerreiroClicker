@@ -4,34 +4,6 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-/// <summary>
-/// PROTOTIPO (sem sprite de proposito, so pra testar a mecanica): a cada
-/// marco do ouro ATUAL exibido na tela (GameManager.Gold - o saldo que
-/// sobe e desce quando voce compra upgrade) dispara uma "Horda":
-/// escurece a tela, mostra um aviso, faz surgir um bando de inimigos
-/// (circulos coloridos, cada um com um efeito de escala/fade "PUF" na
-/// posicao final) que o jogador martela um por um antes do tempo acabar.
-/// Durante a horda a bigorna fica desativada (ver o check em
-/// AnvilClicker.Update()) - o jogador so pode "atacar" os inimigos.
-///
-/// Os marcos sao uma lista configuravel (ex: 100, 250, 500, 1000, 5000,
-/// 10000, 20000, 40000 - nao precisa ser multiplo nem dobrar certinho,
-/// e so pra dar uma "sensacao" de progressao gostosa). Depois que a lista
-/// configurada no Inspector acaba, a Horda continua sozinha repetindo o
-/// mesmo padrao de crescimento entre os ultimos marcos da lista.
-///
-/// Se limpar todos a tempo: aparece uma tela pra escolher entre 2 bonus
-/// PERMANENTES (fica salvo, nunca expira): +X% de ouro por martelada ou
-/// +Y% de ouro dos trabalhadores (producao passiva). Se o tempo acabar com
-/// inimigo sobrando: perde uma % do ouro atual (failPenaltyPercent) e a
-/// horda vai embora sem bonus.
-///
-/// COMO USAR: cria um GameObject vazio na cena (ex: "HordeManager") e
-/// arrasta este script nele. Nao precisa configurar/arrastar mais nada -
-/// a UI (escurecido, aviso, timer, tela de escolha) e os inimigos sao
-/// criados em runtime. Os numeros abaixo ficam expostos no Inspector pra
-/// ajustar sem mexer em codigo.
-/// </summary>
 public class HordeManager : MonoBehaviour
 {
     public static HordeManager Instance { get; private set; }
@@ -100,13 +72,11 @@ public class HordeManager : MonoBehaviour
 
     public State CurrentState { get; private set; } = State.Idle;
     public bool IsHordeActive => CurrentState == State.Active;
-    /// <summary>True durante TODO o evento de horde (escurecendo, aviso, luta
-    /// e resolucao) - nao so a luta em si. Usado pra travar o martelo e
-    /// congelar o contador de ouro assim que o marco e cruzado.</summary>
+
     public bool IsHordeInProgress => CurrentState != State.Idle && CurrentState != State.Cooldown;
 
     private double nextThreshold;
-    private int hordeNumber; // 1 = primeira horda, 2 = segunda, etc. (gatilho + escala de dificuldade)
+    private int hordeNumber;  
     private readonly List<EnemyTarget> activeEnemies = new List<EnemyTarget>();
 
     private Canvas canvas;
@@ -128,16 +98,9 @@ public class HordeManager : MonoBehaviour
     private float battleTimeLimit;
     private Sprite rewardCardSprite;
 
-    // Progressao tematica dos inimigos por marco de ouro atingido (baseado
-    // na ficha de referencia que o jogador mandou: 10k goblins, 20k orcs,
-    // 40k esqueletos, 60k zumbis, 100k+ cavaleiros negros). So cor + nome
-    // por enquanto (os sprites de verdade ainda sao os circulos placeholder
-    // - troca aqui quando tiver os PNGs com fundo transparente).
     private static readonly string[] TierNames =
         { "GOBLINS", "ORCS", "ESQUELETOS", "ZUMBIS", "CAVALEIROS NEGROS" };
 
-    // Frase de derrota (quando sobra inimigo e perde ouro) - uma por tier,
-    // pra combinar com o "jeito" de cada inimigo em vez de uma frase generica.
     private static readonly string[] TierLootMessages =
     {
         "OS GOBLINS SAQUEARAM A FORJA",
@@ -147,8 +110,6 @@ public class HordeManager : MonoBehaviour
         "OS CAVALEIROS NEGROS CONQUISTARAM A FORJA",
     };
 
-    // Frase quando o tempo acaba mas nao tinha mais ouro pra roubar (penalty = 0)
-    // - tambem uma por tier.
     private static readonly string[] TierEscapeMessages =
     {
         "OS GOBLINS FUGIRAM COM O QUE PUDERAM!",
@@ -159,22 +120,19 @@ public class HordeManager : MonoBehaviour
     };
     private static readonly Color[] TierColors =
     {
-        new Color(0.45f, 0.65f, 0.25f), // goblin - verde claro
-        new Color(0.28f, 0.42f, 0.18f), // orc - verde escuro
-        new Color(0.80f, 0.75f, 0.60f), // esqueleto - osso
-        new Color(0.42f, 0.52f, 0.40f), // zumbi - verde acinzentado
-        new Color(0.32f, 0.09f, 0.09f), // cavaleiro negro - vermelho escuro
+        new Color(0.45f, 0.65f, 0.25f),  
+        new Color(0.28f, 0.42f, 0.18f),  
+        new Color(0.80f, 0.75f, 0.60f),  
+        new Color(0.42f, 0.52f, 0.40f),  
+        new Color(0.32f, 0.09f, 0.09f),  
     };
     private int currentTier;
 
-    // Sprites de verdade (Assets/Resources/Enemies/*.png, com fundo
-    // removido). Se algum nao for encontrado (ex: ainda nao importado),
-    // cai de volta pro circulo placeholder tingido da cor do tier.
     private static readonly string[] TierResourceNames =
         { "Enemies/goblin", "Enemies/orc", "Enemies/skeleton", "Enemies/zombie", "Enemies/dark_knight" };
     private Sprite[] tierSprites;
 
-    /// <summary>Vida de cada inimigo da horda atual - cresce com o tier (goblin tem menos, cavaleiro negro tem mais), pra combinar com os upgrades de martelo da loja.</summary>
+    // Calcula a vida dos inimigos para a horda atual.
     private int GetEffectiveHp()
     {
         int hp = Mathf.Max(1, hpPerEnemy + currentTier * hpIncreasePerTier);
@@ -183,7 +141,7 @@ public class HordeManager : MonoBehaviour
         return hp;
     }
 
-    /// <summary>Qual "tipo" de horde deveria aparecer pro valor de ouro atual (ver TierNames/TierColors).</summary>
+    // Escolhe o tipo de inimigo conforme o ouro.
     private int GetEnemyTier(double currentGold)
     {
         if (currentGold < 20000) return 0;
@@ -193,9 +151,6 @@ public class HordeManager : MonoBehaviour
         return 4;
     }
 
-    // Timer e penalidade ficam mais duros conforme o numero da horda sobe -
-    // sempre com piso/teto pra continuar justo (pedido do Rafael: "de um
-    // jeito que fique justo ainda").
     private float GetEffectiveTimeLimit()
     {
         float reduced = timeLimitSeconds - (hordeNumber - 1) * timeReductionPerHorde;
@@ -209,8 +164,6 @@ public class HordeManager : MonoBehaviour
         return Mathf.Min(maxFailPenaltyPercent, increased);
     }
 
-    // Recompensa tambem cresce um pouco por horda vencida (sempre com teto,
-    // pra nao virar bola de neve ja que o bonus e permanente e acumula).
     private float GetEffectiveGoldPerClickBuffPercent()
     {
         float increased = goldPerClickBuffPercent + (hordeNumber - 1) * goldPerClickBuffIncreasePerHorde;
@@ -253,8 +206,13 @@ public class HordeManager : MonoBehaviour
         {
             InitThresholdState(GameManager.Instance.Gold);
             GameManager.Instance.OnGoldChanged += HandleGoldChanged;
-            // Confere de cara (ex: save antigo que ja passou de algum marco).
-            HandleGoldChanged(GameManager.Instance.Gold);
+
+            if(ForgeDefense.LocalHordeFlow.Pending)
+            {
+                CurrentState=State.Resolving;
+                StartCoroutine(ResumeLocalHorde());
+            }
+            else HandleGoldChanged(GameManager.Instance.Gold);
         }
     }
 
@@ -270,37 +228,17 @@ public class HordeManager : MonoBehaviour
         }
     }
 
-    /// <summary>
-    /// Calcula a PROXIMA horda (numero + marco) ainda nao atingida a partir
-    /// do ouro ATUAL exibido na tela (ex: se o jogador ja tem 600 de ouro e
-    /// os marcos sao 100/250/500/1000..., as 3 primeiras ja foram
-    /// "passadas" - a proxima e a 4a, em 1000). Isso so decide o PONTO DE
-    /// PARTIDA ao carregar o jogo - uma vez disparada, cada marco nunca
-    /// volta a disparar de novo, mesmo que o ouro suba e desca depois.
-    /// </summary>
     private void InitThresholdState(double currentGold)
     {
-        hordeNumber = Mathf.Clamp(PlayerPrefs.GetInt(NextHordeKey, 1), 1, 10000);
+        hordeNumber = Mathf.Clamp(ProgressPrefs.GetInt(NextHordeKey, 1), 1, 10000);
         nextThreshold = GetThresholdForHorde(hordeNumber);
-        while (nextThreshold <= currentGold)
-        {
-            hordeNumber++;
-            nextThreshold = GetThresholdForHorde(hordeNumber);
-        }
     }
 
-    /// <summary>
-    /// Marco de ouro total ganho necessario pra disparar a horda numero n
-    /// (1-based). Os primeiros vem direto do array "thresholds" (editavel
-    /// no Inspector). Depois que a lista acaba, continua a progressao
-    /// sozinha repetindo, em ciclo, as MESMAS proporcoes entre os marcos
-    /// configurados (ex: se os ultimos saltos foram x2, continua dobrando).
-    /// </summary>
     private double GetThresholdForHorde(int n)
     {
         if (thresholds == null || thresholds.Length == 0)
         {
-            return 10000 * Math.Pow(2, n - 1); // fallback de seguranca
+            return 10000 * Math.Pow(2, n - 1);  
         }
 
         if (n <= thresholds.Length)
@@ -312,7 +250,7 @@ public class HordeManager : MonoBehaviour
 
         if (thresholds.Length < 2)
         {
-            // so 1 marco configurado - nao da pra extrair um padrao, dobra.
+
             return value * Math.Pow(2, n - thresholds.Length);
         }
 
@@ -327,22 +265,49 @@ public class HordeManager : MonoBehaviour
         return value;
     }
 
-    /// <summary>
-    /// Dispara a horda no EXATO instante em que o ouro exibido na tela
-    /// cruza o marco - e o primeiro passo do RunHorde() ja marca o estado
-    /// como "nao mais Idle" antes de qualquer frame seguinte, entao o
-    /// contador de ouro (GameManager.Update) e o martelo na bigorna
-    /// congelam a partir desse exato valor.
-    /// </summary>
+    // Inicia a horda quando o ouro alcança o próximo marco.
     private void HandleGoldChanged(double currentGold)
     {
         if (CurrentState != State.Idle || (GameManager.Instance != null && GameManager.Instance.CampaignCompleted)) return;
         if (currentGold >= nextThreshold)
         {
-            StartCoroutine(RunHorde());
+            CurrentState=State.Darkening;
+            ShopManager.Instance?.CloseShop();
+            ForgeDefense.LocalHordeFlow.Begin(hordeNumber,GetEnemyTier(currentGold));
         }
     }
 
+    private IEnumerator ResumeLocalHorde()
+    {
+        if(ForgeDefense.LocalHordeFlow.Result==0)
+        {
+            UnityEngine.SceneManagement.SceneManager.LoadScene("ForgeDefense");yield break;
+        }
+        currentTier=ProgressPrefs.GetInt(ForgeDefense.LocalHordeFlow.TierKey);
+        bool victory=ForgeDefense.LocalHordeFlow.Result==1;
+        if(victory)
+        {
+            if(GameManager.Instance!=null&&GameManager.Instance.TryCompleteCampaign(currentTier))
+            {
+                ForgeDefense.LocalHordeFlow.Clear();yield break;
+            }
+            yield return ShowBuffChoice();
+        }
+        else if(ForgeDefense.LocalHordeFlow.Result==2)
+        {
+            // Consume the outcome before applying a penalty so a reload cannot apply it twice.
+            ProgressPrefs.SetInt(ForgeDefense.LocalHordeFlow.ResultKey,3);ProgressPrefs.Save();
+            GameManager.Instance?.RemoveGold(GameManager.Instance.Gold*GetEffectivePenaltyPercent());
+            GameManager.Instance?.SaveProgress();
+        }
+        hordeNumber=Mathf.Max(hordeNumber,ProgressPrefs.GetInt(ForgeDefense.LocalHordeFlow.EncounterKey))+1;
+        nextThreshold=GetThresholdForHorde(hordeNumber);ProgressPrefs.SetInt(NextHordeKey,hordeNumber);
+        ForgeDefense.LocalHordeFlow.Clear();
+        CurrentState=State.Cooldown;yield return new WaitForSeconds(cooldownAfterHorde);
+        CurrentState=State.Idle;if(GameManager.Instance!=null)HandleGoldChanged(GameManager.Instance.Gold);
+    }
+
+    // Controla o aviso, o combate e o resultado da horda.
     private IEnumerator RunHorde()
     {
         ShopManager.Instance?.CloseShop();
@@ -407,24 +372,21 @@ public class HordeManager : MonoBehaviour
 
         CurrentState = State.Cooldown;
 
-        // Avanca pro proximo marco da lista (ou da progressao estendida),
-        // independente de vitoria ou derrota.
         hordeNumber++;
         nextThreshold = GetThresholdForHorde(hordeNumber);
-        PlayerPrefs.SetInt(NextHordeKey, hordeNumber);
-        PlayerPrefs.Save();
+        ProgressPrefs.SetInt(NextHordeKey, hordeNumber);
+        ProgressPrefs.Save();
 
         yield return new WaitForSeconds(Mathf.Max(0, cooldownAfterHorde));
         CurrentState = State.Idle;
 
-        // Caso o jogador ja tenha passado de mais de um marco de uma vez
-        // (ex: ouro passivo alto), encadeia a proxima horda.
         if (GameManager.Instance != null)
         {
             HandleGoldChanged(GameManager.Instance.Gold);
         }
     }
 
+    // Mostra as opções de recompensa pela vitória.
     private IEnumerator ShowBuffChoice()
     {
         choiceMade = false;
@@ -438,6 +400,7 @@ public class HordeManager : MonoBehaviour
         if (choicePanel != null) choicePanel.SetActive(false);
     }
 
+    // Cria e configura os inimigos da horda.
     private void SpawnEnemies()
     {
         activeEnemies.Clear();
@@ -471,12 +434,13 @@ public class HordeManager : MonoBehaviour
             if (tierSprite != null)
             {
                 img.sprite = tierSprite;
+                img.material = Resources.Load<Material>(TierResourceNames[currentTier]+"_pixel");
                 img.color = Color.white;
                 rt.sizeDelta = GetSpriteDisplaySize(tierSprite, 110f);
             }
             else
             {
-                // fallback: ainda nao tem o PNG desse tier em Resources/Enemies
+
                 img.sprite = GetPlaceholderSprite();
                 img.color = TierColors[currentTier];
                 rt.sizeDelta = new Vector2(90, 90);
@@ -485,9 +449,6 @@ public class HordeManager : MonoBehaviour
             Button btn = go.AddComponent<Button>();
             btn.targetGraphic = img;
 
-            // Faz os golpes reagirem a posicao VISUAL da cabeca do martelo
-            // (em vez do cursor real, escondido e deslocado) - o mesmo
-            // sistema que os outros botoes do jogo ja usam.
             go.AddComponent<HammerClickTarget>();
 
             float targetHeight = Mathf.Min(110f, Mathf.Max(36f, Mathf.Min(spacingX, spacingY) * .72f));
@@ -501,11 +462,13 @@ public class HordeManager : MonoBehaviour
         }
     }
 
+    // Retira o inimigo derrotado da lista de alvos.
     public void OnEnemyDefeated(EnemyTarget enemy)
     {
         activeEnemies.Remove(enemy);
     }
 
+    // Remove os inimigos restantes ao encerrar a batalha.
     private void ClearRemainingEnemies()
     {
         foreach (var e in activeEnemies)
@@ -551,9 +514,7 @@ public class HordeManager : MonoBehaviour
         banner.alignment = TextAnchor.MiddleCenter;
         banner.color = new Color(1f, 0.85f, 0.3f);
         banner.supportRichText = true;
-        // Frases maiores (ex: as novas mensagens por tier + valor de ouro) podem
-        // quebrar em 2 linhas - sem isso o Text corta a segunda linha (era o bug
-        // relatado: a frase aparecia cortada no meio).
+
         banner.horizontalOverflow = HorizontalWrapMode.Wrap;
         banner.verticalOverflow = VerticalWrapMode.Overflow;
         banner.text = "";
@@ -576,17 +537,13 @@ public class HordeManager : MonoBehaviour
         BuildCombatPresentation(overlayGo.transform);
         BuildChoiceUi(overlayGo.transform);
 
-        // O cursor (martelo/luva) e filho direto do Canvas tambem - sem isso
-        // ele ficaria por baixo do escurecido e pareceria "apagado" durante
-        // a horda. Forca ele a ficar sempre por cima de tudo (inclusive da
-        // tela de escolha de bonus).
         if (HammerFollowMouse.Instance != null)
         {
             HammerFollowMouse.Instance.transform.SetAsLastSibling();
         }
     }
 
-    /// <summary>Tela (escondida ate ser usada) com 2 botoes pra escolher o bonus permanente ao vencer uma horda.</summary>
+    // Monta a tela de escolha de bônus.
     private void BuildChoiceUi(Transform parent)
     {
         choicePanel = new GameObject("HordeChoicePanel", typeof(RectTransform));
@@ -627,6 +584,7 @@ public class HordeManager : MonoBehaviour
         buttonA.onClick.AddListener(() =>
         {
             if (choiceMade) return;
+            if(ForgeDefense.LocalHordeFlow.Pending)ProgressPrefs.SetInt(ForgeDefense.LocalHordeFlow.ResultKey,3);
             float percent = GetEffectiveGoldPerClickBuffPercent();
             GameManager.Instance?.AddGoldPerClickBonusPercent(percent);
             AnvilClicker.Instance?.SpawnFloatingText("+" + percent.ToString("0.#") + "% OURO/MARTELADA!");
@@ -638,6 +596,7 @@ public class HordeManager : MonoBehaviour
         buttonB.onClick.AddListener(() =>
         {
             if (choiceMade) return;
+            if(ForgeDefense.LocalHordeFlow.Pending)ProgressPrefs.SetInt(ForgeDefense.LocalHordeFlow.ResultKey,3);
             float percent = GetEffectiveGoldPerSecondBuffPercent();
             GameManager.Instance?.AddGoldPerSecondBonusPercent(percent);
             AnvilClicker.Instance?.SpawnFloatingText("+" + percent.ToString("0.#") + "% OURO/TRABALHADORES!");
@@ -797,7 +756,7 @@ public class HordeManager : MonoBehaviour
         timeFill.rectTransform.offsetMin = timeFill.rectTransform.offsetMax = Vector2.zero;
         timeFill.type = Image.Type.Filled;
         timeFill.fillMethod = Image.FillMethod.Horizontal; timeFill.fillOrigin = 0; timeFill.raycastTarget = false;
-        // A full solid rect is used for the timer instead of the circular fallback sprite.
+
         timeFill.sprite = Sprite.Create(Texture2D.whiteTexture, new Rect(0, 0, Texture2D.whiteTexture.width, Texture2D.whiteTexture.height), new Vector2(.5f, .5f));
         track.gameObject.SetActive(false);
     }
@@ -813,7 +772,7 @@ public class HordeManager : MonoBehaviour
         if (timeFill != null) timeFill.transform.parent.localScale = Vector3.one * Mathf.Clamp((area.x - 48) / 600, .1f, 1);
     }
 
-    /// <summary>Mantem a proporcao original do sprite, encaixando na altura alvo (em pixels de UI).</summary>
+    // Ajusta o tamanho do sprite mantendo a proporção.
     private Vector2 GetSpriteDisplaySize(Sprite sprite, float targetHeight)
     {
         float ratio = sprite.rect.width / sprite.rect.height;
@@ -846,3 +805,5 @@ public class HordeManager : MonoBehaviour
         return placeholderSprite;
     }
 }
+
+

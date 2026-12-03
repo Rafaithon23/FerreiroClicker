@@ -1,20 +1,9 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
+using System.Collections.Generic;
 
-/// <summary>
-/// Faz este botao "clicar" quando a cabeca do martelo (ou a luva, se estiver
-/// vazia - ex: no menu) encostar nele no instante do clique, em vez de
-/// depender da posicao real (escondida) do cursor do Windows, que fica
-/// deslocada da luva desenhada na tela. Mesmo principio usado na bigorna
-/// (ver AnvilClicker.cs).
-///
-/// Coloque este script em QUALQUER GameObject que tenha um Button - ele
-/// pega o RectTransform e o Button sozinho, nao precisa arrastar nada no
-/// Inspector. Ele tambem desliga o "Raycast Target" da imagem do botao,
-/// pra o clique normal de UI (baseado no cursor real) nao disparar de novo
-/// junto com este script e acabar clicando 2x.
-/// </summary>
 [RequireComponent(typeof(RectTransform))]
 [RequireComponent(typeof(Button))]
 public class HammerClickTarget : MonoBehaviour
@@ -24,15 +13,13 @@ public class HammerClickTarget : MonoBehaviour
 
     private RectTransform rectTransform;
     private Button button;
+    readonly List<RaycastResult> hits=new List<RaycastResult>();
 
     private void Awake()
     {
         rectTransform = GetComponent<RectTransform>();
         button = GetComponent<Button>();
 
-        // Evita clique duplicado: o clique normal de UI (via EventSystem,
-        // baseado no cursor real escondido) fica desligado - so este script
-        // decide se o botao foi "encostado" pela luva/martelo.
         Graphic graphic = GetComponent<Graphic>();
         if (graphic != null)
         {
@@ -44,25 +31,41 @@ public class HammerClickTarget : MonoBehaviour
     {
         if (SceneTransition.Instance != null && SceneTransition.Instance.IsTransitioning) return;
         if (Mouse.current == null || !Mouse.current.leftButton.wasPressedThisFrame) return;
-        if (button == null || !button.interactable) return;
+        if (button == null || !button.interactable || !button.IsActive()) return;
         if (HammerFollowMouse.Instance == null) return;
         if (HammerFollowMouse.Instance.JustPickedUpThisFrame) return;
 
         Vector2 screenPos = HammerFollowMouse.Instance.GetHammerHeadScreenPosition();
-        if (IsPointOverButton(screenPos))
+        if (IsPointOverButton(screenPos) && !BlockedByOverlay(screenPos))
         {
             button.onClick.Invoke();
         }
     }
 
+    private bool BlockedByOverlay(Vector2 screenPos)
+    {
+        if(EventSystem.current==null)return false;
+        var pointer=new PointerEventData(EventSystem.current){position=screenPos};hits.Clear();
+        EventSystem.current.RaycastAll(pointer,hits);
+        if(hits.Count==0)return false;
+        var top=hits[0].gameObject.transform;
+        return top!=transform&&!top.IsChildOf(transform)&&!transform.IsChildOf(top);
+    }
+
+    private Camera EventCamera
+    {
+        get{var canvas=GetComponentInParent<Canvas>();return canvas!=null&&canvas.renderMode!=RenderMode.ScreenSpaceOverlay?canvas.worldCamera:null;}
+    }
+
+    // Verifica o contato da luva ou do martelo com o botão.
     private bool IsPointOverButton(Vector2 screenPos)
     {
         if (hitPadding <= 0f)
         {
-            return RectTransformUtility.RectangleContainsScreenPoint(rectTransform, screenPos, null);
+            return RectTransformUtility.RectangleContainsScreenPoint(rectTransform, screenPos, EventCamera);
         }
 
-        if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, screenPos, null, out Vector2 localPoint))
+        if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, screenPos, EventCamera, out Vector2 localPoint))
         {
             return false;
         }

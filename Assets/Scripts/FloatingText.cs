@@ -18,6 +18,7 @@ public class FloatingText : MonoBehaviour
         restScale = transform.localScale;
     }
 
+    // Configura o texto e o destaque de golpes críticos.
     public void Setup(string text, bool critical = false)
     {
         textMesh.text = text;
@@ -53,6 +54,7 @@ public class FloatingText : MonoBehaviour
         StartCoroutine(FloatAndFade());
     }
 
+    // Move o texto para cima até desaparecer.
     private IEnumerator FloatAndFade()
     {
         float elapsed = 0f;

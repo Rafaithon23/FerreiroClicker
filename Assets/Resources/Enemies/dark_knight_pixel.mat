@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: dark_knight_pixel
+  m_Shader: {fileID: 4800000, guid: ced286022aa649b478074935a4c17c53, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Palette0: {r: 0.061065294, g: 0.03893299, b: 0.050560437, a: 1}
+    - _Palette1: {r: 0.9440684, g: 0.87858796, b: 0.88272977, a: 1}
+    - _Palette10: {r: 0.052175205, g: 0.0028642376, b: 0.004655606, a: 1}
+    - _Palette11: {r: 0.13606167, g: 0.03764478, b: 0.020323899, a: 1}
+    - _Palette12: {r: 0.45766672, g: 0.24271496, b: 0.14832643, a: 1}
+    - _Palette13: {r: 0.13746737, g: 0.08894744, b: 0.10662583, a: 1}
+    - _Palette14: {r: 0.3054695, g: 0.004183486, b: 0.009219992, a: 1}
+    - _Palette15: {r: 0.44875035, g: 0.36220315, b: 0.37855902, a: 1}
+    - _Palette2: {r: 0.7932451, g: 0.39936155, b: 0.18614352, a: 1}
+    - _Palette3: {r: 0.5994057, g: 0.008712825, b: 0.013946805, a: 1}
+    - _Palette4: {r: 0.0029991502, g: 0.002108701, b: 0.002567825, a: 1}
+    - _Palette5: {r: 0.25683513, g: 0.17477635, b: 0.20104256, a: 1}
+    - _Palette6: {r: 0.13805671, g: 0.0028531516, b: 0.0063736048, a: 1}
+    - _Palette7: {r: 0.73837763, g: 0.65881205, b: 0.674214, a: 1}
+    - _Palette8: {r: 0.36980945, g: 0.12439369, b: 0.05541861, a: 1}
+    - _Palette9: {r: 0.023040747, g: 0.014655864, b: 0.020570548, a: 1}
+    - _PixelResolution: {r: 64, g: 89, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

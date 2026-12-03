@@ -1,0 +1,1820 @@
+fileFormatVersion: 2
+guid: 5a2684cfa777ab54597034fcedd97d5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3268985031603133832
+    second: BlacksmithAttack_0
+  - first:
+      213: 3183705815109396251
+    second: BlacksmithAttack_1
+  - first:
+      213: -9059459544576121405
+    second: BlacksmithAttack_2
+  - first:
+      213: 1382027651967446970
+    second: BlacksmithAttack_3
+  - first:
+      213: 4995052499313770858
+    second: BlacksmithAttack_4
+  - first:
+      213: -2661211532110942596
+    second: BlacksmithAttack_5
+  - first:
+      213: -3733141954954043770
+    second: BlacksmithAttack_6
+  - first:
+      213: 4667577648450464197
+    second: BlacksmithAttack_7
+  - first:
+      213: 3196919480352052599
+    second: BlacksmithAttack_8
+  - first:
+      213: 6216981382526379320
+    second: BlacksmithAttack_9
+  - first:
+      213: 6709859565518467881
+    second: BlacksmithAttack_10
+  - first:
+      213: -2231946408808216744
+    second: BlacksmithAttack_11
+  - first:
+      213: 7119427111738371891
+    second: BlacksmithAttack_12
+  - first:
+      213: -6569660077273098613
+    second: BlacksmithAttack_13
+  - first:
+      213: 5179065825998708000
+    second: BlacksmithAttack_14
+  - first:
+      213: 1281453566689439437
+    second: BlacksmithAttack_15
+  - first:
+      213: 1829068987589303883
+    second: BlacksmithAttack_16
+  - first:
+      213: -7089549751807659059
+    second: BlacksmithAttack_17
+  - first:
+      213: 2171864717088839141
+    second: BlacksmithAttack_18
+  - first:
+      213: -5679509683292326942
+    second: BlacksmithAttack_19
+  - first:
+      213: 5468435209886384752
+    second: BlacksmithAttack_20
+  - first:
+      213: -2323854257907991674
+    second: BlacksmithAttack_21
+  - first:
+      213: -2459899155001051192
+    second: BlacksmithAttack_22
+  - first:
+      213: 5407511148510861153
+    second: BlacksmithAttack_23
+  - first:
+      213: 8858486987583835252
+    second: BlacksmithAttack_24
+  - first:
+      213: -1048392860574617628
+    second: BlacksmithAttack_25
+  - first:
+      213: -8320315200403315115
+    second: BlacksmithAttack_26
+  - first:
+      213: 990249821541964000
+    second: BlacksmithAttack_27
+  - first:
+      213: 365614222709516482
+    second: BlacksmithAttack_28
+  - first:
+      213: -2456467035439437114
+    second: BlacksmithAttack_29
+  - first:
+      213: 6395761237910578353
+    second: BlacksmithAttack_30
+  - first:
+      213: 1248269364082377340
+    second: BlacksmithAttack_31
+  - first:
+      213: 9172260708210056258
+    second: BlacksmithAttack_32
+  - first:
+      213: -1934773107194686222
+    second: BlacksmithAttack_33
+  - first:
+      213: 8576994533821516549
+    second: BlacksmithAttack_34
+  - first:
+      213: -2088432434695573875
+    second: BlacksmithAttack_35
+  - first:
+      213: -3615679657538888034
+    second: BlacksmithAttack_36
+  - first:
+      213: 2498864131203943443
+    second: BlacksmithAttack_37
+  - first:
+      213: 2363631932329707849
+    second: BlacksmithAttack_38
+  - first:
+      213: -3275642721664050282
+    second: BlacksmithAttack_39
+  - first:
+      213: 1602379710951574013
+    second: BlacksmithAttack_40
+  - first:
+      213: -6781542739599174613
+    second: BlacksmithAttack_41
+  - first:
+      213: -1830290693128920893
+    second: BlacksmithAttack_42
+  - first:
+      213: 5142709432109296074
+    second: BlacksmithAttack_43
+  - first:
+      213: 2489949459939264427
+    second: BlacksmithAttack_44
+  - first:
+      213: 8184997049317418708
+    second: BlacksmithAttack_45
+  - first:
+      213: 2735062340349290892
+    second: BlacksmithAttack_46
+  - first:
+      213: -7567892951534707113
+    second: BlacksmithAttack_47
+  - first:
+      213: -5150170080503961474
+    second: BlacksmithAttack_48
+  - first:
+      213: 6435819122132058647
+    second: BlacksmithAttack_49
+  - first:
+      213: 5489592850840634859
+    second: BlacksmithAttack_50
+  - first:
+      213: -6210370089770064559
+    second: BlacksmithAttack_51
+  - first:
+      213: -2850701887189194877
+    second: BlacksmithAttack_52
+  - first:
+      213: 1146136582675645568
+    second: BlacksmithAttack_53
+  - first:
+      213: -579093128598380897
+    second: BlacksmithAttack_54
+  - first:
+      213: 6486852795793224676
+    second: BlacksmithAttack_55
+  - first:
+      213: -3789607701773344319
+    second: BlacksmithAttack_56
+  - first:
+      213: 3102208341280252660
+    second: BlacksmithAttack_57
+  - first:
+      213: -4341501809820560995
+    second: BlacksmithAttack_58
+  - first:
+      213: -3013255870522686260
+    second: BlacksmithAttack_59
+  - first:
+      213: 4513503903974781460
+    second: BlacksmithAttack_60
+  - first:
+      213: -1046165331954591022
+    second: BlacksmithAttack_61
+  - first:
+      213: -4128215558052873344
+    second: BlacksmithAttack_62
+  - first:
+      213: 5751361828726462153
+    second: BlacksmithAttack_63
+  - first:
+      213: -3554583173775336290
+    second: BlacksmithAttack_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlacksmithAttack_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1253
+        width: 149
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d16c00194cd5d20800000000000000
+      internalID: 3268985031603133832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_1
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1244
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17e0f2229bce2c20800000000000000
+      internalID: 3183705815109396251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1252
+        width: 151
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5a4841b85564280800000000000000
+      internalID: -9059459544576121405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_3
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 0
+        width: 203
+        height: 1437
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf6941c3d2fd2310800000000000000
+      internalID: 1382027651967446970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_4
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 1236
+        width: 159
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61460088cdf15540800000000000000
+      internalID: 4995052499313770858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_5
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1225
+        width: 133
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7eaa54163a711bd0800000000000000
+      internalID: -2661211532110942596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_6
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1244
+        width: 150
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e5bd6cb27313cc0800000000000000
+      internalID: -3733141954954043770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1061
+        width: 164
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c96171342196c040800000000000000
+      internalID: 4667577648450464197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_8
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1049
+        width: 176
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77519e1545dbd5c20800000000000000
+      internalID: 3196919480352052599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_9
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1225
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835a3b0e0a7274650800000000000000
+      internalID: 6216981382526379320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_10
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1059
+        width: 159
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9233c7779b53e1d50800000000000000
+      internalID: 6709859565518467881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_11
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 1095
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857074901988601e0800000000000000
+      internalID: -2231946408808216744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_12
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 1033
+        width: 163
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f637fdc394dc260800000000000000
+      internalID: 7119427111738371891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_13
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 867
+        width: 164
+        height: 356
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86521f97f0e3d4a0800000000000000
+      internalID: -6569660077273098613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_14
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 880
+        width: 153
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d940bcdecbfd740800000000000000
+      internalID: 5179065825998708000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_15
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1047
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce6eaeba33a8c110800000000000000
+      internalID: 1281453566689439437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 880
+        width: 175
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e91faad88226910800000000000000
+      internalID: 1829068987589303883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_17
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1030
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3bb02101cdc9d90800000000000000
+      internalID: -7089549751807659059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_18
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 854
+        width: 158
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5d8420473042e10800000000000000
+      internalID: 2171864717088839141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_19
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 892
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e338fcc8045e21b0800000000000000
+      internalID: -5679509683292326942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_20
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 854
+        width: 172
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0724482b9d8c3eb40800000000000000
+      internalID: 5468435209886384752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_21
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 691
+        width: 160
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b7d9f5dd200cfd0800000000000000
+      internalID: -2323854257907991674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_22
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 689
+        width: 172
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7f0ea60ceacddd0800000000000000
+      internalID: -2459899155001051192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_23
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 673
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16754f54db65b0b40800000000000000
+      internalID: 5407511148510861153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_24
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 687
+        width: 174
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cca5e1bfaafea70800000000000000
+      internalID: 8858486987583835252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_25
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 686
+        width: 166
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4efe4687f3c5371f0800000000000000
+      internalID: -1048392860574617628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_26
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 679
+        width: 152
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5566dac786d488c80800000000000000
+      internalID: -8320315200403315115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_27
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 484
+        width: 184
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e817e357f21ebd00800000000000000
+      internalID: 990249821541964000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_28
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 496
+        width: 170
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c86e6dc23ce21500800000000000000
+      internalID: 365614222709516482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_29
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 485
+        width: 174
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6caec260f30e8edd0800000000000000
+      internalID: -2456467035439437114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_30
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 636
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b46fdda5fe42c850800000000000000
+      internalID: 6395761237910578353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_31
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 502
+        width: 143
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72022e7f5eb25110800000000000000
+      internalID: 1248269364082377340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_32
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 650
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c1224748a6a4f70800000000000000
+      internalID: 9172260708210056258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_33
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 482
+        width: 169
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f49ea02c1e4625e0800000000000000
+      internalID: -1934773107194686222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_34
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 519
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b06ece51b970770800000000000000
+      internalID: 8576994533821516549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_35
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 500
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ee09004c56403e0800000000000000
+      internalID: -2088432434695573875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_36
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 498
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ed9c6128682ddc0800000000000000
+      internalID: -3615679657538888034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_37
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 335
+        width: 147
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c406210bfbda220800000000000000
+      internalID: 2498864131203943443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_38
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 332
+        width: 151
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949484a28be4dc020800000000000000
+      internalID: 2363631932329707849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_39
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 325
+        width: 180
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bde1cbc449a82d0800000000000000
+      internalID: -3275642721664050282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_40
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 484
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9cf8a7bdbcc3610800000000000000
+      internalID: 1602379710951574013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_41
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 333
+        width: 157
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24df09fece13e1a0800000000000000
+      internalID: -6781542739599174613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_42
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 465
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0e858df408996e0800000000000000
+      internalID: -1830290693128920893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_43
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 297
+        width: 157
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9ece33bf29e5740800000000000000
+      internalID: 5142709432109296074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_44
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 161
+        width: 130
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba70b5c67d31e8220800000000000000
+      internalID: 2489949459939264427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_45
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 144
+        width: 166
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d66f2c4373f69170800000000000000
+      internalID: 8184997049317418708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_46
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 158
+        width: 169
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89611325b4e4f520800000000000000
+      internalID: 2735062340349290892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_47
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 291
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e579df47179f690800000000000000
+      internalID: -7567892951534707113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_48
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 158
+        width: 174
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7867ba399be688b0800000000000000
+      internalID: -5150170080503961474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_49
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 152
+        width: 158
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7120955a46f905950800000000000000
+      internalID: 6435819122132058647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_50
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 199
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be541ebdc93fe2c40800000000000000
+      internalID: 5489592850840634859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_51
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 202
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1556b8bae4550d9a0800000000000000
+      internalID: -6210370089770064559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_52
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 134
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3876d8dbcb54078d0800000000000000
+      internalID: -2850701887189194877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_53
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 136
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08446724625e7ef00800000000000000
+      internalID: 1146136582675645568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_54
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 152
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e16022ed5a6f7f0800000000000000
+      internalID: -579093128598380897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_55
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 0
+        width: 195
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3318bbf3ee50a50800000000000000
+      internalID: 6486852795793224676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_56
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 136
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c127b99fdb986bc0800000000000000
+      internalID: -3789607701773344319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_57
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 128
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f26349dc024d0b20800000000000000
+      internalID: 3102208341280252660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_58
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 138
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d911ee13b13efb3c0800000000000000
+      internalID: -4341501809820560995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_59
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 136
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4822c20c3ce26d0800000000000000
+      internalID: -3013255870522686260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_60
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 128
+        width: 27
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41271c813ef23ae30800000000000000
+      internalID: 4513503903974781460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_61
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 0
+        width: 162
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da94846c264b71f0800000000000000
+      internalID: -1046165331954591022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_62
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 95
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b740a72d1a5b6c0800000000000000
+      internalID: -4128215558052873344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_63
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 0
+        width: 162
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c65bf77c11f0df40800000000000000
+      internalID: 5751361828726462153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithAttack_64
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 71
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c5a8abf659baec0800000000000000
+      internalID: -3554583173775336290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlacksmithAttack_0: 3268985031603133832
+      BlacksmithAttack_1: 3183705815109396251
+      BlacksmithAttack_10: 6709859565518467881
+      BlacksmithAttack_11: -2231946408808216744
+      BlacksmithAttack_12: 7119427111738371891
+      BlacksmithAttack_13: -6569660077273098613
+      BlacksmithAttack_14: 5179065825998708000
+      BlacksmithAttack_15: 1281453566689439437
+      BlacksmithAttack_16: 1829068987589303883
+      BlacksmithAttack_17: -7089549751807659059
+      BlacksmithAttack_18: 2171864717088839141
+      BlacksmithAttack_19: -5679509683292326942
+      BlacksmithAttack_2: -9059459544576121405
+      BlacksmithAttack_20: 5468435209886384752
+      BlacksmithAttack_21: -2323854257907991674
+      BlacksmithAttack_22: -2459899155001051192
+      BlacksmithAttack_23: 5407511148510861153
+      BlacksmithAttack_24: 8858486987583835252
+      BlacksmithAttack_25: -1048392860574617628
+      BlacksmithAttack_26: -8320315200403315115
+      BlacksmithAttack_27: 990249821541964000
+      BlacksmithAttack_28: 365614222709516482
+      BlacksmithAttack_29: -2456467035439437114
+      BlacksmithAttack_3: 1382027651967446970
+      BlacksmithAttack_30: 6395761237910578353
+      BlacksmithAttack_31: 1248269364082377340
+      BlacksmithAttack_32: 9172260708210056258
+      BlacksmithAttack_33: -1934773107194686222
+      BlacksmithAttack_34: 8576994533821516549
+      BlacksmithAttack_35: -2088432434695573875
+      BlacksmithAttack_36: -3615679657538888034
+      BlacksmithAttack_37: 2498864131203943443
+      BlacksmithAttack_38: 2363631932329707849
+      BlacksmithAttack_39: -3275642721664050282
+      BlacksmithAttack_4: 4995052499313770858
+      BlacksmithAttack_40: 1602379710951574013
+      BlacksmithAttack_41: -6781542739599174613
+      BlacksmithAttack_42: -1830290693128920893
+      BlacksmithAttack_43: 5142709432109296074
+      BlacksmithAttack_44: 2489949459939264427
+      BlacksmithAttack_45: 8184997049317418708
+      BlacksmithAttack_46: 2735062340349290892
+      BlacksmithAttack_47: -7567892951534707113
+      BlacksmithAttack_48: -5150170080503961474
+      BlacksmithAttack_49: 6435819122132058647
+      BlacksmithAttack_5: -2661211532110942596
+      BlacksmithAttack_50: 5489592850840634859
+      BlacksmithAttack_51: -6210370089770064559
+      BlacksmithAttack_52: -2850701887189194877
+      BlacksmithAttack_53: 1146136582675645568
+      BlacksmithAttack_54: -579093128598380897
+      BlacksmithAttack_55: 6486852795793224676
+      BlacksmithAttack_56: -3789607701773344319
+      BlacksmithAttack_57: 3102208341280252660
+      BlacksmithAttack_58: -4341501809820560995
+      BlacksmithAttack_59: -3013255870522686260
+      BlacksmithAttack_6: -3733141954954043770
+      BlacksmithAttack_60: 4513503903974781460
+      BlacksmithAttack_61: -1046165331954591022
+      BlacksmithAttack_62: -4128215558052873344
+      BlacksmithAttack_63: 5751361828726462153
+      BlacksmithAttack_64: -3554583173775336290
+      BlacksmithAttack_7: 4667577648450464197
+      BlacksmithAttack_8: 3196919480352052599
+      BlacksmithAttack_9: 6216981382526379320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

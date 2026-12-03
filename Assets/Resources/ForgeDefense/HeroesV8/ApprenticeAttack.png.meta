@@ -1,0 +1,3718 @@
+fileFormatVersion: 2
+guid: 3408752980ed3e344b267fd7a474e3ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6027909807545067480
+    second: ApprenticeAttack_0
+  - first:
+      213: -34070446677165228
+    second: ApprenticeAttack_1
+  - first:
+      213: -3805072301587278158
+    second: ApprenticeAttack_2
+  - first:
+      213: 8522643300287239296
+    second: ApprenticeAttack_3
+  - first:
+      213: -3324321461160338047
+    second: ApprenticeAttack_4
+  - first:
+      213: -8926869560844457916
+    second: ApprenticeAttack_5
+  - first:
+      213: -7233720724501719393
+    second: ApprenticeAttack_6
+  - first:
+      213: -4566558758651336370
+    second: ApprenticeAttack_7
+  - first:
+      213: 2383946809918415350
+    second: ApprenticeAttack_8
+  - first:
+      213: 4958448471969863190
+    second: ApprenticeAttack_9
+  - first:
+      213: 4474682155924663389
+    second: ApprenticeAttack_10
+  - first:
+      213: 820534144013994848
+    second: ApprenticeAttack_11
+  - first:
+      213: 8967743791849162760
+    second: ApprenticeAttack_12
+  - first:
+      213: -7091465069546104524
+    second: ApprenticeAttack_13
+  - first:
+      213: -1924388172726713058
+    second: ApprenticeAttack_14
+  - first:
+      213: 1045348774619659723
+    second: ApprenticeAttack_15
+  - first:
+      213: -3828084642232280659
+    second: ApprenticeAttack_16
+  - first:
+      213: -4479490333160495450
+    second: ApprenticeAttack_17
+  - first:
+      213: -95432148464286094
+    second: ApprenticeAttack_18
+  - first:
+      213: -7136199962330681898
+    second: ApprenticeAttack_19
+  - first:
+      213: -6332272074656839184
+    second: ApprenticeAttack_20
+  - first:
+      213: 5040677613481207531
+    second: ApprenticeAttack_21
+  - first:
+      213: 567072270841125336
+    second: ApprenticeAttack_22
+  - first:
+      213: -4388357485787001358
+    second: ApprenticeAttack_23
+  - first:
+      213: 2012299104957497631
+    second: ApprenticeAttack_24
+  - first:
+      213: -1885037252912742381
+    second: ApprenticeAttack_25
+  - first:
+      213: 4873450803901492225
+    second: ApprenticeAttack_26
+  - first:
+      213: 4888940814207303358
+    second: ApprenticeAttack_27
+  - first:
+      213: -4765432128940611767
+    second: ApprenticeAttack_28
+  - first:
+      213: -7073580715720112947
+    second: ApprenticeAttack_29
+  - first:
+      213: 8270369998877513497
+    second: ApprenticeAttack_30
+  - first:
+      213: -3867912417324161240
+    second: ApprenticeAttack_31
+  - first:
+      213: 4930057583043987291
+    second: ApprenticeAttack_32
+  - first:
+      213: -1775665662324287364
+    second: ApprenticeAttack_33
+  - first:
+      213: -7048474772503004578
+    second: ApprenticeAttack_34
+  - first:
+      213: -7634690301648496406
+    second: ApprenticeAttack_35
+  - first:
+      213: 8144965013412475970
+    second: ApprenticeAttack_36
+  - first:
+      213: 7395886866397258465
+    second: ApprenticeAttack_37
+  - first:
+      213: -2713598532530231847
+    second: ApprenticeAttack_38
+  - first:
+      213: -7620775584464911771
+    second: ApprenticeAttack_39
+  - first:
+      213: 2279975065821558824
+    second: ApprenticeAttack_40
+  - first:
+      213: 5453983981936651374
+    second: ApprenticeAttack_41
+  - first:
+      213: 3705515603164130563
+    second: ApprenticeAttack_42
+  - first:
+      213: 7582091792286152195
+    second: ApprenticeAttack_43
+  - first:
+      213: -6003723296251449195
+    second: ApprenticeAttack_44
+  - first:
+      213: 2318608438009586062
+    second: ApprenticeAttack_45
+  - first:
+      213: 4352252135041062171
+    second: ApprenticeAttack_46
+  - first:
+      213: 6541378014417183350
+    second: ApprenticeAttack_47
+  - first:
+      213: -7243798340912448851
+    second: ApprenticeAttack_48
+  - first:
+      213: -2784466657850004577
+    second: ApprenticeAttack_49
+  - first:
+      213: -8101519665344929674
+    second: ApprenticeAttack_50
+  - first:
+      213: 663233769109100312
+    second: ApprenticeAttack_51
+  - first:
+      213: 4337542941750955279
+    second: ApprenticeAttack_52
+  - first:
+      213: -9030236742539278375
+    second: ApprenticeAttack_53
+  - first:
+      213: -6187000045492605341
+    second: ApprenticeAttack_54
+  - first:
+      213: -784177675828997500
+    second: ApprenticeAttack_55
+  - first:
+      213: 3880290576408920432
+    second: ApprenticeAttack_56
+  - first:
+      213: 6215590018854050559
+    second: ApprenticeAttack_57
+  - first:
+      213: -254703740638148981
+    second: ApprenticeAttack_58
+  - first:
+      213: -8504856040158030342
+    second: ApprenticeAttack_59
+  - first:
+      213: -1599996040051729966
+    second: ApprenticeAttack_60
+  - first:
+      213: 3083677551800463566
+    second: ApprenticeAttack_61
+  - first:
+      213: 3961037021196702345
+    second: ApprenticeAttack_62
+  - first:
+      213: 3774069419475880106
+    second: ApprenticeAttack_63
+  - first:
+      213: -7933792359488639212
+    second: ApprenticeAttack_64
+  - first:
+      213: -7172306718734878248
+    second: ApprenticeAttack_65
+  - first:
+      213: -9093757258765875993
+    second: ApprenticeAttack_66
+  - first:
+      213: -6160312954026877789
+    second: ApprenticeAttack_67
+  - first:
+      213: 3174845384184484700
+    second: ApprenticeAttack_68
+  - first:
+      213: -4625416867628994443
+    second: ApprenticeAttack_69
+  - first:
+      213: -779052518947723203
+    second: ApprenticeAttack_70
+  - first:
+      213: 4293078943600748124
+    second: ApprenticeAttack_71
+  - first:
+      213: -1237226471659515038
+    second: ApprenticeAttack_72
+  - first:
+      213: -3299563153391169883
+    second: ApprenticeAttack_73
+  - first:
+      213: -1885839822922998812
+    second: ApprenticeAttack_74
+  - first:
+      213: 833489384287544254
+    second: ApprenticeAttack_75
+  - first:
+      213: 8585983487844830772
+    second: ApprenticeAttack_76
+  - first:
+      213: -1970806884082162858
+    second: ApprenticeAttack_77
+  - first:
+      213: 3179967776567172111
+    second: ApprenticeAttack_78
+  - first:
+      213: 7607413125499103693
+    second: ApprenticeAttack_79
+  - first:
+      213: 7177473914653069413
+    second: ApprenticeAttack_80
+  - first:
+      213: -6195717762412767668
+    second: ApprenticeAttack_81
+  - first:
+      213: -8405315657013814517
+    second: ApprenticeAttack_82
+  - first:
+      213: 5573024934542689699
+    second: ApprenticeAttack_83
+  - first:
+      213: -6734570462874997155
+    second: ApprenticeAttack_84
+  - first:
+      213: -1434175811016716663
+    second: ApprenticeAttack_85
+  - first:
+      213: -440344876530779713
+    second: ApprenticeAttack_86
+  - first:
+      213: 7694232215314392178
+    second: ApprenticeAttack_87
+  - first:
+      213: -6316652664977226963
+    second: ApprenticeAttack_88
+  - first:
+      213: 8233479738437075349
+    second: ApprenticeAttack_89
+  - first:
+      213: 5930813364034093362
+    second: ApprenticeAttack_90
+  - first:
+      213: 3253367790165181876
+    second: ApprenticeAttack_91
+  - first:
+      213: 6879377596867899024
+    second: ApprenticeAttack_92
+  - first:
+      213: -1424834736924721819
+    second: ApprenticeAttack_93
+  - first:
+      213: -490257962027129381
+    second: ApprenticeAttack_94
+  - first:
+      213: 4231965485018511515
+    second: ApprenticeAttack_95
+  - first:
+      213: -8950214840026040362
+    second: ApprenticeAttack_96
+  - first:
+      213: 4184671617735352659
+    second: ApprenticeAttack_97
+  - first:
+      213: 4898594649364611215
+    second: ApprenticeAttack_98
+  - first:
+      213: 1255631286647500813
+    second: ApprenticeAttack_99
+  - first:
+      213: -6594551404949247279
+    second: ApprenticeAttack_100
+  - first:
+      213: 4935241985142251898
+    second: ApprenticeAttack_101
+  - first:
+      213: 2912896135394859728
+    second: ApprenticeAttack_102
+  - first:
+      213: 2811411969151770391
+    second: ApprenticeAttack_103
+  - first:
+      213: 4044667433146900590
+    second: ApprenticeAttack_104
+  - first:
+      213: 2065850841414773794
+    second: ApprenticeAttack_105
+  - first:
+      213: -233303342432231783
+    second: ApprenticeAttack_106
+  - first:
+      213: -7450827728927162879
+    second: ApprenticeAttack_107
+  - first:
+      213: -5368960553773869470
+    second: ApprenticeAttack_108
+  - first:
+      213: 1316890676132037552
+    second: ApprenticeAttack_109
+  - first:
+      213: 8290316506266172985
+    second: ApprenticeAttack_110
+  - first:
+      213: -8622220426763502051
+    second: ApprenticeAttack_111
+  - first:
+      213: -3691366529094399553
+    second: ApprenticeAttack_112
+  - first:
+      213: -5819479885777410612
+    second: ApprenticeAttack_113
+  - first:
+      213: 5555131144982643169
+    second: ApprenticeAttack_114
+  - first:
+      213: 4819042257607497839
+    second: ApprenticeAttack_115
+  - first:
+      213: -8449023293405959566
+    second: ApprenticeAttack_116
+  - first:
+      213: -7753543187833152567
+    second: ApprenticeAttack_117
+  - first:
+      213: 1985256726789084756
+    second: ApprenticeAttack_118
+  - first:
+      213: 1813896719498544074
+    second: ApprenticeAttack_119
+  - first:
+      213: -5117843538619755389
+    second: ApprenticeAttack_120
+  - first:
+      213: -6119536241836772187
+    second: ApprenticeAttack_121
+  - first:
+      213: 6487415332716971449
+    second: ApprenticeAttack_122
+  - first:
+      213: -831750406981025139
+    second: ApprenticeAttack_123
+  - first:
+      213: -6447081770127375860
+    second: ApprenticeAttack_124
+  - first:
+      213: -7896333796811544281
+    second: ApprenticeAttack_125
+  - first:
+      213: 5572706767364117688
+    second: ApprenticeAttack_126
+  - first:
+      213: -5685646875613253008
+    second: ApprenticeAttack_127
+  - first:
+      213: -3066996994634743946
+    second: ApprenticeAttack_128
+  - first:
+      213: -6282701344188567563
+    second: ApprenticeAttack_129
+  - first:
+      213: 1451038909868725546
+    second: ApprenticeAttack_130
+  - first:
+      213: -8545257401091264817
+    second: ApprenticeAttack_131
+  - first:
+      213: -1030514454585818823
+    second: ApprenticeAttack_132
+  - first:
+      213: 6001089999354056498
+    second: ApprenticeAttack_133
+  - first:
+      213: 7914220193339415442
+    second: ApprenticeAttack_134
+  - first:
+      213: -2977577384646433363
+    second: ApprenticeAttack_135
+  - first:
+      213: 6282409284235326529
+    second: ApprenticeAttack_136
+  - first:
+      213: 2163233991988622549
+    second: ApprenticeAttack_137
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ApprenticeAttack_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1234
+        width: 136
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828de2f97ff885ca0800000000000000
+      internalID: -6027909807545067480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_1
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1224
+        width: 154
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bf778fb15f68ff0800000000000000
+      internalID: -34070446677165228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_2
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 0
+        width: 255
+        height: 1430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6563fd6eaa13bc0800000000000000
+      internalID: -3805072301587278158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_3
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1387
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084dbfc3de2864670800000000000000
+      internalID: 8522643300287239296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_4
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1236
+        width: 131
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d945c7e33add1d0800000000000000
+      internalID: -3324321461160338047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_5
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1209
+        width: 176
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4486e955e636d1480800000000000000
+      internalID: -8926869560844457916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_6
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1236
+        width: 169
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9691b3b359ac9b90800000000000000
+      internalID: -7233720724501719393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_7
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1323
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4963a0f00350a0c0800000000000000
+      internalID: -4566558758651336370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_8
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1324
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f1ec903efa751120800000000000000
+      internalID: 2383946809918415350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_9
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 1301
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61697d04d92ffc440800000000000000
+      internalID: 4958448471969863190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_10
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1290
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c2ba286b3491e30800000000000000
+      internalID: 4474682155924663389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_11
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1286
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b8804e47f136b00800000000000000
+      internalID: 820534144013994848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_12
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1248
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80842ed2773d37c70800000000000000
+      internalID: 8967743791849162760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_13
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1246
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4391d98671e069d90800000000000000
+      internalID: -7091465069546104524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_14
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 1262
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1549aa17233b45e0800000000000000
+      internalID: -1924388172726713058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_15
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1246
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd38990c23d18e00800000000000000
+      internalID: 1045348774619659723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1214
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9dd99cc49efdac0800000000000000
+      internalID: -3828084642232280659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_17
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1057
+        width: 153
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a62c2d7647a5d1c0800000000000000
+      internalID: -4479490333160495450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_18
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1047
+        width: 164
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27642a277f4fcaef0800000000000000
+      internalID: -95432148464286094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_19
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1216
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddaf1781ff17fc90800000000000000
+      internalID: -7136199962330681898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_20
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1222
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f904f019104f18a0800000000000000
+      internalID: -6332272074656839184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_21
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1059
+        width: 136
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6afc2359514f540800000000000000
+      internalID: 5040677613481207531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_22
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1196
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d99571d935aed700800000000000000
+      internalID: 567072270841125336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_23
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 1185
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd4d300e1c6913c0800000000000000
+      internalID: -4388357485787001358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_24
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 1025
+        width: 149
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1104d4df5f1deb10800000000000000
+      internalID: 2012299104957497631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_25
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1021
+        width: 208
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31002c71b9007d5e0800000000000000
+      internalID: -1885037252912742381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_26
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1097
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ce3ec7fa9f1a340800000000000000
+      internalID: 4873450803901492225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_27
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1109
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe3cbe84c109d340800000000000000
+      internalID: 4888940814207303358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_28
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1055
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947e2412ab8cdddb0800000000000000
+      internalID: -4765432128940611767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_29
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1071
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4037501d795dd90800000000000000
+      internalID: -7073580715720112947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_30
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1086
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917542812b146c270800000000000000
+      internalID: 8270369998877513497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_31
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 1019
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8272217462a625ac0800000000000000
+      internalID: -3867912417324161240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_32
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 856
+        width: 164
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57ce8f40451b6440800000000000000
+      internalID: 4930057583043987291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_33
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1035
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c785d4dec719b57e0800000000000000
+      internalID: -1775665662324287364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_34
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 866
+        width: 141
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5af7a0f989ce2e90800000000000000
+      internalID: -7048474772503004578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_35
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 866
+        width: 164
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae81f18fe912c0690800000000000000
+      internalID: -7634690301648496406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_36
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 866
+        width: 179
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2447f6c968ab80170800000000000000
+      internalID: 8144965013412475970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_37
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1000
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2e59e7be773a660800000000000000
+      internalID: 7395886866397258465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_38
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 858
+        width: 163
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5a38d038c575ad0800000000000000
+      internalID: -2713598532530231847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_39
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 982
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562cff68bf09d3690800000000000000
+      internalID: -7620775584464911771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_40
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 902
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828ba071e3914af10800000000000000
+      internalID: 2279975065821558824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_41
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 932
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c210ef88170bb40800000000000000
+      internalID: 5453983981936651374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_42
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 922
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30de344fec2ac6330800000000000000
+      internalID: 3705515603164130563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_43
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 918
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306fe9d3050093960800000000000000
+      internalID: 7582091792286152195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_44
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 924
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590f13d987d7eaca0800000000000000
+      internalID: -6003723296251449195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_45
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 886
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81e8c0071a5d2020800000000000000
+      internalID: 2318608438009586062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_46
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 908
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15de02f14e466c30800000000000000
+      internalID: 4352252135041062171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_47
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 913
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672e2ea75a4a7ca50800000000000000
+      internalID: 6541378014417183350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_48
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 890
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa7959c9cbd87b90800000000000000
+      internalID: -7243798340912448851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_49
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 917
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b6ee1d3569b59d0800000000000000
+      internalID: -2784466657850004577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_50
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 894
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670264eb9ce919f80800000000000000
+      internalID: -8101519665344929674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_51
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 860
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8179aca5997443900800000000000000
+      internalID: 663233769109100312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_52
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 682
+        width: 158
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d8111035c023c30800000000000000
+      internalID: 4337542941750955279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_53
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 683
+        width: 153
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d70443e6872ea280800000000000000
+      internalID: -9030236742539278375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_54
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 687
+        width: 166
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e661f1d3c532aa0800000000000000
+      internalID: -6187000045492605341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_55
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 685
+        width: 139
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482db6ffe8a0e15f0800000000000000
+      internalID: -784177675828997500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_56
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 803
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071462878bf89d530800000000000000
+      internalID: 3880290576408920432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_57
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 665
+        width: 190
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa5247c036324650800000000000000
+      internalID: 6215590018854050559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_58
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 807
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86cc402c4c177cf0800000000000000
+      internalID: -254703740638148981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_59
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 823
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af59b8cfd7ea8f980800000000000000
+      internalID: -8504856040158030342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_60
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 783
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d95fa6241cabc9e0800000000000000
+      internalID: -1599996040051729966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_61
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 725
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0b9e4356c6bca20800000000000000
+      internalID: 3083677551800463566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_62
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 729
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982d99e2f2e68f630800000000000000
+      internalID: 3961037021196702345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_63
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 692
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa846812420306430800000000000000
+      internalID: 3774069419475880106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_64
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 517
+        width: 147
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fa8f252e185e190800000000000000
+      internalID: -7933792359488639212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_65
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 659
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9f8a13a09d67c90800000000000000
+      internalID: -7172306718734878248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_66
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 659
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e441a534fb7cc180800000000000000
+      internalID: -9093757258765875993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_67
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 516
+        width: 150
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac9dfdc10c228aa0800000000000000
+      internalID: -6160312954026877789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_68
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 659
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53da1d4e015f0c20800000000000000
+      internalID: 3174845384184484700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_69
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 659
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 570bfda8dd73fcfb0800000000000000
+      internalID: -4625416867628994443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_70
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 662
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d386fb29cdf3035f0800000000000000
+      internalID: -779052518947723203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_71
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 502
+        width: 159
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c562802bd84149b30800000000000000
+      internalID: 4293078943600748124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_72
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 488
+        width: 167
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2635602441d74dee0800000000000000
+      internalID: -1237226471659515038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_73
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 635
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aec6283bc89532d0800000000000000
+      internalID: -3299563153391169883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_74
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 659
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb93633ca624d5e0800000000000000
+      internalID: -1885839822922998812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_75
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 490
+        width: 170
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb3a482dd26219b00800000000000000
+      internalID: 833489384287544254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_76
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 659
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e4c50ed7a872770800000000000000
+      internalID: 8585983487844830772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_77
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 626
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6536369a49946a4e0800000000000000
+      internalID: -1970806884082162858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_78
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 568
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c997738d3812c20800000000000000
+      internalID: 3179967776567172111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_79
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 564
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9a40d8ee5f29960800000000000000
+      internalID: 7607413125499103693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_80
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 544
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560578b5f728b9360800000000000000
+      internalID: 7177473914653069413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_81
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 546
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c461fca7583640aa0800000000000000
+      internalID: -6195717762412767668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_82
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 532
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b99a671f15a5b80800000000000000
+      internalID: -8405315657013814517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_83
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 529
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5cfcb96ac575d40800000000000000
+      internalID: 5573024934542689699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_84
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 514
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e6f7568dff982a0800000000000000
+      internalID: -6734570462874997155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_85
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 351
+        width: 143
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e04eec2b8c81ce0800000000000000
+      internalID: -1434175811016716663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_86
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 348
+        width: 160
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb938b7faa493e9f0800000000000000
+      internalID: -440344876530779713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_87
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 504
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2746e2d1f6767ca60800000000000000
+      internalID: 7694232215314392178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_88
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 484
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2302864eddb658a0800000000000000
+      internalID: -6316652664977226963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_89
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 504
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5910be20332334270800000000000000
+      internalID: 8233479738437075349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_90
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 272
+        width: 186
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2314460f45b7e4250800000000000000
+      internalID: 5930813364034093362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_91
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 472
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b54e70a4c8462d20800000000000000
+      internalID: 3253367790165181876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_92
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 325
+        width: 187
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e6711d975787f50800000000000000
+      internalID: 6879377596867899024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_93
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 453
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56df6f91b58f93ce0800000000000000
+      internalID: -1424834736924721819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_94
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 345
+        width: 151
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5e0152bf04239f0800000000000000
+      internalID: -490257962027129381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_95
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 455
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98fd3ccf26faba30800000000000000
+      internalID: 4231965485018511515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_96
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 401
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d771d4f5037ac380800000000000000
+      internalID: -8950214840026040362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_97
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 359
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35166cc3aa0f21a30800000000000000
+      internalID: 4184671617735352659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_98
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 368
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f80c10631ed4bf340800000000000000
+      internalID: 4898594649364611215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_99
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 353
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00bd79a006ec6110800000000000000
+      internalID: 1255631286647500813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 196
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da62f6cf627b74a0800000000000000
+      internalID: -6594551404949247279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_101
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 0
+        width: 199
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a716ffcff608d7440800000000000000
+      internalID: 4935241985142251898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_102
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 164
+        width: 150
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da91d91a9fac6820800000000000000
+      internalID: 2912896135394859728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_103
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 154
+        width: 188
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f929a5a44240720800000000000000
+      internalID: 2811411969151770391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_104
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 319
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60ef43d99b812830800000000000000
+      internalID: 4044667433146900590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_105
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 321
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c287915606bac10800000000000000
+      internalID: 2065850841414773794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_106
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 166
+        width: 158
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e5a6d98d323ccf0800000000000000
+      internalID: -233303342432231783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_107
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 301
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e7aae18a7599890800000000000000
+      internalID: -7450827728927162879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_108
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 289
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266593382de9d75b0800000000000000
+      internalID: -5368960553773869470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_109
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 281
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3cfdeb719864210800000000000000
+      internalID: 1316890676132037552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_110
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 256
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e7d8f30fe1d0370800000000000000
+      internalID: 8290316506266172985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_111
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 263
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ef4af4438b75880800000000000000
+      internalID: -8622220426763502051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_112
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 244
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9cf8113b1a5ccc0800000000000000
+      internalID: -3691366529094399553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_113
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 234
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5e4b670ed0d3fa0800000000000000
+      internalID: -5819479885777410612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_114
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 232
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e14661185ac71d40800000000000000
+      internalID: 5555131144982643169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_115
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 192
+        width: 34
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f689a42a66da0e240800000000000000
+      internalID: 4819042257607497839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_116
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 142
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a6989541a0fba80800000000000000
+      internalID: -8449023293405959566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_117
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 152
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb1e8afc81e56490800000000000000
+      internalID: -7753543187833152567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_118
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 128
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456d734897c0d8b10800000000000000
+      internalID: 1985256726789084756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_119
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 162
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac305f8b4714c2910800000000000000
+      internalID: 1813896719498544074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_120
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 160
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3849a88ca64c9f8b0800000000000000
+      internalID: -5117843538619755389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_121
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 114
+        width: 18
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4b033f53a031ba0800000000000000
+      internalID: -6119536241836772187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_122
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 0
+        width: 149
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b584019fdde70a50800000000000000
+      internalID: 6487415332716971449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_123
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 145
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d820c1269670574f0800000000000000
+      internalID: -831750406981025139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_124
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 81
+        width: 35
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0249a5c94d5786a0800000000000000
+      internalID: -6447081770127375860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_125
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 0
+        width: 153
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729e2259f369a6290800000000000000
+      internalID: -7896333796811544281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_126
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 146
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4572a874b365d40800000000000000
+      internalID: 5572706767364117688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_127
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 152
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07233cc5a468811b0800000000000000
+      internalID: -5685646875613253008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_128
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 0
+        width: 123
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ffa97ab76df65d0800000000000000
+      internalID: -3066996994634743946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_129
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 128
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff65c52a6c5fc8a0800000000000000
+      internalID: -6282701344188567563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_130
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 113
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25def95330232410800000000000000
+      internalID: 1451038909868725546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_131
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce6dad1ba5296980800000000000000
+      internalID: -8545257401091264817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_132
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 89
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 931c18e3090e2b1f0800000000000000
+      internalID: -1030514454585818823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_133
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 56
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23fc5ac2f87284350800000000000000
+      internalID: 6001089999354056498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_134
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 63
+        width: 18
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b1832a555f4dd60800000000000000
+      internalID: 7914220193339415442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_135
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 38
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5a9e005258da6d0800000000000000
+      internalID: -2977577384646433363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_136
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 45
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144767855f99f2750800000000000000
+      internalID: 6282409284235326529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeAttack_137
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 19
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4388abad9550e10800000000000000
+      internalID: 2163233991988622549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ApprenticeAttack_0: -6027909807545067480
+      ApprenticeAttack_1: -34070446677165228
+      ApprenticeAttack_10: 4474682155924663389
+      ApprenticeAttack_100: -6594551404949247279
+      ApprenticeAttack_101: 4935241985142251898
+      ApprenticeAttack_102: 2912896135394859728
+      ApprenticeAttack_103: 2811411969151770391
+      ApprenticeAttack_104: 4044667433146900590
+      ApprenticeAttack_105: 2065850841414773794
+      ApprenticeAttack_106: -233303342432231783
+      ApprenticeAttack_107: -7450827728927162879
+      ApprenticeAttack_108: -5368960553773869470
+      ApprenticeAttack_109: 1316890676132037552
+      ApprenticeAttack_11: 820534144013994848
+      ApprenticeAttack_110: 8290316506266172985
+      ApprenticeAttack_111: -8622220426763502051
+      ApprenticeAttack_112: -3691366529094399553
+      ApprenticeAttack_113: -5819479885777410612
+      ApprenticeAttack_114: 5555131144982643169
+      ApprenticeAttack_115: 4819042257607497839
+      ApprenticeAttack_116: -8449023293405959566
+      ApprenticeAttack_117: -7753543187833152567
+      ApprenticeAttack_118: 1985256726789084756
+      ApprenticeAttack_119: 1813896719498544074
+      ApprenticeAttack_12: 8967743791849162760
+      ApprenticeAttack_120: -5117843538619755389
+      ApprenticeAttack_121: -6119536241836772187
+      ApprenticeAttack_122: 6487415332716971449
+      ApprenticeAttack_123: -831750406981025139
+      ApprenticeAttack_124: -6447081770127375860
+      ApprenticeAttack_125: -7896333796811544281
+      ApprenticeAttack_126: 5572706767364117688
+      ApprenticeAttack_127: -5685646875613253008
+      ApprenticeAttack_128: -3066996994634743946
+      ApprenticeAttack_129: -6282701344188567563
+      ApprenticeAttack_13: -7091465069546104524
+      ApprenticeAttack_130: 1451038909868725546
+      ApprenticeAttack_131: -8545257401091264817
+      ApprenticeAttack_132: -1030514454585818823
+      ApprenticeAttack_133: 6001089999354056498
+      ApprenticeAttack_134: 7914220193339415442
+      ApprenticeAttack_135: -2977577384646433363
+      ApprenticeAttack_136: 6282409284235326529
+      ApprenticeAttack_137: 2163233991988622549
+      ApprenticeAttack_14: -1924388172726713058
+      ApprenticeAttack_15: 1045348774619659723
+      ApprenticeAttack_16: -3828084642232280659
+      ApprenticeAttack_17: -4479490333160495450
+      ApprenticeAttack_18: -95432148464286094
+      ApprenticeAttack_19: -7136199962330681898
+      ApprenticeAttack_2: -3805072301587278158
+      ApprenticeAttack_20: -6332272074656839184
+      ApprenticeAttack_21: 5040677613481207531
+      ApprenticeAttack_22: 567072270841125336
+      ApprenticeAttack_23: -4388357485787001358
+      ApprenticeAttack_24: 2012299104957497631
+      ApprenticeAttack_25: -1885037252912742381
+      ApprenticeAttack_26: 4873450803901492225
+      ApprenticeAttack_27: 4888940814207303358
+      ApprenticeAttack_28: -4765432128940611767
+      ApprenticeAttack_29: -7073580715720112947
+      ApprenticeAttack_3: 8522643300287239296
+      ApprenticeAttack_30: 8270369998877513497
+      ApprenticeAttack_31: -3867912417324161240
+      ApprenticeAttack_32: 4930057583043987291
+      ApprenticeAttack_33: -1775665662324287364
+      ApprenticeAttack_34: -7048474772503004578
+      ApprenticeAttack_35: -7634690301648496406
+      ApprenticeAttack_36: 8144965013412475970
+      ApprenticeAttack_37: 7395886866397258465
+      ApprenticeAttack_38: -2713598532530231847
+      ApprenticeAttack_39: -7620775584464911771
+      ApprenticeAttack_4: -3324321461160338047
+      ApprenticeAttack_40: 2279975065821558824
+      ApprenticeAttack_41: 5453983981936651374
+      ApprenticeAttack_42: 3705515603164130563
+      ApprenticeAttack_43: 7582091792286152195
+      ApprenticeAttack_44: -6003723296251449195
+      ApprenticeAttack_45: 2318608438009586062
+      ApprenticeAttack_46: 4352252135041062171
+      ApprenticeAttack_47: 6541378014417183350
+      ApprenticeAttack_48: -7243798340912448851
+      ApprenticeAttack_49: -2784466657850004577
+      ApprenticeAttack_5: -8926869560844457916
+      ApprenticeAttack_50: -8101519665344929674
+      ApprenticeAttack_51: 663233769109100312
+      ApprenticeAttack_52: 4337542941750955279
+      ApprenticeAttack_53: -9030236742539278375
+      ApprenticeAttack_54: -6187000045492605341
+      ApprenticeAttack_55: -784177675828997500
+      ApprenticeAttack_56: 3880290576408920432
+      ApprenticeAttack_57: 6215590018854050559
+      ApprenticeAttack_58: -254703740638148981
+      ApprenticeAttack_59: -8504856040158030342
+      ApprenticeAttack_6: -7233720724501719393
+      ApprenticeAttack_60: -1599996040051729966
+      ApprenticeAttack_61: 3083677551800463566
+      ApprenticeAttack_62: 3961037021196702345
+      ApprenticeAttack_63: 3774069419475880106
+      ApprenticeAttack_64: -7933792359488639212
+      ApprenticeAttack_65: -7172306718734878248
+      ApprenticeAttack_66: -9093757258765875993
+      ApprenticeAttack_67: -6160312954026877789
+      ApprenticeAttack_68: 3174845384184484700
+      ApprenticeAttack_69: -4625416867628994443
+      ApprenticeAttack_7: -4566558758651336370
+      ApprenticeAttack_70: -779052518947723203
+      ApprenticeAttack_71: 4293078943600748124
+      ApprenticeAttack_72: -1237226471659515038
+      ApprenticeAttack_73: -3299563153391169883
+      ApprenticeAttack_74: -1885839822922998812
+      ApprenticeAttack_75: 833489384287544254
+      ApprenticeAttack_76: 8585983487844830772
+      ApprenticeAttack_77: -1970806884082162858
+      ApprenticeAttack_78: 3179967776567172111
+      ApprenticeAttack_79: 7607413125499103693
+      ApprenticeAttack_8: 2383946809918415350
+      ApprenticeAttack_80: 7177473914653069413
+      ApprenticeAttack_81: -6195717762412767668
+      ApprenticeAttack_82: -8405315657013814517
+      ApprenticeAttack_83: 5573024934542689699
+      ApprenticeAttack_84: -6734570462874997155
+      ApprenticeAttack_85: -1434175811016716663
+      ApprenticeAttack_86: -440344876530779713
+      ApprenticeAttack_87: 7694232215314392178
+      ApprenticeAttack_88: -6316652664977226963
+      ApprenticeAttack_89: 8233479738437075349
+      ApprenticeAttack_9: 4958448471969863190
+      ApprenticeAttack_90: 5930813364034093362
+      ApprenticeAttack_91: 3253367790165181876
+      ApprenticeAttack_92: 6879377596867899024
+      ApprenticeAttack_93: -1424834736924721819
+      ApprenticeAttack_94: -490257962027129381
+      ApprenticeAttack_95: 4231965485018511515
+      ApprenticeAttack_96: -8950214840026040362
+      ApprenticeAttack_97: 4184671617735352659
+      ApprenticeAttack_98: 4898594649364611215
+      ApprenticeAttack_99: 1255631286647500813
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

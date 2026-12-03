@@ -2,7 +2,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
 
-// Short introduction; purchased upgrades affect gameplay without adding scenery overlays.
 public class WorkshopPresentation : MonoBehaviour
 {
     public static WorkshopPresentation Instance { get; private set; }
@@ -41,7 +40,7 @@ public class WorkshopPresentation : MonoBehaviour
         arrow.gameObject.SetActive(false);
         intro.gameObject.SetActive(false);
         ready = true;
-        // Returning saves do not have to repeat the introductory steps.
+
         if (!PlayerPrefs.HasKey(IntroKey) && game.TotalGoldEarned < 10 && game.GetUpgrade("hammer").level == 0)
             BeginIntroduction();
     }
@@ -96,6 +95,7 @@ public class WorkshopPresentation : MonoBehaviour
         arrow.rectTransform.anchoredPosition = local + Vector2.up * (8 + 4 * Mathf.Sin(Time.time * 5));
     }
 
+    // Inicia as etapas do tutorial.
     public void BeginIntroduction()
     {
         if (!ready) return;
@@ -103,6 +103,7 @@ public class WorkshopPresentation : MonoBehaviour
         introStep = HammerFollowMouse.Instance != null && HammerFollowMouse.Instance.IsHolding ? 1 : 0;
     }
 
+    // Avança o tutorial após uma martelada válida.
     public void NotifyAnvilHit()
     {
         if (introStep == 1 && game.TotalGoldEarned > initialGold) introStep = 2;

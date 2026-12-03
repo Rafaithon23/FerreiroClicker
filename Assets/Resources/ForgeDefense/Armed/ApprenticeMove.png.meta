@@ -1,0 +1,5694 @@
+fileFormatVersion: 2
+guid: 65c93b6bb46d19947b3228328fc4f75c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2629288456316627419
+    second: ApprenticeMove_0
+  - first:
+      213: -588591966465074749
+    second: ApprenticeMove_1
+  - first:
+      213: -3644824104534085437
+    second: ApprenticeMove_2
+  - first:
+      213: -2824952342588593511
+    second: ApprenticeMove_3
+  - first:
+      213: 4435531045267002888
+    second: ApprenticeMove_4
+  - first:
+      213: -1376097453202560376
+    second: ApprenticeMove_5
+  - first:
+      213: 7221240075896419334
+    second: ApprenticeMove_6
+  - first:
+      213: -4232372477776888876
+    second: ApprenticeMove_7
+  - first:
+      213: 7467970298756318494
+    second: ApprenticeMove_8
+  - first:
+      213: 7203048804052162060
+    second: ApprenticeMove_9
+  - first:
+      213: -1422270823292872609
+    second: ApprenticeMove_10
+  - first:
+      213: 5696759077253439759
+    second: ApprenticeMove_11
+  - first:
+      213: -7093051541840438801
+    second: ApprenticeMove_12
+  - first:
+      213: 409157506435382412
+    second: ApprenticeMove_13
+  - first:
+      213: -3754822120139747722
+    second: ApprenticeMove_14
+  - first:
+      213: 8624922873753722234
+    second: ApprenticeMove_15
+  - first:
+      213: 2259215461027669690
+    second: ApprenticeMove_16
+  - first:
+      213: -8894385806356300847
+    second: ApprenticeMove_17
+  - first:
+      213: -5772515182504215894
+    second: ApprenticeMove_18
+  - first:
+      213: 7575839421037975600
+    second: ApprenticeMove_19
+  - first:
+      213: 6747377329377872027
+    second: ApprenticeMove_20
+  - first:
+      213: 1953530630214223918
+    second: ApprenticeMove_21
+  - first:
+      213: -1585453072555009432
+    second: ApprenticeMove_22
+  - first:
+      213: 3334493592527380600
+    second: ApprenticeMove_23
+  - first:
+      213: -7183625325059149712
+    second: ApprenticeMove_24
+  - first:
+      213: -5371981208750993893
+    second: ApprenticeMove_25
+  - first:
+      213: 5573006921865529143
+    second: ApprenticeMove_26
+  - first:
+      213: -1242936450465040540
+    second: ApprenticeMove_27
+  - first:
+      213: 7617788241834664202
+    second: ApprenticeMove_28
+  - first:
+      213: 5931031912141209363
+    second: ApprenticeMove_29
+  - first:
+      213: 8949343534038377841
+    second: ApprenticeMove_30
+  - first:
+      213: 7944719122008842513
+    second: ApprenticeMove_31
+  - first:
+      213: -543293886480278874
+    second: ApprenticeMove_32
+  - first:
+      213: 6234896740733306984
+    second: ApprenticeMove_33
+  - first:
+      213: 1104038046674315033
+    second: ApprenticeMove_34
+  - first:
+      213: -3880789172974079296
+    second: ApprenticeMove_35
+  - first:
+      213: -2299743650419381690
+    second: ApprenticeMove_36
+  - first:
+      213: -1837054981280218433
+    second: ApprenticeMove_37
+  - first:
+      213: -4364901673456641168
+    second: ApprenticeMove_38
+  - first:
+      213: -1665685213508766528
+    second: ApprenticeMove_39
+  - first:
+      213: 5860140422358727765
+    second: ApprenticeMove_40
+  - first:
+      213: -5723445935246526529
+    second: ApprenticeMove_41
+  - first:
+      213: 6029367149851254744
+    second: ApprenticeMove_42
+  - first:
+      213: 3095753553559896600
+    second: ApprenticeMove_43
+  - first:
+      213: 7439120037716038459
+    second: ApprenticeMove_44
+  - first:
+      213: 1814522600586643801
+    second: ApprenticeMove_45
+  - first:
+      213: -3903457627917092760
+    second: ApprenticeMove_46
+  - first:
+      213: 4519684213809267725
+    second: ApprenticeMove_47
+  - first:
+      213: -5275253109993749601
+    second: ApprenticeMove_48
+  - first:
+      213: 1294783258866051284
+    second: ApprenticeMove_49
+  - first:
+      213: 8924060793302720870
+    second: ApprenticeMove_50
+  - first:
+      213: -8577933655706915850
+    second: ApprenticeMove_51
+  - first:
+      213: -4912527437585651696
+    second: ApprenticeMove_52
+  - first:
+      213: -1709780857858482578
+    second: ApprenticeMove_53
+  - first:
+      213: 5619710469234602106
+    second: ApprenticeMove_54
+  - first:
+      213: -5756035636481879296
+    second: ApprenticeMove_55
+  - first:
+      213: -4861645640020247378
+    second: ApprenticeMove_56
+  - first:
+      213: 8988609954079432414
+    second: ApprenticeMove_57
+  - first:
+      213: 3329485931193039011
+    second: ApprenticeMove_58
+  - first:
+      213: 7503085314355700271
+    second: ApprenticeMove_59
+  - first:
+      213: 2770129459060966438
+    second: ApprenticeMove_60
+  - first:
+      213: 7801844902908543058
+    second: ApprenticeMove_61
+  - first:
+      213: -8493738678380865129
+    second: ApprenticeMove_62
+  - first:
+      213: 6505180187507190343
+    second: ApprenticeMove_63
+  - first:
+      213: 8231319468232149152
+    second: ApprenticeMove_64
+  - first:
+      213: -3018746677233996814
+    second: ApprenticeMove_65
+  - first:
+      213: 924971932934051529
+    second: ApprenticeMove_66
+  - first:
+      213: 699177435882834225
+    second: ApprenticeMove_67
+  - first:
+      213: -4572217324979198796
+    second: ApprenticeMove_68
+  - first:
+      213: -3185618929586249305
+    second: ApprenticeMove_69
+  - first:
+      213: 2760264649330194179
+    second: ApprenticeMove_70
+  - first:
+      213: 3660331508578374263
+    second: ApprenticeMove_71
+  - first:
+      213: -5981900863481133204
+    second: ApprenticeMove_72
+  - first:
+      213: -5509038604285187495
+    second: ApprenticeMove_73
+  - first:
+      213: 3310084937753833065
+    second: ApprenticeMove_74
+  - first:
+      213: -6049957654624458785
+    second: ApprenticeMove_75
+  - first:
+      213: -7373207255479910468
+    second: ApprenticeMove_76
+  - first:
+      213: -3348633784723562173
+    second: ApprenticeMove_77
+  - first:
+      213: -6223350707772175608
+    second: ApprenticeMove_78
+  - first:
+      213: 8658791054934712273
+    second: ApprenticeMove_79
+  - first:
+      213: 7523038448695706215
+    second: ApprenticeMove_80
+  - first:
+      213: -5012091886254136295
+    second: ApprenticeMove_81
+  - first:
+      213: -1508429365197970435
+    second: ApprenticeMove_82
+  - first:
+      213: -7157788134584722813
+    second: ApprenticeMove_83
+  - first:
+      213: 8105928459714905829
+    second: ApprenticeMove_84
+  - first:
+      213: 2509719947927843482
+    second: ApprenticeMove_85
+  - first:
+      213: 8439062854564786876
+    second: ApprenticeMove_86
+  - first:
+      213: 6454897725236695403
+    second: ApprenticeMove_87
+  - first:
+      213: -4702012246491955909
+    second: ApprenticeMove_88
+  - first:
+      213: 4857215173039098303
+    second: ApprenticeMove_89
+  - first:
+      213: -5010937943491520961
+    second: ApprenticeMove_90
+  - first:
+      213: 6175372468297503284
+    second: ApprenticeMove_91
+  - first:
+      213: -7487441894664430401
+    second: ApprenticeMove_92
+  - first:
+      213: -3131456238291950817
+    second: ApprenticeMove_93
+  - first:
+      213: 1766212996312661961
+    second: ApprenticeMove_94
+  - first:
+      213: 1435477668324598658
+    second: ApprenticeMove_95
+  - first:
+      213: -8296544838869856835
+    second: ApprenticeMove_96
+  - first:
+      213: 5851606372456367255
+    second: ApprenticeMove_97
+  - first:
+      213: -1922925543581242360
+    second: ApprenticeMove_98
+  - first:
+      213: -4495089327918303704
+    second: ApprenticeMove_99
+  - first:
+      213: -2976204711972456035
+    second: ApprenticeMove_100
+  - first:
+      213: 3833605050309346461
+    second: ApprenticeMove_101
+  - first:
+      213: 1513171169076459401
+    second: ApprenticeMove_102
+  - first:
+      213: 1410837704265213752
+    second: ApprenticeMove_103
+  - first:
+      213: 722780515294026263
+    second: ApprenticeMove_104
+  - first:
+      213: 2398717140505604802
+    second: ApprenticeMove_105
+  - first:
+      213: 7097481314980410698
+    second: ApprenticeMove_106
+  - first:
+      213: 3045561536466268522
+    second: ApprenticeMove_107
+  - first:
+      213: -8906364592773280130
+    second: ApprenticeMove_108
+  - first:
+      213: 1840827564998165685
+    second: ApprenticeMove_109
+  - first:
+      213: 2830379872259744537
+    second: ApprenticeMove_110
+  - first:
+      213: -8747210224257938688
+    second: ApprenticeMove_111
+  - first:
+      213: -5091452476312373132
+    second: ApprenticeMove_112
+  - first:
+      213: 2792738256175668855
+    second: ApprenticeMove_113
+  - first:
+      213: 5693077998884150963
+    second: ApprenticeMove_114
+  - first:
+      213: -4737622725153118449
+    second: ApprenticeMove_115
+  - first:
+      213: -5907523977560205158
+    second: ApprenticeMove_116
+  - first:
+      213: 3017805399066740430
+    second: ApprenticeMove_117
+  - first:
+      213: -4307746004746474979
+    second: ApprenticeMove_118
+  - first:
+      213: 5790399811414549719
+    second: ApprenticeMove_119
+  - first:
+      213: 1755658827471323961
+    second: ApprenticeMove_120
+  - first:
+      213: 6620301949097261343
+    second: ApprenticeMove_121
+  - first:
+      213: 5871037867335960678
+    second: ApprenticeMove_122
+  - first:
+      213: 2264099924233024367
+    second: ApprenticeMove_123
+  - first:
+      213: 2106981637823444706
+    second: ApprenticeMove_124
+  - first:
+      213: 8462794901050457646
+    second: ApprenticeMove_125
+  - first:
+      213: 8170549178319227158
+    second: ApprenticeMove_126
+  - first:
+      213: 4708173890952610036
+    second: ApprenticeMove_127
+  - first:
+      213: 705777466980978395
+    second: ApprenticeMove_128
+  - first:
+      213: 8891535055581307795
+    second: ApprenticeMove_129
+  - first:
+      213: -4687161272057066436
+    second: ApprenticeMove_130
+  - first:
+      213: 4805223271340553255
+    second: ApprenticeMove_131
+  - first:
+      213: 2246175831868483706
+    second: ApprenticeMove_132
+  - first:
+      213: 3948121767973827240
+    second: ApprenticeMove_133
+  - first:
+      213: -4612456989116523808
+    second: ApprenticeMove_134
+  - first:
+      213: 5533574406124485819
+    second: ApprenticeMove_135
+  - first:
+      213: -1032314942877102234
+    second: ApprenticeMove_136
+  - first:
+      213: -6609939449133938547
+    second: ApprenticeMove_137
+  - first:
+      213: 5144321615603989249
+    second: ApprenticeMove_138
+  - first:
+      213: 224465772799307484
+    second: ApprenticeMove_139
+  - first:
+      213: -4461774476922308418
+    second: ApprenticeMove_140
+  - first:
+      213: 4025304349129467864
+    second: ApprenticeMove_141
+  - first:
+      213: -8588244256152819887
+    second: ApprenticeMove_142
+  - first:
+      213: 6729248135482588692
+    second: ApprenticeMove_143
+  - first:
+      213: 3014974459834308501
+    second: ApprenticeMove_144
+  - first:
+      213: 2040935152024029567
+    second: ApprenticeMove_145
+  - first:
+      213: -2492551303385809531
+    second: ApprenticeMove_146
+  - first:
+      213: -4656115541673111305
+    second: ApprenticeMove_147
+  - first:
+      213: 1977270976032222184
+    second: ApprenticeMove_148
+  - first:
+      213: -9210345124303682582
+    second: ApprenticeMove_149
+  - first:
+      213: 1072337112634101034
+    second: ApprenticeMove_150
+  - first:
+      213: 7053877892836692371
+    second: ApprenticeMove_151
+  - first:
+      213: 7722551117841609349
+    second: ApprenticeMove_152
+  - first:
+      213: -690656676190158879
+    second: ApprenticeMove_153
+  - first:
+      213: -8815572149272685052
+    second: ApprenticeMove_154
+  - first:
+      213: -8604342283277635518
+    second: ApprenticeMove_155
+  - first:
+      213: 2129763793163829397
+    second: ApprenticeMove_156
+  - first:
+      213: 8190073199502247141
+    second: ApprenticeMove_157
+  - first:
+      213: 2728090270625054129
+    second: ApprenticeMove_158
+  - first:
+      213: 17551932553007911
+    second: ApprenticeMove_159
+  - first:
+      213: 4509577607110411704
+    second: ApprenticeMove_160
+  - first:
+      213: -8342499186238196644
+    second: ApprenticeMove_161
+  - first:
+      213: -8370792743576731630
+    second: ApprenticeMove_162
+  - first:
+      213: -620880638661538891
+    second: ApprenticeMove_163
+  - first:
+      213: 6961988445948501578
+    second: ApprenticeMove_164
+  - first:
+      213: 4831939597133076244
+    second: ApprenticeMove_165
+  - first:
+      213: -3113632707520982194
+    second: ApprenticeMove_166
+  - first:
+      213: -8525901469590953472
+    second: ApprenticeMove_167
+  - first:
+      213: -6067485069499549783
+    second: ApprenticeMove_168
+  - first:
+      213: 5013902069879944992
+    second: ApprenticeMove_169
+  - first:
+      213: 7945156480321637986
+    second: ApprenticeMove_170
+  - first:
+      213: -3126320379233390400
+    second: ApprenticeMove_171
+  - first:
+      213: -2119847709355262653
+    second: ApprenticeMove_172
+  - first:
+      213: -609317880500462471
+    second: ApprenticeMove_173
+  - first:
+      213: -4008401615384889395
+    second: ApprenticeMove_174
+  - first:
+      213: -2796383837677719036
+    second: ApprenticeMove_175
+  - first:
+      213: -6178163571292393814
+    second: ApprenticeMove_176
+  - first:
+      213: 4757987748378817086
+    second: ApprenticeMove_177
+  - first:
+      213: 3010130525238096291
+    second: ApprenticeMove_178
+  - first:
+      213: -1379246339732260803
+    second: ApprenticeMove_179
+  - first:
+      213: -5930273642999991657
+    second: ApprenticeMove_180
+  - first:
+      213: -2517796877553375594
+    second: ApprenticeMove_181
+  - first:
+      213: 5631246854736458110
+    second: ApprenticeMove_182
+  - first:
+      213: 6219124531011250861
+    second: ApprenticeMove_183
+  - first:
+      213: -6799386578735930023
+    second: ApprenticeMove_184
+  - first:
+      213: 1227898909366535473
+    second: ApprenticeMove_185
+  - first:
+      213: -8871407480043447050
+    second: ApprenticeMove_186
+  - first:
+      213: 3366767589849292201
+    second: ApprenticeMove_187
+  - first:
+      213: -8431789864693536407
+    second: ApprenticeMove_188
+  - first:
+      213: -8469602166547952237
+    second: ApprenticeMove_189
+  - first:
+      213: -8659028304295093136
+    second: ApprenticeMove_190
+  - first:
+      213: 7067170864326142121
+    second: ApprenticeMove_191
+  - first:
+      213: 8012837065510497208
+    second: ApprenticeMove_192
+  - first:
+      213: 5308901062912152045
+    second: ApprenticeMove_193
+  - first:
+      213: 5158047995732112544
+    second: ApprenticeMove_194
+  - first:
+      213: 5990125303976243526
+    second: ApprenticeMove_195
+  - first:
+      213: -3772821088381490871
+    second: ApprenticeMove_196
+  - first:
+      213: 7918552564602754890
+    second: ApprenticeMove_197
+  - first:
+      213: 7996660637405920972
+    second: ApprenticeMove_198
+  - first:
+      213: 3432895034260200524
+    second: ApprenticeMove_199
+  - first:
+      213: -2672120406666590950
+    second: ApprenticeMove_200
+  - first:
+      213: 4028780542041702578
+    second: ApprenticeMove_201
+  - first:
+      213: 2830168065947354796
+    second: ApprenticeMove_202
+  - first:
+      213: -4922962488768603157
+    second: ApprenticeMove_203
+  - first:
+      213: -1779782945946255470
+    second: ApprenticeMove_204
+  - first:
+      213: 8311815825144571855
+    second: ApprenticeMove_205
+  - first:
+      213: -3571516394879185258
+    second: ApprenticeMove_206
+  - first:
+      213: 1560987459162430287
+    second: ApprenticeMove_207
+  - first:
+      213: -546961911729501253
+    second: ApprenticeMove_208
+  - first:
+      213: -8107569845286614275
+    second: ApprenticeMove_209
+  - first:
+      213: -6821019222724596739
+    second: ApprenticeMove_210
+  - first:
+      213: -8639708816595644348
+    second: ApprenticeMove_211
+  - first:
+      213: 6751298221355611251
+    second: ApprenticeMove_212
+  - first:
+      213: 5781600202577378133
+    second: ApprenticeMove_213
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ApprenticeMove_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 162
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9a9c2abeb1d7420800000000000000
+      internalID: 2629288456316627419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_1
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1084
+        width: 121
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9533999b6e4d7f0800000000000000
+      internalID: -588591966465074749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_2
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1090
+        width: 123
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0f67cb9cbfa6dc0800000000000000
+      internalID: -3644824104534085437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_3
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1086
+        width: 116
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a6998cfc0cbc8d0800000000000000
+      internalID: -2824952342588593511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_4
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1090
+        width: 150
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8065b573cfb2e8d30800000000000000
+      internalID: 4435531045267002888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_5
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1089
+        width: 164
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88aaa8d38ae17ece0800000000000000
+      internalID: -1376097453202560376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_6
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1084
+        width: 168
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604fe99d69ff63460800000000000000
+      internalID: 7221240075896419334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_7
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1191
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbf7f0d7a79345c0800000000000000
+      internalID: -4232372477776888876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_8
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 1082
+        width: 106
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15c9827b6f83a760800000000000000
+      internalID: 7467970298756318494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_9
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06d45159be56f360800000000000000
+      internalID: 7203048804052162060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_10
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1115
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58d933c834134ce0800000000000000
+      internalID: -1422270823292872609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_11
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 1130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f016ca2b234fe0f40800000000000000
+      internalID: 5696759077253439759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_12
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 1096
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9501b043b609d90800000000000000
+      internalID: -7093051541840438801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_13
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 1114
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cf344959e9da500800000000000000
+      internalID: 409157506435382412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_14
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1108
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e8a46fc2134ebc0800000000000000
+      internalID: -3754822120139747722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_15
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1092
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d5b3928a1e1b770800000000000000
+      internalID: 8624922873753722234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_16
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1116
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6ef91fd785a5f10800000000000000
+      internalID: 2259215461027669690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_17
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 1091
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db3bdccb3bc09480800000000000000
+      internalID: -8894385806356300847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_18
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1092
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa794e8608e3efa0800000000000000
+      internalID: -5772515182504215894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_19
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1090
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0389e5e90d9c22960800000000000000
+      internalID: 7575839421037975600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_20
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1087
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9887139eef73ad50800000000000000
+      internalID: 6747377329377872027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_21
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1074
+        width: 45
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2883c702c55c1b10800000000000000
+      internalID: 1953530630214223918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_22
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1092
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a9e42a4d65ff9e0800000000000000
+      internalID: -1585453072555009432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 931
+        width: 134
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87029686140864e20800000000000000
+      internalID: 3334493592527380600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_24
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 921
+        width: 138
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070795cc3d2ae4c90800000000000000
+      internalID: -7183625325059149712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_25
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1060
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ec2587d83e275b0800000000000000
+      internalID: -5371981208750993893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_26
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 917
+        width: 126
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7378694b44c475d40800000000000000
+      internalID: 5573006921865529143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_27
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 935
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46775a732e330cee0800000000000000
+      internalID: -1242936450465040540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_28
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1062
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01e3b09b02d7b960800000000000000
+      internalID: 7617788241834664202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_29
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 933
+        width: 132
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fbea2a9124f4250800000000000000
+      internalID: 5931031912141209363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_30
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 915
+        width: 160
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175eb4f4784723c70800000000000000
+      internalID: 8949343534038377841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_31
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 933
+        width: 170
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1112793d2ff414e60800000000000000
+      internalID: 7944719122008842513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_32
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 1062
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa93b7b615d578f0800000000000000
+      internalID: -543293886480278874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_33
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1068
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86846a24d8dc68650800000000000000
+      internalID: 6234896740733306984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_34
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 931
+        width: 113
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917e98601c4525f00800000000000000
+      internalID: 1104038046674315033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_35
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1016
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2b2b8fecaa42ac0800000000000000
+      internalID: -3880789172974079296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_36
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 1019
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64aea42a55ba510e0800000000000000
+      internalID: -2299743650419381690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_37
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 990
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb24ee74a387186e0800000000000000
+      internalID: -1837054981280218433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_38
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 970
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bdb12ed01cc63c0800000000000000
+      internalID: -4364901673456641168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_39
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 936
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4703d9f1c42e8e0800000000000000
+      internalID: -1665685213508766528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_40
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 927
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c79907aa6635150800000000000000
+      internalID: 5860140422358727765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_41
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 938
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb73a7afe3c3290b0800000000000000
+      internalID: -5723445935246526529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_42
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 945
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df1b435a7d9ca350800000000000000
+      internalID: 6029367149851254744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_43
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 931
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8124718747356fa20800000000000000
+      internalID: 3095753553559896600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_44
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 938
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b331e8992401d3760800000000000000
+      internalID: 7439120037716038459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_45
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 907
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95982e401ba7e2910800000000000000
+      internalID: 1814522600586643801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_46
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 927
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868763408f124d9c0800000000000000
+      internalID: -3903457627917092760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_47
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 933
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04ca0d98d429be30800000000000000
+      internalID: 4519684213809267725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_48
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 929
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f934c86fe398ac6b0800000000000000
+      internalID: -5275253109993749601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 783
+        width: 134
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d865dd838ef7f110800000000000000
+      internalID: 1294783258866051284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_50
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 759
+        width: 172
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661acc28202a8db70800000000000000
+      internalID: 8924060793302720870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_51
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 773
+        width: 114
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fba8b8b9ce05f880800000000000000
+      internalID: -8577933655706915850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_52
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 777
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018e85db25233dbb0800000000000000
+      internalID: -4912527437585651696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_53
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 785
+        width: 136
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e159b5e53a548e0800000000000000
+      internalID: -1709780857858482578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_54
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 917
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70b543b5e83dfd40800000000000000
+      internalID: 5619710469234602106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_55
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 783
+        width: 117
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003120dd5147e10b0800000000000000
+      internalID: -5756035636481879296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_56
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 883
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac34ca6c07f78cb0800000000000000
+      internalID: -4861645640020247378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_57
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 778
+        width: 140
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eded1792125fdbc70800000000000000
+      internalID: 8988609954079432414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_58
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 771
+        width: 136
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8fb6560d5b43e20800000000000000
+      internalID: 3329485931193039011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_59
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 809
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f222f912750502860800000000000000
+      internalID: 7503085314355700271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_60
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 797
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6248c25f01a717620800000000000000
+      internalID: 2770129459060966438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_61
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 805
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2504e8e6a98b54c60800000000000000
+      internalID: 7801844902908543058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_62
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 806
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799dc1c7cad202a80800000000000000
+      internalID: -8493738678380865129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_63
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 787
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a66442aea074a50800000000000000
+      internalID: 6505180187507190343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_64
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 787
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a80cb8e1758b3270800000000000000
+      internalID: 8231319468232149152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_65
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 791
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fba39c14e14b16d0800000000000000
+      internalID: -3018746677233996814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_66
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 789
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c69db1821926dc00800000000000000
+      internalID: 924971932934051529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_67
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 777
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139c3cc6c2af3b900800000000000000
+      internalID: 699177435882834225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_68
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 606
+        width: 130
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b46abc41983c80c0800000000000000
+      internalID: -4572217324979198796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_69
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 626
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1604036786ac3d0800000000000000
+      internalID: -3185618929586249305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_70
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 610
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307f465f21e6e4620800000000000000
+      internalID: 2760264649330194179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_71
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 618
+        width: 117
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772dbf02d1c1cc230800000000000000
+      internalID: 3660331508578374263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_72
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 640
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67ca9eabd40cfca0800000000000000
+      internalID: -5981900863481133204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_73
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 612
+        width: 146
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95aeaa9d396fb83b0800000000000000
+      internalID: -5509038604285187495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_74
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 646
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e203b96b8cfed20800000000000000
+      internalID: 3310084937753833065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_75
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 449
+        width: 176
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd724f1319b3a0ca0800000000000000
+      internalID: -6049957654624458785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_76
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 614
+        width: 130
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf79c9e01b1da990800000000000000
+      internalID: -7373207255479910468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_77
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 628
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3412eaa80534781d0800000000000000
+      internalID: -3348633784723562173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_78
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 598
+        width: 159
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b4096018732a9a0800000000000000
+      internalID: -6223350707772175608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_79
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 631
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df96b596943a2870800000000000000
+      internalID: 8658791054934712273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_80
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 630
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7620d1e3c93376860800000000000000
+      internalID: 7523038448695706215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_81
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 600
+        width: 180
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91464321cf8717ab0800000000000000
+      internalID: -5012091886254136295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_82
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 641
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df36b9efb7bf01be0800000000000000
+      internalID: -1508429365197970435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_83
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 610
+        width: 128
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a529c7d9d6aac90800000000000000
+      internalID: -7157788134584722813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_84
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 623
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e64900bcfa0e7070800000000000000
+      internalID: 8105928459714905829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_85
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 637
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9273fddef054d220800000000000000
+      internalID: 2509719947927843482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_86
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 614
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2378344f29d1570800000000000000
+      internalID: 8439062854564786876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_87
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 628
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61d5361847649950800000000000000
+      internalID: 6454897725236695403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_88
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 618
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d7f4e26c81fbeb0800000000000000
+      internalID: -4702012246491955909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_89
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 610
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb902aa177b486340800000000000000
+      internalID: 4857215173039098303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_90
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 610
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3659ae4d72957ab0800000000000000
+      internalID: -5010937943491520961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_91
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 618
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43299989a8453b550800000000000000
+      internalID: 6175372468297503284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_92
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 465
+        width: 150
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc16285443471890800000000000000
+      internalID: -7487441894664430401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_93
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 454
+        width: 154
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f136de67425da84d0800000000000000
+      internalID: -3131456238291950817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_94
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 457
+        width: 121
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cff4e2cc59d28810800000000000000
+      internalID: 1766212996312661961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_95
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 465
+        width: 152
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2836e777557dbe310800000000000000
+      internalID: 1435477668324598658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_96
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 455
+        width: 162
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdcf001d60ccdc80800000000000000
+      internalID: -8296544838869856835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_97
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 593
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7948cab1ef4153150800000000000000
+      internalID: 5851606372456367255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_98
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 602
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ca05df7656055e0800000000000000
+      internalID: -1922925543581242360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_99
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 455
+        width: 140
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826b7cf721c3e91c0800000000000000
+      internalID: -4495089327918303704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_100
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 564
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99b904459562b6d0800000000000000
+      internalID: -2976204711972456035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_101
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 453
+        width: 136
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9405d06b73b33530800000000000000
+      internalID: 3833605050309346461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_102
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 573
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9873a21492ddff410800000000000000
+      internalID: 1513171169076459401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_103
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 554
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837a476ca6d449310800000000000000
+      internalID: 1410837704265213752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_104
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 552
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a9ca89c05d70a00800000000000000
+      internalID: 722780515294026263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_105
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 536
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c23a74c784f94120800000000000000
+      internalID: 2398717140505604802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_106
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 543
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a453163e6a15f7260800000000000000
+      internalID: 7097481314980410698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_107
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 503
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a613aa2d412044a20800000000000000
+      internalID: 3045561536466268522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_108
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 463
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ec1af379c366480800000000000000
+      internalID: -8906364592773280130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_109
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 463
+        width: 59
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b48670daeeeb8910800000000000000
+      internalID: 1840827564998165685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 489
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91325717f77874720800000000000000
+      internalID: 2830379872259744537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_111
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 463
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bc07f45aaab9680800000000000000
+      internalID: -8747210224257938688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_112
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 473
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4783e9ec2f68759b0800000000000000
+      internalID: -5091452476312373132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_113
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 464
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e9efdb5acc1c620800000000000000
+      internalID: 2792738256175668855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_114
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 457
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bed41ad640e10f40800000000000000
+      internalID: 5693077998884150963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_115
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 471
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f072e638b35904eb0800000000000000
+      internalID: -4737622725153118449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_116
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 457
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98db67ed32440ea0800000000000000
+      internalID: -5907523977560205158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_117
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 433
+        width: 24
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec601ac750661e920800000000000000
+      internalID: 3017805399066740430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_118
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 449
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a6a7405dfc734c0800000000000000
+      internalID: -4307746004746474979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_119
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 296
+        width: 130
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d46ada13f1ab5050800000000000000
+      internalID: 5790399811414549719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_120
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 431
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9330536d66a5d5810800000000000000
+      internalID: 1755658827471323961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_121
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 304
+        width: 162
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19b4cdfb8900eb50800000000000000
+      internalID: 6620301949097261343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_122
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 292
+        width: 157
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6684d6195dd1a7150800000000000000
+      internalID: 5871037867335960678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_123
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 300
+        width: 126
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63f5e7a2e2bb6f10800000000000000
+      internalID: 2264099924233024367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_124
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 302
+        width: 154
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6bcb6e2a08d3d10800000000000000
+      internalID: 2106981637823444706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_125
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 449
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e791cef13e17570800000000000000
+      internalID: 8462794901050457646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_126
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 423
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619c391303f936170800000000000000
+      internalID: 8170549178319227158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_127
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 439
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0cff6753bc65140800000000000000
+      internalID: 4708173890952610036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_128
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 308
+        width: 156
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde40e9eddc6bc900800000000000000
+      internalID: 705777466980978395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_129
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 451
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3936bdf0604156b70800000000000000
+      internalID: 8891535055581307795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_130
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 290
+        width: 162
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c021e18abd3feb0800000000000000
+      internalID: -4687161272057066436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_131
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 314
+        width: 122
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724b1ba2b159fa240800000000000000
+      internalID: 4805223271340553255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_132
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 431
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78a691b4050c2f10800000000000000
+      internalID: 2246175831868483706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_133
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 423
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2311674db8ac630800000000000000
+      internalID: 3948121767973827240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_134
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 400
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea11f56ec24dffb0800000000000000
+      internalID: -4612456989116523808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_135
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 408
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc3e3faa943bcc40800000000000000
+      internalID: 5533574406124485819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_136
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 417
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f8b75670b7ca1f0800000000000000
+      internalID: -1032314942877102234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_137
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 387
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88c78b8717c444a0800000000000000
+      internalID: -6609939449133938547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_138
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 296
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b707ce04d446740800000000000000
+      internalID: 5144321615603989249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_139
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 337
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdeafeb5e667d1300800000000000000
+      internalID: 224465772799307484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_140
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 322
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb83423b0c79412c0800000000000000
+      internalID: -4461774476922308418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_141
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 320
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d762b28af0ccd730800000000000000
+      internalID: 4025304349129467864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_142
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 315
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157e8bbf95d60d880800000000000000
+      internalID: -8588244256152819887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_143
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 294
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e36e0b687136d50800000000000000
+      internalID: 6729248135482588692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_144
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 318
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5979c451c4757d920800000000000000
+      internalID: 3014974459834308501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_145
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 306
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79000a15bbd25c10800000000000000
+      internalID: 2040935152024029567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_146
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 315
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d7041bbcda86dd0800000000000000
+      internalID: -2492551303385809531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_147
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 286
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f016618597226fb0800000000000000
+      internalID: -4656115541673111305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_148
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 306
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb27170a7da07b10800000000000000
+      internalID: 1977270976032222184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_149
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 304
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3c02f68e74e2080800000000000000
+      internalID: -9210345124303682582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_150
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 304
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2d06062ce4b1ee00800000000000000
+      internalID: 1072337112634101034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_151
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 288
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391138b029864e160800000000000000
+      internalID: 7053877892836692371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_152
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 284
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582beba63530c2b60800000000000000
+      internalID: 7722551117841609349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_153
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 154
+        width: 151
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1effee9896b4a66f0800000000000000
+      internalID: -690656676190158879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_154
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 288
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40656ce46dbc8a580800000000000000
+      internalID: -8815572149272685052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_155
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 294
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240fc57f74c379880800000000000000
+      internalID: -8604342283277635518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_156
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 303
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590c40bc2e07e8d10800000000000000
+      internalID: 2129763793163829397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_157
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 140
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e447cc9e2cf8a170800000000000000
+      internalID: 8190073199502247141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_158
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 148
+        width: 149
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd3ec7a5af1cd520800000000000000
+      internalID: 2728090270625054129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_159
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 154
+        width: 116
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72391f0c36b5e3000800000000000000
+      internalID: 17551932553007911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_160
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 270
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b54fded0fc359e30800000000000000
+      internalID: 4509577607110411704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_161
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 142
+        width: 152
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c547949c03d793c80800000000000000
+      internalID: -8342499186238196644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_162
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 144
+        width: 134
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21001be9958f4db80800000000000000
+      internalID: -8370792743576731630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_163
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 131
+        width: 171
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb49a449503267f0800000000000000
+      internalID: -620880638661538891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_164
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 291
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e522bfa93fd9060800000000000000
+      internalID: 6961988445948501578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_165
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 288
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417d24f767f7e0340800000000000000
+      internalID: 4831939597133076244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_166
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 158
+        width: 118
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e439c2b9c872ac4d0800000000000000
+      internalID: -3113632707520982194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_167
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 278
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002ec0b19c9eda980800000000000000
+      internalID: -8525901469590953472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_168
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 260
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a73e78e976fbcba0800000000000000
+      internalID: -6067485069499549783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_169
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 256
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0273ac52e55f49540800000000000000
+      internalID: 5013902069879944992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_170
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 262
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ec67e39bdd24e60800000000000000
+      internalID: 7945156480321637986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_171
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 214
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0bab5dd241d94d0800000000000000
+      internalID: -3126320379233390400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_172
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 215
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d34f16db9c492e0800000000000000
+      internalID: -2119847709355262653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_173
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 214
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97cd971bd944b87f0800000000000000
+      internalID: -609317880500462471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_174
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 172
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7b1edd7fb4f58c0800000000000000
+      internalID: -4008401615384889395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_175
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 148
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402739b27bf3139d0800000000000000
+      internalID: -2796383837677719036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_176
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 132
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaeabd817f0c24aa0800000000000000
+      internalID: -6178163571292393814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_177
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 140
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32b7c3f5a4c70240800000000000000
+      internalID: 4757987748378817086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_178
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 145
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1706ca3c126c920800000000000000
+      internalID: 3010130525238096291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_179
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 138
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d383086f2ceebdce0800000000000000
+      internalID: -1379246339732260803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_180
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 97
+        width: 21
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792bf18aa8f63bda0800000000000000
+      internalID: -5930273642999991657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_181
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 140
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696e7d8641dfe0dd0800000000000000
+      internalID: -2517796877553375594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_182
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 128
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e713a13cd25362e40800000000000000
+      internalID: 5631246854736458110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_183
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 144
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daae7d48fc4ce4650800000000000000
+      internalID: 6219124531011250861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_184
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 142
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955e2eb6ee9b3a1a0800000000000000
+      internalID: -6799386578735930023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_185
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 136
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135c1e86d8f5a0110800000000000000
+      internalID: 1227898909366535473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_186
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 134
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc544e46ed62e480800000000000000
+      internalID: -8871407480043447050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_187
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 138
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9add34af84929be20800000000000000
+      internalID: 3366767589849292201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_188
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 143
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969e336aac34cfa80800000000000000
+      internalID: -8431789864693536407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_189
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 146
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39dc70214bde57a80800000000000000
+      internalID: -8469602166547952237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_190
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c107e72a3f4d780800000000000000
+      internalID: -8659028304295093136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_191
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 135
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a866272572a31260800000000000000
+      internalID: 7067170864326142121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_192
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 0
+        width: 162
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb26d47bd0533f60800000000000000
+      internalID: 8012837065510497208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_193
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 0
+        width: 151
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1929293610da940800000000000000
+      internalID: 5308901062912152045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_194
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 130
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a43708d251159740800000000000000
+      internalID: 5158047995732112544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_195
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 128
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64135971a33312350800000000000000
+      internalID: 5990125303976243526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_196
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 81
+        width: 25
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9492be9953f34abc0800000000000000
+      internalID: -3772821088381490871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_197
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 126
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47d76c6a9954ed60800000000000000
+      internalID: 7918552564602754890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_198
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 0
+        width: 132
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccebde94b78d9fe60800000000000000
+      internalID: 7996660637405920972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_199
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 111
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c184c68d714af20800000000000000
+      internalID: 3432895034260200524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_200
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 0
+        width: 192
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15c09bc5a8baead0800000000000000
+      internalID: -2672120406666590950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_201
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 125
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0c66ebe8a19e730800000000000000
+      internalID: 4028780542041702578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_202
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 126
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca642717cd6c64720800000000000000
+      internalID: 2830168065947354796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_203
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 117
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebdf5e03bf1eabb0800000000000000
+      internalID: -4922962488768603157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_204
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 0
+        width: 121
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f339127d0fc47e0800000000000000
+      internalID: -1779782945946255470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_205
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 128
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc766308470895370800000000000000
+      internalID: 8311815825144571855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_206
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 0
+        width: 114
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e0eb5f2cc6f6ec0800000000000000
+      internalID: -3571516394879185258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_207
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 111
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b573ad2ddb9a510800000000000000
+      internalID: 1560987459162430287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_208
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 118
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbc1b90a0dc868f0800000000000000
+      internalID: -546961911729501253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_209
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 110
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfac5047e202c7f80800000000000000
+      internalID: -8107569845286614275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_210
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 59
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfba36ff72fd651a0800000000000000
+      internalID: -6821019222724596739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_211
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 63
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44091004b96991880800000000000000
+      internalID: -8639708816595644348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_212
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 62
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374b0a066fd61bd50800000000000000
+      internalID: 6751298221355611251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeMove_213
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 39
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b73f380ce5c3050800000000000000
+      internalID: 5781600202577378133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ApprenticeMove_0: 2629288456316627419
+      ApprenticeMove_1: -588591966465074749
+      ApprenticeMove_10: -1422270823292872609
+      ApprenticeMove_100: -2976204711972456035
+      ApprenticeMove_101: 3833605050309346461
+      ApprenticeMove_102: 1513171169076459401
+      ApprenticeMove_103: 1410837704265213752
+      ApprenticeMove_104: 722780515294026263
+      ApprenticeMove_105: 2398717140505604802
+      ApprenticeMove_106: 7097481314980410698
+      ApprenticeMove_107: 3045561536466268522
+      ApprenticeMove_108: -8906364592773280130
+      ApprenticeMove_109: 1840827564998165685
+      ApprenticeMove_11: 5696759077253439759
+      ApprenticeMove_110: 2830379872259744537
+      ApprenticeMove_111: -8747210224257938688
+      ApprenticeMove_112: -5091452476312373132
+      ApprenticeMove_113: 2792738256175668855
+      ApprenticeMove_114: 5693077998884150963
+      ApprenticeMove_115: -4737622725153118449
+      ApprenticeMove_116: -5907523977560205158
+      ApprenticeMove_117: 3017805399066740430
+      ApprenticeMove_118: -4307746004746474979
+      ApprenticeMove_119: 5790399811414549719
+      ApprenticeMove_12: -7093051541840438801
+      ApprenticeMove_120: 1755658827471323961
+      ApprenticeMove_121: 6620301949097261343
+      ApprenticeMove_122: 5871037867335960678
+      ApprenticeMove_123: 2264099924233024367
+      ApprenticeMove_124: 2106981637823444706
+      ApprenticeMove_125: 8462794901050457646
+      ApprenticeMove_126: 8170549178319227158
+      ApprenticeMove_127: 4708173890952610036
+      ApprenticeMove_128: 705777466980978395
+      ApprenticeMove_129: 8891535055581307795
+      ApprenticeMove_13: 409157506435382412
+      ApprenticeMove_130: -4687161272057066436
+      ApprenticeMove_131: 4805223271340553255
+      ApprenticeMove_132: 2246175831868483706
+      ApprenticeMove_133: 3948121767973827240
+      ApprenticeMove_134: -4612456989116523808
+      ApprenticeMove_135: 5533574406124485819
+      ApprenticeMove_136: -1032314942877102234
+      ApprenticeMove_137: -6609939449133938547
+      ApprenticeMove_138: 5144321615603989249
+      ApprenticeMove_139: 224465772799307484
+      ApprenticeMove_14: -3754822120139747722
+      ApprenticeMove_140: -4461774476922308418
+      ApprenticeMove_141: 4025304349129467864
+      ApprenticeMove_142: -8588244256152819887
+      ApprenticeMove_143: 6729248135482588692
+      ApprenticeMove_144: 3014974459834308501
+      ApprenticeMove_145: 2040935152024029567
+      ApprenticeMove_146: -2492551303385809531
+      ApprenticeMove_147: -4656115541673111305
+      ApprenticeMove_148: 1977270976032222184
+      ApprenticeMove_149: -9210345124303682582
+      ApprenticeMove_15: 8624922873753722234
+      ApprenticeMove_150: 1072337112634101034
+      ApprenticeMove_151: 7053877892836692371
+      ApprenticeMove_152: 7722551117841609349
+      ApprenticeMove_153: -690656676190158879
+      ApprenticeMove_154: -8815572149272685052
+      ApprenticeMove_155: -8604342283277635518
+      ApprenticeMove_156: 2129763793163829397
+      ApprenticeMove_157: 8190073199502247141
+      ApprenticeMove_158: 2728090270625054129
+      ApprenticeMove_159: 17551932553007911
+      ApprenticeMove_16: 2259215461027669690
+      ApprenticeMove_160: 4509577607110411704
+      ApprenticeMove_161: -8342499186238196644
+      ApprenticeMove_162: -8370792743576731630
+      ApprenticeMove_163: -620880638661538891
+      ApprenticeMove_164: 6961988445948501578
+      ApprenticeMove_165: 4831939597133076244
+      ApprenticeMove_166: -3113632707520982194
+      ApprenticeMove_167: -8525901469590953472
+      ApprenticeMove_168: -6067485069499549783
+      ApprenticeMove_169: 5013902069879944992
+      ApprenticeMove_17: -8894385806356300847
+      ApprenticeMove_170: 7945156480321637986
+      ApprenticeMove_171: -3126320379233390400
+      ApprenticeMove_172: -2119847709355262653
+      ApprenticeMove_173: -609317880500462471
+      ApprenticeMove_174: -4008401615384889395
+      ApprenticeMove_175: -2796383837677719036
+      ApprenticeMove_176: -6178163571292393814
+      ApprenticeMove_177: 4757987748378817086
+      ApprenticeMove_178: 3010130525238096291
+      ApprenticeMove_179: -1379246339732260803
+      ApprenticeMove_18: -5772515182504215894
+      ApprenticeMove_180: -5930273642999991657
+      ApprenticeMove_181: -2517796877553375594
+      ApprenticeMove_182: 5631246854736458110
+      ApprenticeMove_183: 6219124531011250861
+      ApprenticeMove_184: -6799386578735930023
+      ApprenticeMove_185: 1227898909366535473
+      ApprenticeMove_186: -8871407480043447050
+      ApprenticeMove_187: 3366767589849292201
+      ApprenticeMove_188: -8431789864693536407
+      ApprenticeMove_189: -8469602166547952237
+      ApprenticeMove_19: 7575839421037975600
+      ApprenticeMove_190: -8659028304295093136
+      ApprenticeMove_191: 7067170864326142121
+      ApprenticeMove_192: 8012837065510497208
+      ApprenticeMove_193: 5308901062912152045
+      ApprenticeMove_194: 5158047995732112544
+      ApprenticeMove_195: 5990125303976243526
+      ApprenticeMove_196: -3772821088381490871
+      ApprenticeMove_197: 7918552564602754890
+      ApprenticeMove_198: 7996660637405920972
+      ApprenticeMove_199: 3432895034260200524
+      ApprenticeMove_2: -3644824104534085437
+      ApprenticeMove_20: 6747377329377872027
+      ApprenticeMove_200: -2672120406666590950
+      ApprenticeMove_201: 4028780542041702578
+      ApprenticeMove_202: 2830168065947354796
+      ApprenticeMove_203: -4922962488768603157
+      ApprenticeMove_204: -1779782945946255470
+      ApprenticeMove_205: 8311815825144571855
+      ApprenticeMove_206: -3571516394879185258
+      ApprenticeMove_207: 1560987459162430287
+      ApprenticeMove_208: -546961911729501253
+      ApprenticeMove_209: -8107569845286614275
+      ApprenticeMove_21: 1953530630214223918
+      ApprenticeMove_210: -6821019222724596739
+      ApprenticeMove_211: -8639708816595644348
+      ApprenticeMove_212: 6751298221355611251
+      ApprenticeMove_213: 5781600202577378133
+      ApprenticeMove_22: -1585453072555009432
+      ApprenticeMove_23: 3334493592527380600
+      ApprenticeMove_24: -7183625325059149712
+      ApprenticeMove_25: -5371981208750993893
+      ApprenticeMove_26: 5573006921865529143
+      ApprenticeMove_27: -1242936450465040540
+      ApprenticeMove_28: 7617788241834664202
+      ApprenticeMove_29: 5931031912141209363
+      ApprenticeMove_3: -2824952342588593511
+      ApprenticeMove_30: 8949343534038377841
+      ApprenticeMove_31: 7944719122008842513
+      ApprenticeMove_32: -543293886480278874
+      ApprenticeMove_33: 6234896740733306984
+      ApprenticeMove_34: 1104038046674315033
+      ApprenticeMove_35: -3880789172974079296
+      ApprenticeMove_36: -2299743650419381690
+      ApprenticeMove_37: -1837054981280218433
+      ApprenticeMove_38: -4364901673456641168
+      ApprenticeMove_39: -1665685213508766528
+      ApprenticeMove_4: 4435531045267002888
+      ApprenticeMove_40: 5860140422358727765
+      ApprenticeMove_41: -5723445935246526529
+      ApprenticeMove_42: 6029367149851254744
+      ApprenticeMove_43: 3095753553559896600
+      ApprenticeMove_44: 7439120037716038459
+      ApprenticeMove_45: 1814522600586643801
+      ApprenticeMove_46: -3903457627917092760
+      ApprenticeMove_47: 4519684213809267725
+      ApprenticeMove_48: -5275253109993749601
+      ApprenticeMove_49: 1294783258866051284
+      ApprenticeMove_5: -1376097453202560376
+      ApprenticeMove_50: 8924060793302720870
+      ApprenticeMove_51: -8577933655706915850
+      ApprenticeMove_52: -4912527437585651696
+      ApprenticeMove_53: -1709780857858482578
+      ApprenticeMove_54: 5619710469234602106
+      ApprenticeMove_55: -5756035636481879296
+      ApprenticeMove_56: -4861645640020247378
+      ApprenticeMove_57: 8988609954079432414
+      ApprenticeMove_58: 3329485931193039011
+      ApprenticeMove_59: 7503085314355700271
+      ApprenticeMove_6: 7221240075896419334
+      ApprenticeMove_60: 2770129459060966438
+      ApprenticeMove_61: 7801844902908543058
+      ApprenticeMove_62: -8493738678380865129
+      ApprenticeMove_63: 6505180187507190343
+      ApprenticeMove_64: 8231319468232149152
+      ApprenticeMove_65: -3018746677233996814
+      ApprenticeMove_66: 924971932934051529
+      ApprenticeMove_67: 699177435882834225
+      ApprenticeMove_68: -4572217324979198796
+      ApprenticeMove_69: -3185618929586249305
+      ApprenticeMove_7: -4232372477776888876
+      ApprenticeMove_70: 2760264649330194179
+      ApprenticeMove_71: 3660331508578374263
+      ApprenticeMove_72: -5981900863481133204
+      ApprenticeMove_73: -5509038604285187495
+      ApprenticeMove_74: 3310084937753833065
+      ApprenticeMove_75: -6049957654624458785
+      ApprenticeMove_76: -7373207255479910468
+      ApprenticeMove_77: -3348633784723562173
+      ApprenticeMove_78: -6223350707772175608
+      ApprenticeMove_79: 8658791054934712273
+      ApprenticeMove_8: 7467970298756318494
+      ApprenticeMove_80: 7523038448695706215
+      ApprenticeMove_81: -5012091886254136295
+      ApprenticeMove_82: -1508429365197970435
+      ApprenticeMove_83: -7157788134584722813
+      ApprenticeMove_84: 8105928459714905829
+      ApprenticeMove_85: 2509719947927843482
+      ApprenticeMove_86: 8439062854564786876
+      ApprenticeMove_87: 6454897725236695403
+      ApprenticeMove_88: -4702012246491955909
+      ApprenticeMove_89: 4857215173039098303
+      ApprenticeMove_9: 7203048804052162060
+      ApprenticeMove_90: -5010937943491520961
+      ApprenticeMove_91: 6175372468297503284
+      ApprenticeMove_92: -7487441894664430401
+      ApprenticeMove_93: -3131456238291950817
+      ApprenticeMove_94: 1766212996312661961
+      ApprenticeMove_95: 1435477668324598658
+      ApprenticeMove_96: -8296544838869856835
+      ApprenticeMove_97: 5851606372456367255
+      ApprenticeMove_98: -1922925543581242360
+      ApprenticeMove_99: -4495089327918303704
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

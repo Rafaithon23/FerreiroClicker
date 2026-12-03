@@ -1,0 +1,1560 @@
+fileFormatVersion: 2
+guid: f50eb0b44c4898442acd73b1107ae1c4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8332244221070867249
+    second: BlacksmithNorth_0
+  - first:
+      213: -3364480054427184963
+    second: BlacksmithNorth_1
+  - first:
+      213: -5118916435373096512
+    second: BlacksmithNorth_2
+  - first:
+      213: -5384503705563556159
+    second: BlacksmithNorth_3
+  - first:
+      213: -1474611442800664397
+    second: BlacksmithNorth_4
+  - first:
+      213: 2451059524837889044
+    second: BlacksmithNorth_5
+  - first:
+      213: 172765807654823789
+    second: BlacksmithNorth_6
+  - first:
+      213: 2380423182079843787
+    second: BlacksmithNorth_7
+  - first:
+      213: 2577141480777176920
+    second: BlacksmithNorth_8
+  - first:
+      213: -739832125235519371
+    second: BlacksmithNorth_9
+  - first:
+      213: -9193520847852077936
+    second: BlacksmithNorth_10
+  - first:
+      213: -4150145930549104576
+    second: BlacksmithNorth_11
+  - first:
+      213: 2745827674539317803
+    second: BlacksmithNorth_12
+  - first:
+      213: -4282615095925575003
+    second: BlacksmithNorth_13
+  - first:
+      213: -6595264407711145630
+    second: BlacksmithNorth_14
+  - first:
+      213: -1642371701569699328
+    second: BlacksmithNorth_15
+  - first:
+      213: 7835978557089463953
+    second: BlacksmithNorth_16
+  - first:
+      213: 2209146060381225771
+    second: BlacksmithNorth_17
+  - first:
+      213: 2630820017357290725
+    second: BlacksmithNorth_18
+  - first:
+      213: -4649290065958480153
+    second: BlacksmithNorth_19
+  - first:
+      213: -5916418346031706669
+    second: BlacksmithNorth_20
+  - first:
+      213: 1693563313217971353
+    second: BlacksmithNorth_21
+  - first:
+      213: -8155374858592777971
+    second: BlacksmithNorth_22
+  - first:
+      213: -8583792377268750122
+    second: BlacksmithNorth_23
+  - first:
+      213: 6146121136870767528
+    second: BlacksmithNorth_24
+  - first:
+      213: -5673652004345912206
+    second: BlacksmithNorth_25
+  - first:
+      213: -3465023272852012054
+    second: BlacksmithNorth_26
+  - first:
+      213: 7184763266613237237
+    second: BlacksmithNorth_27
+  - first:
+      213: 6445674175682671842
+    second: BlacksmithNorth_28
+  - first:
+      213: 2871454636728404186
+    second: BlacksmithNorth_29
+  - first:
+      213: 2487565783486961854
+    second: BlacksmithNorth_30
+  - first:
+      213: -3949342161662240410
+    second: BlacksmithNorth_31
+  - first:
+      213: -5431262741037734668
+    second: BlacksmithNorth_32
+  - first:
+      213: 8426493118379129633
+    second: BlacksmithNorth_33
+  - first:
+      213: -3221258558501460201
+    second: BlacksmithNorth_34
+  - first:
+      213: 2986055711958774011
+    second: BlacksmithNorth_35
+  - first:
+      213: 5725150202234575477
+    second: BlacksmithNorth_36
+  - first:
+      213: 2245555057134802157
+    second: BlacksmithNorth_37
+  - first:
+      213: 6674266253887023128
+    second: BlacksmithNorth_38
+  - first:
+      213: -2861800587905632338
+    second: BlacksmithNorth_39
+  - first:
+      213: -4789968717898920888
+    second: BlacksmithNorth_40
+  - first:
+      213: 7772511377044137571
+    second: BlacksmithNorth_41
+  - first:
+      213: 6494637898824267360
+    second: BlacksmithNorth_42
+  - first:
+      213: 8069246562794370484
+    second: BlacksmithNorth_43
+  - first:
+      213: 5656160224340116613
+    second: BlacksmithNorth_44
+  - first:
+      213: -2388302768005460909
+    second: BlacksmithNorth_45
+  - first:
+      213: 3132341010027357810
+    second: BlacksmithNorth_46
+  - first:
+      213: 3330799267000898908
+    second: BlacksmithNorth_47
+  - first:
+      213: -1362752642883043997
+    second: BlacksmithNorth_48
+  - first:
+      213: -1141565377408102617
+    second: BlacksmithNorth_49
+  - first:
+      213: -456868590929543018
+    second: BlacksmithNorth_50
+  - first:
+      213: 7622397360820869085
+    second: BlacksmithNorth_51
+  - first:
+      213: -6587384428744151131
+    second: BlacksmithNorth_52
+  - first:
+      213: 6895433505179176468
+    second: BlacksmithNorth_53
+  - first:
+      213: -6367369129642466160
+    second: BlacksmithNorth_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlacksmithNorth_0
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 620
+        width: 43
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13bfab219f312a370800000000000000
+      internalID: 8332244221070867249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_1
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 552
+        width: 134
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db01bfd5737fe41d0800000000000000
+      internalID: -3364480054427184963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_2
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 659
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c18daa8f94f5f8b0800000000000000
+      internalID: -5118916435373096512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_3
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 682
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c61c1a78666645b0800000000000000
+      internalID: -5384503705563556159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_4
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 666
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0e322a4b0298be0800000000000000
+      internalID: -1474611442800664397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_5
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 675
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414dc4dc6a9e30220800000000000000
+      internalID: 2451059524837889044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_6
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 677
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6769923699c56200800000000000000
+      internalID: 172765807654823789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_7
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 651
+        width: 72
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd59f6a546f80120800000000000000
+      internalID: 2380423182079843787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_8
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 439
+        width: 401
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857d5a1c588d3c320800000000000000
+      internalID: 2577141480777176920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_9
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 626
+        width: 55
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5702ae51a969bb5f0800000000000000
+      internalID: -739832125235519371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 612
+        width: 68
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cf0ac8f7d0a6080800000000000000
+      internalID: -9193520847852077936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_11
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 620
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040769bb348b766c0800000000000000
+      internalID: -4150145930549104576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_12
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 612
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a5a53d8b32b1620800000000000000
+      internalID: 2745827674539317803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_13
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 573
+        width: 67
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a271a1b2481194c0800000000000000
+      internalID: -4282615095925575003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_14
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 23
+        width: 297
+        height: 603
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261a992e6f9e874a0800000000000000
+      internalID: -6595264407711145630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_15
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 476
+        width: 172
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002c8ca93af1539e0800000000000000
+      internalID: -1642371701569699328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_16
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 612
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e35ea1bfcfebc60800000000000000
+      internalID: 7835978557089463953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_17
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 624
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b230af923a678ae10800000000000000
+      internalID: 2209146060381225771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_18
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 626
+        width: 53
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec719afddc828420800000000000000
+      internalID: 2630820017357290725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_19
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 612
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6dac861576a7fb0800000000000000
+      internalID: -4649290065958480153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_20
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 612
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd0d2e5cd8a4eda0800000000000000
+      internalID: -5916418346031706669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_21
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 81
+        width: 317
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994adf84cdeb08710800000000000000
+      internalID: 1693563313217971353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_22
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 524
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d090d6f66c942de80800000000000000
+      internalID: -8155374858592777971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_23
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 564
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8b03fcf4e30e880800000000000000
+      internalID: -8583792377268750122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_24
+      rect:
+        serializedVersion: 2
+        x: 1516
+        y: 564
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abb3b54c986b4550800000000000000
+      internalID: 6146121136870767528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_25
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 564
+        width: 19
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27467c5ff832341b0800000000000000
+      internalID: -5673652004345912206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_26
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 526
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3c13b11b3c9efc0800000000000000
+      internalID: -3465023272852012054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_27
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 15
+        width: 459
+        height: 530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5d1cddf1865b360800000000000000
+      internalID: 7184763266613237237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_28
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 130
+        width: 329
+        height: 403
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4797b1382a37950800000000000000
+      internalID: 6445674175682671842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_29
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 289
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad848da47c479d720800000000000000
+      internalID: 2871454636728404186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_30
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 15
+        width: 413
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8182086eb958220800000000000000
+      internalID: 2487565783486961854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_31
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 184
+        width: 268
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66916ad7a3e1139c0800000000000000
+      internalID: -3949342161662240410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 132
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4a1a6205740a4b0800000000000000
+      internalID: -5431262741037734668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_33
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 79
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bf24f78dae0f470800000000000000
+      internalID: 8426493118379129633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_34
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71765d2786acb43d0800000000000000
+      internalID: -3221258558501460201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_35
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 77
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf034d669d9907920800000000000000
+      internalID: 2986055711958774011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_36
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 79
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a92f996c1d37f40800000000000000
+      internalID: 5725150202234575477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_37
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 61
+        width: 17
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de41a105d60d92f10800000000000000
+      internalID: 2245555057134802157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_38
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 81
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818205fcbc1cf9c50800000000000000
+      internalID: 6674266253887023128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_39
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 23
+        width: 113
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea771eb1787d848d0800000000000000
+      internalID: -2861800587905632338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_40
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 31
+        width: 62
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cc66454dc968db0800000000000000
+      internalID: -4789968717898920888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_41
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366e569bae18ddb60800000000000000
+      internalID: 7772511377044137571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_42
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 32
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066b53842c6912a50800000000000000
+      internalID: 6494637898824267360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_43
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 13
+        width: 50
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b576640ff8bbff60800000000000000
+      internalID: 8069246562794370484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_44
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 25
+        width: 107
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5848c74a1c7be7e40800000000000000
+      internalID: 5656160224340116613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_45
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 71
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35cc3f8494b0bded0800000000000000
+      internalID: -2388302768005460909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_46
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 54
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276a1128d8f487b20800000000000000
+      internalID: 3132341010027357810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_47
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5558b73940693e20800000000000000
+      internalID: 3330799267000898908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_48
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 38
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d3b3401b7861de0800000000000000
+      internalID: -1362752642883043997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_49
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 27
+        width: 78
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f84b766585820f0800000000000000
+      internalID: -1141565377408102617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_50
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 47
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6908c98ef60e8a9f0800000000000000
+      internalID: -456868590929543018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_51
+      rect:
+        serializedVersion: 2
+        x: 1896
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd75a94b30238c960800000000000000
+      internalID: 7622397360820869085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_52
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 39
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afe3c573c8e494a0800000000000000
+      internalID: -6587384428744151131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_53
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 38
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e08884d3081bf50800000000000000
+      internalID: 6895433505179176468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithNorth_54
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 48
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0946fd9238f82a7a0800000000000000
+      internalID: -6367369129642466160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlacksmithNorth_0: 8332244221070867249
+      BlacksmithNorth_1: -3364480054427184963
+      BlacksmithNorth_10: -9193520847852077936
+      BlacksmithNorth_11: -4150145930549104576
+      BlacksmithNorth_12: 2745827674539317803
+      BlacksmithNorth_13: -4282615095925575003
+      BlacksmithNorth_14: -6595264407711145630
+      BlacksmithNorth_15: -1642371701569699328
+      BlacksmithNorth_16: 7835978557089463953
+      BlacksmithNorth_17: 2209146060381225771
+      BlacksmithNorth_18: 2630820017357290725
+      BlacksmithNorth_19: -4649290065958480153
+      BlacksmithNorth_2: -5118916435373096512
+      BlacksmithNorth_20: -5916418346031706669
+      BlacksmithNorth_21: 1693563313217971353
+      BlacksmithNorth_22: -8155374858592777971
+      BlacksmithNorth_23: -8583792377268750122
+      BlacksmithNorth_24: 6146121136870767528
+      BlacksmithNorth_25: -5673652004345912206
+      BlacksmithNorth_26: -3465023272852012054
+      BlacksmithNorth_27: 7184763266613237237
+      BlacksmithNorth_28: 6445674175682671842
+      BlacksmithNorth_29: 2871454636728404186
+      BlacksmithNorth_3: -5384503705563556159
+      BlacksmithNorth_30: 2487565783486961854
+      BlacksmithNorth_31: -3949342161662240410
+      BlacksmithNorth_32: -5431262741037734668
+      BlacksmithNorth_33: 8426493118379129633
+      BlacksmithNorth_34: -3221258558501460201
+      BlacksmithNorth_35: 2986055711958774011
+      BlacksmithNorth_36: 5725150202234575477
+      BlacksmithNorth_37: 2245555057134802157
+      BlacksmithNorth_38: 6674266253887023128
+      BlacksmithNorth_39: -2861800587905632338
+      BlacksmithNorth_4: -1474611442800664397
+      BlacksmithNorth_40: -4789968717898920888
+      BlacksmithNorth_41: 7772511377044137571
+      BlacksmithNorth_42: 6494637898824267360
+      BlacksmithNorth_43: 8069246562794370484
+      BlacksmithNorth_44: 5656160224340116613
+      BlacksmithNorth_45: -2388302768005460909
+      BlacksmithNorth_46: 3132341010027357810
+      BlacksmithNorth_47: 3330799267000898908
+      BlacksmithNorth_48: -1362752642883043997
+      BlacksmithNorth_49: -1141565377408102617
+      BlacksmithNorth_5: 2451059524837889044
+      BlacksmithNorth_50: -456868590929543018
+      BlacksmithNorth_51: 7622397360820869085
+      BlacksmithNorth_52: -6587384428744151131
+      BlacksmithNorth_53: 6895433505179176468
+      BlacksmithNorth_54: -6367369129642466160
+      BlacksmithNorth_6: 172765807654823789
+      BlacksmithNorth_7: 2380423182079843787
+      BlacksmithNorth_8: 2577141480777176920
+      BlacksmithNorth_9: -739832125235519371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

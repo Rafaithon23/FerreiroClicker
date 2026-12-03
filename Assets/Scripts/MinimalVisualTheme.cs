@@ -3,7 +3,6 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-// Visual styling only. Existing buttons, colliders, saves and gameplay remain owned by their controllers.
 public class MinimalVisualTheme : MonoBehaviour
 {
     public static bool IsReady { get; private set; }
@@ -31,7 +30,8 @@ public class MinimalVisualTheme : MonoBehaviour
     }
     private IEnumerator Start()
     {
-        // Runtime shop, tutorial and combat panels are built in their controllers' Start methods.
+
+        // Aguarda a criação dos painéis pelos outros scripts.
         yield return null;
         var scene = gameObject.scene;
         bool menu = scene.name == "MainMenu";
@@ -91,8 +91,8 @@ public class MinimalVisualTheme : MonoBehaviour
                     r.sizeDelta = new Vector2(1100, 210);
                 }
                 Button parentButton = text.GetComponentInParent<Button>(true);
-                if (menu && parentButton != null && (parentButton.name == "StartButton" || parentButton.name == "QuitButton"))
-                { text.gameObject.SetActive(true); text.enabled = true; text.raycastTarget = false; text.text = parentButton.name == "StartButton" ? "JOGAR" : "SAIR"; }
+                if (menu && parentButton != null && (parentButton.name == "StartButton" || parentButton.name == "CoopButton" || parentButton.name == "QuitButton"))
+                { text.gameObject.SetActive(true); text.enabled = true; text.raycastTarget = false; text.text = parentButton.name == "StartButton" ? "JOGAR" : parentButton.name == "CoopButton" ? "COOP" : "SAIR"; }
                 if (text.name == "CloseButtonText") { text.enabled = true; text.text = "X"; }
                 if (text.name.StartsWith("Header"))
                 {
@@ -120,10 +120,10 @@ public class MinimalVisualTheme : MonoBehaviour
     private static readonly Color WoodInk = new Color(.24f, .16f, .11f);
     private readonly System.Collections.Generic.Dictionary<Color, Sprite> skins = new System.Collections.Generic.Dictionary<Color, Sprite>();
 
-    // A small sliced sprite keeps the frame corners crisp at every panel/button size.
+    // Aplica a moldura aos painéis e botões.
     private void Skin(Image image, Color fill)
     {
-        // Os painéis atuais não dependem das antigas texturas de fundo.
+
         image.enabled = true;
         if (!skins.TryGetValue(fill, out Sprite sprite))
         {
@@ -160,6 +160,7 @@ public class MinimalVisualTheme : MonoBehaviour
         foreach (Sprite sprite in skins.Values) { Destroy(sprite.texture); Destroy(sprite); }
         skins.Clear();
     }
+    // Aplica uma cor uniforme ao elemento da interface.
     private static void Solid(Image image, Color color, bool border)
     {
         image.enabled = true;
@@ -170,4 +171,5 @@ public class MinimalVisualTheme : MonoBehaviour
         edge.enabled = true; edge.effectColor = Steel; edge.effectDistance = new Vector2(2, -2);
     }
 }
+
 

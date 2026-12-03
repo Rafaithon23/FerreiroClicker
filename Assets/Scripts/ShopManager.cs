@@ -1,12 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-/// <summary>
-/// Controla o painel da loja de upgrades: abre/fecha por cima do jogo e
-/// atualiza os cards (nome, descricao, nivel, custo, bloqueado ou nao).
-/// Coloque este script num GameObject da Canvas e arraste o painel, o
-/// botao de fechar e os cards no Inspector.
-/// </summary>
 public class ShopManager : MonoBehaviour
 {
     public static ShopManager Instance { get; private set; }
@@ -17,7 +11,6 @@ public class ShopManager : MonoBehaviour
     [Tooltip("Botao 'X' que fecha a loja")]
     public Button closeButton;
 
-    /// <summary>True enquanto o painel da loja esta aberto. AnvilClicker usa isso pra nao deixar bater na bigorna por baixo da loja.</summary>
     public bool IsShopOpen => shopPanel != null && shopPanel.activeSelf;
 
     [System.Serializable]
@@ -56,8 +49,7 @@ public class ShopManager : MonoBehaviour
     private readonly System.Collections.Generic.Dictionary<string, Image> lockImages = new System.Collections.Generic.Dictionary<string, Image>();
     private readonly System.Collections.Generic.Dictionary<Sprite, Sprite> croppedSprites = new System.Collections.Generic.Dictionary<Sprite, Sprite>();
 
-    // One shared layout for the scene and every screen size. Keep the window's
-    // proportions instead of stretching its art or letting the last row escape.
+    // Organiza os elementos da loja.
     public void ApplyLayout()
     {
         if (shopPanel == null) return;
@@ -124,7 +116,7 @@ public class ShopManager : MonoBehaviour
             var colors = card.button.colors;
             colors.disabledColor = new Color(0.8f, 0.8f, 0.85f, 1f);
             card.button.colors = colors;
-            // A quiet square backdrop keeps the small pixel icons readable.
+
             var frame = EnsureImage(rect, "IconFrame", null);
             frame.enabled = true;
             frame.type = Image.Type.Simple;
@@ -178,7 +170,7 @@ public class ShopManager : MonoBehaviour
         if (closeButton != null)
         {
             Place(closeButton.transform as RectTransform, new Vector2(611f, 457f), new Vector2(66f, 66f));
-            // Match the click to the visible glove, as on the other shop buttons.
+
             var closeTarget = closeButton.GetComponent<HammerClickTarget>();
             if (closeTarget == null) closeTarget = closeButton.gameObject.AddComponent<HammerClickTarget>();
             closeTarget.hitPadding = 20f;
@@ -208,8 +200,7 @@ public class ShopManager : MonoBehaviour
         FitWindow();
     }
 
-    // Slice out transparent export padding in Unity, without resampling the
-    // pixel art. Normalized bounds also work when the texture importer scales it.
+    // Recorta a margem transparente do sprite.
     private Sprite VisibleSprite(Sprite source, Vector4 bounds)
     {
         if (source == null || bounds.z <= 0f || bounds.w <= 0f) return source;
@@ -221,8 +212,6 @@ public class ShopManager : MonoBehaviour
         croppedSprites[source] = result;
         return result;
     }
-
-
 
     private static Image EnsureImage(Transform parent, string objectName, Sprite sprite)
     {
@@ -278,6 +267,7 @@ public class ShopManager : MonoBehaviour
         text.raycastTarget = false;
     }
 
+    // Ajusta a loja ao tamanho disponível na tela.
     private void FitWindow()
     {
         if (window == null || shopPanel == null) return;
@@ -358,10 +348,7 @@ public class ShopManager : MonoBehaviour
 
     private void HandleGoldChanged(double gold)
     {
-        // So vale a pena reconstruir o texto dos cards enquanto a loja
-        // esta visivel - com ouro passivo (aprendizes/forja) esse evento
-        // dispara a cada frame, e refazer os cards escondidos toda hora
-        // era trabalho (e alocacao de string) jogado fora.
+
         if (IsShopOpen)
         {
             cardsDirty = true;
@@ -391,6 +378,7 @@ public class ShopManager : MonoBehaviour
         }
     }
 
+    // Solicita a compra e atualiza a loja.
     private void BuyAndRefresh(string id)
     {
         if (GameManager.Instance == null) return;
@@ -404,6 +392,7 @@ public class ShopManager : MonoBehaviour
         RefreshCards();
     }
 
+    // Atualiza os preços e os estados das melhorias.
     private void RefreshCards()
     {
         if (GameManager.Instance == null) return;

@@ -1,6 +1,5 @@
 using UnityEngine;
 
-// Serialized references keep the same shop art available in editor and player builds.
 public class ShopArtCatalog : ScriptableObject
 {
     public Sprite windowSprite, cardSprite, categoryPlaque, iconFrame, lockSprite, closeSprite;
@@ -8,6 +7,7 @@ public class ShopArtCatalog : ScriptableObject
     public Sprite[] icons;
     public string[] upgradeIds;
 
+    // Busca o ícone da melhoria pelo identificador.
     public Sprite FindIcon(string upgradeId)
     {
         if (upgradeIds == null || icons == null) return null;

@@ -1,32 +1,38 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-/// <summary>
-/// Controla o botao "Jogar" da tela inicial (menu). Coloque este script
-/// num GameObject vazio na cena do menu e arraste o metodo StartGame()
-/// pro OnClick do botao.
-/// </summary>
 public class MenuManager : MonoBehaviour
 {
     [Tooltip("Nome exato da cena do jogo (precisa estar adicionada no Build Settings)")]
     public string gameSceneName = "SampleScene";
 
+    // Inicia a partida com a transição entre cenas.
     public void StartGame()
     {
-        // Fade preto suave em vez do corte seco - ver SceneTransition.cs.
-        // Se por algum motivo o objeto de transicao nao existir na cena,
-        // cai pro load direto (nunca trava o botao Jogar).
+        LoadMode(gameSceneName);
+    }
+
+    void Start()
+    {
+        foreach(var button in FindObjectsByType<UnityEngine.UI.Button>(FindObjectsInactive.Include,FindObjectsSortMode.None))
+            if(button.name=="CoopButton")button.gameObject.SetActive(false);
+    }
+    public void StartCoop() { StartGame(); }
+
+    void LoadMode(string sceneName)
+    {
+
         if (SceneTransition.Instance != null)
         {
-            SceneTransition.Instance.LoadScene(gameSceneName);
+            SceneTransition.Instance.LoadScene(sceneName);
         }
         else
         {
-            SceneManager.LoadScene(gameSceneName);
+            SceneManager.LoadScene(sceneName);
         }
     }
 
-    /// <summary>Fecha o jogo. No Editor apenas para o Play Mode, pra poder testar.</summary>
+    // Encerra o jogo ou o Play Mode no editor.
     public void QuitGame()
     {
 #if UNITY_EDITOR

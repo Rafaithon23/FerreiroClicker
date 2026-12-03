@@ -19,6 +19,7 @@ public class EnemyTarget : MonoBehaviour
     private bool dying;
     private Coroutine shakeRoutine;
 
+    // Configura a vida e a apresentação do inimigo.
     public void Setup(HordeManager owner, int hp, Image img, Button btn, RectTransform rt, Vector2 targetPos, float spawnDuration, float startDelay)
     {
         horde = owner;
@@ -34,12 +35,7 @@ public class EnemyTarget : MonoBehaviour
         StartCoroutine(SpawnRoutine(spawnDuration, startDelay));
     }
 
-    /// <summary>
-    /// Entrada "PUF": nasce direto na posicao final, com escala
-    /// 0% -> 70% -> 110% -> 100% + fade, em vez de deslizar de fora da
-    /// tela. Mais barato visualmente e da aquele efeito de "a horda
-    /// estourou na tela".
-    /// </summary>
+    // Anima a entrada do inimigo.
     private IEnumerator SpawnRoutine(float duration, float delay)
     {
         rectTransform.anchoredPosition = basePosition;
@@ -64,7 +60,6 @@ public class EnemyTarget : MonoBehaviour
         if (!dying && button != null) button.interactable = true;
     }
 
-    /// <summary>Curva simples (sem AnimationCurve, feita em runtime): 0 -> 0.7 -> 1.1 -> 1.0.</summary>
     private static float EvaluatePunchScale(float p)
     {
         if (p < 0.45f) return Mathf.Lerp(0f, 0.7f, p / 0.45f);
@@ -72,6 +67,7 @@ public class EnemyTarget : MonoBehaviour
         return Mathf.Lerp(1.1f, 1.0f, (p - 0.75f) / 0.25f);
     }
 
+    // Aplica o dano do martelo e verifica se o inimigo morreu.
     private void HandleClicked()
     {
         if (dying || button == null || !button.interactable) return;
@@ -83,8 +79,6 @@ public class EnemyTarget : MonoBehaviour
             return;
         }
 
-        // O dano por martelada sobe conforme o tier do martelo comprado na loja
-        // (Martelo Reforcado / Martelo Lendario - ver GameManager.HammerDamagePerHit).
         int damage = GameManager.Instance != null ? GameManager.Instance.HammerDamagePerHit : 1;
         currentHp = Mathf.Max(0, currentHp - damage);
         RefreshHealth();
@@ -138,7 +132,6 @@ public class EnemyTarget : MonoBehaviour
         if (healthText != null) healthText.text = currentHp + "/" + maxHp;
     }
 
-    /// <summary>Tremidinha rapida na posicao ao levar um golpe (nao-letal ou nao).</summary>
     private IEnumerator ShakeRoutine()
     {
         float duration = 0.14f;
@@ -169,7 +162,7 @@ public class EnemyTarget : MonoBehaviour
         if (image != null) image.color = original;
     }
 
-    /// <summary>Encolhe + desaparece ao morrer, em vez de sumir instantaneo.</summary>
+    // Anima a saída do inimigo derrotado.
     private IEnumerator DeathRoutine()
     {
         if (shakeRoutine != null) StopCoroutine(shakeRoutine);

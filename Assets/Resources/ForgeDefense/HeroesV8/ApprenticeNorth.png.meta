@@ -1,0 +1,4394 @@
+fileFormatVersion: 2
+guid: 9fab2518211d1604cbe9b22bcb66e69f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4306919735209576377
+    second: ApprenticeNorth_0
+  - first:
+      213: -7176256469724955958
+    second: ApprenticeNorth_1
+  - first:
+      213: -8498644835454115318
+    second: ApprenticeNorth_2
+  - first:
+      213: 5297312935864101731
+    second: ApprenticeNorth_3
+  - first:
+      213: 3498577570398035736
+    second: ApprenticeNorth_4
+  - first:
+      213: 4134589435279860145
+    second: ApprenticeNorth_5
+  - first:
+      213: -982684649105394525
+    second: ApprenticeNorth_6
+  - first:
+      213: 2434726392216088712
+    second: ApprenticeNorth_7
+  - first:
+      213: 3899605591371866096
+    second: ApprenticeNorth_8
+  - first:
+      213: 7631692987328121639
+    second: ApprenticeNorth_9
+  - first:
+      213: 2391261610138218326
+    second: ApprenticeNorth_10
+  - first:
+      213: 4863187493431282679
+    second: ApprenticeNorth_11
+  - first:
+      213: 4203876161236140243
+    second: ApprenticeNorth_12
+  - first:
+      213: -8787100482880930623
+    second: ApprenticeNorth_13
+  - first:
+      213: 1227285651688308710
+    second: ApprenticeNorth_14
+  - first:
+      213: 801200060883466116
+    second: ApprenticeNorth_15
+  - first:
+      213: 625416458571098697
+    second: ApprenticeNorth_16
+  - first:
+      213: 5714674102062835622
+    second: ApprenticeNorth_17
+  - first:
+      213: -3084857331482717165
+    second: ApprenticeNorth_18
+  - first:
+      213: 8744928923521698872
+    second: ApprenticeNorth_19
+  - first:
+      213: 6990719181604983485
+    second: ApprenticeNorth_20
+  - first:
+      213: -8099005761314851876
+    second: ApprenticeNorth_21
+  - first:
+      213: 475279732509615358
+    second: ApprenticeNorth_22
+  - first:
+      213: 3270906014555411037
+    second: ApprenticeNorth_23
+  - first:
+      213: -4474154740007653225
+    second: ApprenticeNorth_24
+  - first:
+      213: -7029386520294520051
+    second: ApprenticeNorth_25
+  - first:
+      213: -7958002151686964148
+    second: ApprenticeNorth_26
+  - first:
+      213: -5220493248753424415
+    second: ApprenticeNorth_27
+  - first:
+      213: 1617217616142474316
+    second: ApprenticeNorth_28
+  - first:
+      213: -3510811581357028394
+    second: ApprenticeNorth_29
+  - first:
+      213: -44280089774039897
+    second: ApprenticeNorth_30
+  - first:
+      213: 4819523147885575836
+    second: ApprenticeNorth_31
+  - first:
+      213: 1492699017228880310
+    second: ApprenticeNorth_32
+  - first:
+      213: -7918150245594768308
+    second: ApprenticeNorth_33
+  - first:
+      213: -7436615301108678328
+    second: ApprenticeNorth_34
+  - first:
+      213: 2148286700191470378
+    second: ApprenticeNorth_35
+  - first:
+      213: 5003836267805981228
+    second: ApprenticeNorth_36
+  - first:
+      213: -6277425533274536871
+    second: ApprenticeNorth_37
+  - first:
+      213: -2273749484881891916
+    second: ApprenticeNorth_38
+  - first:
+      213: -6612323348216355855
+    second: ApprenticeNorth_39
+  - first:
+      213: 3499809930589991830
+    second: ApprenticeNorth_40
+  - first:
+      213: 7136416698821542733
+    second: ApprenticeNorth_41
+  - first:
+      213: -7093517912753332055
+    second: ApprenticeNorth_42
+  - first:
+      213: 5918788756915736880
+    second: ApprenticeNorth_43
+  - first:
+      213: -75793601144937730
+    second: ApprenticeNorth_44
+  - first:
+      213: -2213864807280521082
+    second: ApprenticeNorth_45
+  - first:
+      213: 1164810250889805341
+    second: ApprenticeNorth_46
+  - first:
+      213: 3721796943983013061
+    second: ApprenticeNorth_47
+  - first:
+      213: -8492131731540916113
+    second: ApprenticeNorth_48
+  - first:
+      213: -6791699564321885808
+    second: ApprenticeNorth_49
+  - first:
+      213: 4173596849386388684
+    second: ApprenticeNorth_50
+  - first:
+      213: -3862186056946744675
+    second: ApprenticeNorth_51
+  - first:
+      213: -4949102871859255066
+    second: ApprenticeNorth_52
+  - first:
+      213: 3590304917275769249
+    second: ApprenticeNorth_53
+  - first:
+      213: 982817063728496459
+    second: ApprenticeNorth_54
+  - first:
+      213: -5271809758647401181
+    second: ApprenticeNorth_55
+  - first:
+      213: 817013479571293741
+    second: ApprenticeNorth_56
+  - first:
+      213: -5516480247838714756
+    second: ApprenticeNorth_57
+  - first:
+      213: 1040595053851438857
+    second: ApprenticeNorth_58
+  - first:
+      213: -3465264031315134163
+    second: ApprenticeNorth_59
+  - first:
+      213: -4657963767328623185
+    second: ApprenticeNorth_60
+  - first:
+      213: 3182686336531343188
+    second: ApprenticeNorth_61
+  - first:
+      213: 7757880256930240114
+    second: ApprenticeNorth_62
+  - first:
+      213: -4292377376786546439
+    second: ApprenticeNorth_63
+  - first:
+      213: -3229171244047633181
+    second: ApprenticeNorth_64
+  - first:
+      213: -1540213915979880233
+    second: ApprenticeNorth_65
+  - first:
+      213: 4537572188264884196
+    second: ApprenticeNorth_66
+  - first:
+      213: 2649956322337358768
+    second: ApprenticeNorth_67
+  - first:
+      213: -8177096216675852237
+    second: ApprenticeNorth_68
+  - first:
+      213: 327404894075307193
+    second: ApprenticeNorth_69
+  - first:
+      213: -3441035603077742947
+    second: ApprenticeNorth_70
+  - first:
+      213: -1257951800100509397
+    second: ApprenticeNorth_71
+  - first:
+      213: 7603324331772202168
+    second: ApprenticeNorth_72
+  - first:
+      213: -9072206283472361113
+    second: ApprenticeNorth_73
+  - first:
+      213: -4330755043804361433
+    second: ApprenticeNorth_74
+  - first:
+      213: -2141946243414745951
+    second: ApprenticeNorth_75
+  - first:
+      213: -926082871024848217
+    second: ApprenticeNorth_76
+  - first:
+      213: -8386591641958036645
+    second: ApprenticeNorth_77
+  - first:
+      213: 3482252253181703272
+    second: ApprenticeNorth_78
+  - first:
+      213: -5223867708519064358
+    second: ApprenticeNorth_79
+  - first:
+      213: 8585603871000890883
+    second: ApprenticeNorth_80
+  - first:
+      213: 3351039821833113164
+    second: ApprenticeNorth_81
+  - first:
+      213: 6986006790559446541
+    second: ApprenticeNorth_82
+  - first:
+      213: -5988275410534187789
+    second: ApprenticeNorth_83
+  - first:
+      213: -5472794384451855295
+    second: ApprenticeNorth_84
+  - first:
+      213: 7322243259689518324
+    second: ApprenticeNorth_85
+  - first:
+      213: 7055769742104950384
+    second: ApprenticeNorth_86
+  - first:
+      213: -3623028906055923442
+    second: ApprenticeNorth_87
+  - first:
+      213: 6714311902152203300
+    second: ApprenticeNorth_88
+  - first:
+      213: 4075907186569220346
+    second: ApprenticeNorth_89
+  - first:
+      213: 6319206994139875540
+    second: ApprenticeNorth_90
+  - first:
+      213: -7541615104283604458
+    second: ApprenticeNorth_91
+  - first:
+      213: 8214707687927384753
+    second: ApprenticeNorth_92
+  - first:
+      213: 691262174052838876
+    second: ApprenticeNorth_93
+  - first:
+      213: -8112093485750373405
+    second: ApprenticeNorth_94
+  - first:
+      213: 1061489483180707195
+    second: ApprenticeNorth_95
+  - first:
+      213: -3482554313609942487
+    second: ApprenticeNorth_96
+  - first:
+      213: 7459467794597009451
+    second: ApprenticeNorth_97
+  - first:
+      213: 7896175048985881840
+    second: ApprenticeNorth_98
+  - first:
+      213: -20033787885454416
+    second: ApprenticeNorth_99
+  - first:
+      213: 368136688071189559
+    second: ApprenticeNorth_100
+  - first:
+      213: -588121730714095777
+    second: ApprenticeNorth_101
+  - first:
+      213: 6246890525179950178
+    second: ApprenticeNorth_102
+  - first:
+      213: 3316736532434519911
+    second: ApprenticeNorth_103
+  - first:
+      213: 1780997994588523861
+    second: ApprenticeNorth_104
+  - first:
+      213: 913630590130312089
+    second: ApprenticeNorth_105
+  - first:
+      213: 265447574846448768
+    second: ApprenticeNorth_106
+  - first:
+      213: 7476376241672967005
+    second: ApprenticeNorth_107
+  - first:
+      213: -1398720767255475140
+    second: ApprenticeNorth_108
+  - first:
+      213: -5707757615856638249
+    second: ApprenticeNorth_109
+  - first:
+      213: 3445394714928461814
+    second: ApprenticeNorth_110
+  - first:
+      213: -9105118611232412890
+    second: ApprenticeNorth_111
+  - first:
+      213: -6418508886812132596
+    second: ApprenticeNorth_112
+  - first:
+      213: 4725217638179487457
+    second: ApprenticeNorth_113
+  - first:
+      213: -2096743266769880475
+    second: ApprenticeNorth_114
+  - first:
+      213: -1219086299034778078
+    second: ApprenticeNorth_115
+  - first:
+      213: 6833283553248310676
+    second: ApprenticeNorth_116
+  - first:
+      213: 4128768386087359269
+    second: ApprenticeNorth_117
+  - first:
+      213: 8922997769501368089
+    second: ApprenticeNorth_118
+  - first:
+      213: 4266629368998738469
+    second: ApprenticeNorth_119
+  - first:
+      213: 6818693048267887764
+    second: ApprenticeNorth_120
+  - first:
+      213: -2541015208518985812
+    second: ApprenticeNorth_121
+  - first:
+      213: -4951233372718976270
+    second: ApprenticeNorth_122
+  - first:
+      213: -2400471760536121052
+    second: ApprenticeNorth_123
+  - first:
+      213: 6935091182232487164
+    second: ApprenticeNorth_124
+  - first:
+      213: 1735085041484816181
+    second: ApprenticeNorth_125
+  - first:
+      213: -8629500821647234800
+    second: ApprenticeNorth_126
+  - first:
+      213: 7245947618750971664
+    second: ApprenticeNorth_127
+  - first:
+      213: -3420368662022364443
+    second: ApprenticeNorth_128
+  - first:
+      213: -1617787940402923349
+    second: ApprenticeNorth_129
+  - first:
+      213: 5558006874373800148
+    second: ApprenticeNorth_130
+  - first:
+      213: -7555024298684248094
+    second: ApprenticeNorth_131
+  - first:
+      213: 3485460918001223351
+    second: ApprenticeNorth_132
+  - first:
+      213: -7602962776819571463
+    second: ApprenticeNorth_133
+  - first:
+      213: -4047595934200999948
+    second: ApprenticeNorth_134
+  - first:
+      213: -5535509232462730693
+    second: ApprenticeNorth_135
+  - first:
+      213: 6409878551456531
+    second: ApprenticeNorth_136
+  - first:
+      213: 1052355533366860859
+    second: ApprenticeNorth_137
+  - first:
+      213: 3373920065142463635
+    second: ApprenticeNorth_138
+  - first:
+      213: 96079595407385606
+    second: ApprenticeNorth_139
+  - first:
+      213: 7456260841570963708
+    second: ApprenticeNorth_140
+  - first:
+      213: 5196200997841881435
+    second: ApprenticeNorth_141
+  - first:
+      213: -4423057032938746701
+    second: ApprenticeNorth_142
+  - first:
+      213: -870027287537014435
+    second: ApprenticeNorth_143
+  - first:
+      213: 1302262855221175349
+    second: ApprenticeNorth_144
+  - first:
+      213: 7979801966549509498
+    second: ApprenticeNorth_145
+  - first:
+      213: -3832582565712731174
+    second: ApprenticeNorth_146
+  - first:
+      213: -1088218634620035504
+    second: ApprenticeNorth_147
+  - first:
+      213: 2864168805614072520
+    second: ApprenticeNorth_148
+  - first:
+      213: -3976143379231904105
+    second: ApprenticeNorth_149
+  - first:
+      213: -1737126385645505452
+    second: ApprenticeNorth_150
+  - first:
+      213: 6825986656057018327
+    second: ApprenticeNorth_151
+  - first:
+      213: 6182776717851224660
+    second: ApprenticeNorth_152
+  - first:
+      213: -1333444739471879046
+    second: ApprenticeNorth_153
+  - first:
+      213: 3437027558281624001
+    second: ApprenticeNorth_154
+  - first:
+      213: 8652744547393291499
+    second: ApprenticeNorth_155
+  - first:
+      213: 3008119010180686196
+    second: ApprenticeNorth_156
+  - first:
+      213: -5024501364924538996
+    second: ApprenticeNorth_157
+  - first:
+      213: -7832853288827963558
+    second: ApprenticeNorth_158
+  - first:
+      213: 1532470152536021794
+    second: ApprenticeNorth_159
+  - first:
+      213: 7736721948043163735
+    second: ApprenticeNorth_160
+  - first:
+      213: 989072385823281508
+    second: ApprenticeNorth_161
+  - first:
+      213: 2541620070834060668
+    second: ApprenticeNorth_162
+  - first:
+      213: 7801740692023208630
+    second: ApprenticeNorth_163
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ApprenticeNorth_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 552
+        width: 64
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748b6b2e15fba34c0800000000000000
+      internalID: -4306919735209576377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 632
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acaf1f023c0d86c90800000000000000
+      internalID: -7176256469724955958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_2
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 636
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02ac86cc8fbe0a80800000000000000
+      internalID: -8498644835454115318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_3
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 616
+        width: 84
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36be24e7c06d38940800000000000000
+      internalID: 5297312935864101731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_4
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 522
+        width: 168
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f59b693c17d8030800000000000000
+      internalID: 3498577570398035736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_5
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 626
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b160f57f23016930800000000000000
+      internalID: 4134589435279860145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_6
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 602
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4f7d3a48dcc52f0800000000000000
+      internalID: -982684649105394525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_7
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 593
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880fe4501c2e9c120800000000000000
+      internalID: 2434726392216088712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_8
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 568
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffd8d5df9e2e1630800000000000000
+      internalID: 3899605591371866096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_9
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 550
+        width: 194
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b4888665839e960800000000000000
+      internalID: 7631692987328121639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_10
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 645
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f2155d3c77f2120800000000000000
+      internalID: 2391261610138218326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_11
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 584
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb081e42438d7340800000000000000
+      internalID: 4863187493431282679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_12
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 580
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d08636781b275a30800000000000000
+      internalID: 4203876161236140243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_13
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 570
+        width: 92
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccf738baa2fd0680800000000000000
+      internalID: -8787100482880930623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_14
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 474
+        width: 91
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efb0da3cc1380110800000000000000
+      internalID: 1227285651688308710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_15
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 657
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487fafed53f6e1b00800000000000000
+      internalID: 801200060883466116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_16
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 0
+        width: 409
+        height: 603
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a20d994fceda800800000000000000
+      internalID: 625416458571098697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_17
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 598
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7649471d99e4f40800000000000000
+      internalID: 5714674102062835622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_18
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 624
+        width: 72
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314963ee9926035d0800000000000000
+      internalID: -3084857331482717165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_19
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 642
+        width: 120
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ccc88f58a3c5970800000000000000
+      internalID: 8744928923521698872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_20
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 651
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db21318ae06040160800000000000000
+      internalID: 6990719181604983485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_21
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 642
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd37cf2ab2d8a9f80800000000000000
+      internalID: -8099005761314851876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_22
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 616
+        width: 51
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4ad290668889600800000000000000
+      internalID: 475279732509615358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_23
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 528
+        width: 55
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d529343b0b7946d20800000000000000
+      internalID: 3270906014555411037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_24
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 569
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790b6b318fb98e1c0800000000000000
+      internalID: -4474154740007653225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_25
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 480
+        width: 110
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b0decf33a927e90800000000000000
+      internalID: -7029386520294520051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_26
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 580
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c77e2d43f7f8190800000000000000
+      internalID: -7958002151686964148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_27
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 580
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e72ab3bc051d87b0800000000000000
+      internalID: -5220493248753424415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_28
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 596
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c1dae7ad2817610800000000000000
+      internalID: 1617217616142474316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_29
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 594
+        width: 41
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db03e3c777174fc0800000000000000
+      internalID: -3510811581357028394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_30
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 490
+        width: 45
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac55623e7fa26ff0800000000000000
+      internalID: -44280089774039897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_31
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 582
+        width: 45
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9efd70a4c262e240800000000000000
+      internalID: 4819523147885575836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_32
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 518
+        width: 44
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b98086f8d127b410800000000000000
+      internalID: 1492699017228880310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_33
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 401
+        width: 333
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cd625cd441d1290800000000000000
+      internalID: -7918150245594768308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_34
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 353
+        width: 325
+        height: 339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841ce26d8c5dbc890800000000000000
+      internalID: -7436615301108678328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_35
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 626
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23db982f5f30dd10800000000000000
+      internalID: 2148286700191470378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_36
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 566
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2abac8f292317540800000000000000
+      internalID: 5003836267805981228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_37
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 520
+        width: 60
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95444399cba12e8a0800000000000000
+      internalID: -6277425533274536871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_38
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 538
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd236de3e40270e0800000000000000
+      internalID: -2273749484881891916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_39
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 546
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3ea89c2fe4c34a0800000000000000
+      internalID: -6612323348216355855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_40
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 536
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693733ec692d19030800000000000000
+      internalID: 3499809930589991830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_41
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 520
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d438c6e5d25a90360800000000000000
+      internalID: 7136416698821542733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_42
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 536
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a0a77a9a03ce8d90800000000000000
+      internalID: -7093517912753332055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_43
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 15
+        width: 391
+        height: 526
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 031d98ce303c32250800000000000000
+      internalID: 5918788756915736880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_44
+      rect:
+        serializedVersion: 2
+        x: 1382
+        y: 482
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2228f0f1ab2fef0800000000000000
+      internalID: -75793601144937730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_45
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 532
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6805e45ffa5c641e0800000000000000
+      internalID: -2213864807280521082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_46
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 15
+        width: 305
+        height: 508
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e350370cc3a2010800000000000000
+      internalID: 1164810250889805341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_47
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 522
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cced340a9a76a330800000000000000
+      internalID: 3721796943983013061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_48
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 514
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f684ea3fe23e52a80800000000000000
+      internalID: -8492131731540916113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_49
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 0
+        width: 343
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0913b6fea390fb1a0800000000000000
+      internalID: -6791699564321885808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_50
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 504
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc7d5bc8389be930800000000000000
+      internalID: 4173596849386388684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_51
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 514
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9209337e32c66ac0800000000000000
+      internalID: -3862186056946744675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_52
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 439
+        width: 43
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e8a6f5d821415bb0800000000000000
+      internalID: -4949102871859255066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_53
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 488
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a97f8dcc4353d130800000000000000
+      internalID: 3590304917275769249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_54
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 498
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fbaba89eaa3ad00800000000000000
+      internalID: 982817063728496459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_55
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 488
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325426ca4f4c6d6b0800000000000000
+      internalID: -5271809758647401181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_56
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 482
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d268d825e6d965b00800000000000000
+      internalID: 817013479571293741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_57
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 492
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c745d1131768173b0800000000000000
+      internalID: -5516480247838714756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_58
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 468
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90fe7db20bfe07e00800000000000000
+      internalID: 1040595053851438857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_59
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 441
+        width: 23
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29f58829b8e8efc0800000000000000
+      internalID: -3465264031315134163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_60
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 502
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5bcbfe1a69b5fb0800000000000000
+      internalID: -4657963767328623185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_61
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 498
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457a0784c5c2b2c20800000000000000
+      internalID: 3182686336531343188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_62
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 486
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276d75c9df689ab60800000000000000
+      internalID: 7757880256930240114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_63
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 484
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f007be84896e64c0800000000000000
+      internalID: -4292377376786546439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_64
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 484
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e472a7ccddaf23d0800000000000000
+      internalID: -3229171244047633181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_65
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 478
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8e7e39a9f00aae0800000000000000
+      internalID: -1540213915979880233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_66
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 480
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e768383dd1b8fe30800000000000000
+      internalID: 4537572188264884196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_67
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 482
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3083f2c3986c420800000000000000
+      internalID: 2649956322337358768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_68
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 482
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33068d6a05e158e80800000000000000
+      internalID: -8177096216675852237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_69
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 486
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b44519340d2b8400800000000000000
+      internalID: 327404894075307193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_70
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 474
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e3413b95cfe30d0800000000000000
+      internalID: -3441035603077742947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_71
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 488
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b292272b08bda8ee0800000000000000
+      internalID: -1257951800100509397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_72
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 345
+        width: 76
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bccd53123f648960800000000000000
+      internalID: 7603324331772202168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_73
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 472
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7692098a37c091280800000000000000
+      internalID: -9072206283472361113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_74
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 476
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d4fc4ab3116e3c0800000000000000
+      internalID: -4330755043804361433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_75
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 465
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac18497d374642e0800000000000000
+      internalID: -2141946243414745951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_76
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 7
+        width: 307
+        height: 462
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a27dff0984e523f0800000000000000
+      internalID: -926082871024848217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_77
+      rect:
+        serializedVersion: 2
+        x: 1361
+        y: 461
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5bc4d0f557dc9b80800000000000000
+      internalID: -8386591641958036645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_78
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 458
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864f23979f1735030800000000000000
+      internalID: 3482252253181703272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_79
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 447
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc56101ff71187b0800000000000000
+      internalID: -5223867708519064358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_80
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 449
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e0a317b31362770800000000000000
+      internalID: 8585603871000890883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_81
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 456
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e0d80a6f8418e20800000000000000
+      internalID: 3351039821833113164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_82
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 451
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0633cd992843f060800000000000000
+      internalID: 6986006790559446541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_83
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 455
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc37e9cd3f55eca0800000000000000
+      internalID: -5988275410534187789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_84
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 457
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c9ef1e08abc04b0800000000000000
+      internalID: -5472794384451855295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_85
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 419
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4cac42375dd9560800000000000000
+      internalID: 7322243259689518324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_86
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 15
+        width: 345
+        height: 445
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0767d1782312be160800000000000000
+      internalID: 7055769742104950384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_87
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 452
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e098093d76a68bdc0800000000000000
+      internalID: -3623028906055923442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_88
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 442
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c95fed9170e2d50800000000000000
+      internalID: 6714311902152203300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_89
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 166
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af09be8bdf7809830800000000000000
+      internalID: 4075907186569220346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_90
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 97
+        width: 49
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d80fd3d74552b750800000000000000
+      internalID: 6319206994139875540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_91
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 140
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a8474150dc65790800000000000000
+      internalID: -7541615104283604458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_92
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 126
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba05986e11800270800000000000000
+      internalID: 8214707687927384753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_93
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 144
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd651be84bd79900800000000000000
+      internalID: 691262174052838876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_94
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 112
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3b61554fd0c6f80800000000000000
+      internalID: -8112093485750373405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_95
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 114
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d8cc99f0b2bbe00800000000000000
+      internalID: 1061489483180707195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_96
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 100
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a664a9d4b7bafc0800000000000000
+      internalID: -3482554313609942487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_97
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 116
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28db6eef6a558760800000000000000
+      internalID: 7459467794597009451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_98
+      rect:
+        serializedVersion: 2
+        x: 1241
+        y: 112
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc2b1f0f59d49d60800000000000000
+      internalID: 7896175048985881840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_99
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 114
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbf4954063d8bff0800000000000000
+      internalID: -20033787885454416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_100
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 734a5490e52eb1500800000000000000
+      internalID: 368136688071189559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_101
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 102
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f2914e66296d7f0800000000000000
+      internalID: -588121730714095777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_102
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 93
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264ba10d5d961b650800000000000000
+      internalID: 6246890525179950178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_103
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 85
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767025dad4a670e20800000000000000
+      internalID: 3316736532434519911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_104
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 85
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55dc12d6d3067b810800000000000000
+      internalID: 1780997994588523861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_105
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 75
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993d5ac5e2eddac00800000000000000
+      internalID: 913630590130312089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_106
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 95
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0842635b92f0fa300800000000000000
+      internalID: 265447574846448768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_107
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 95
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53561c849c61c760800000000000000
+      internalID: 7476376241672967005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_108
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 77
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c86c77fdeb69ce0800000000000000
+      internalID: -1398720767255475140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_109
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 82
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6a5da70b8f9c0b0800000000000000
+      internalID: -5707757615856638249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_110
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 79
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f7b15e1d3080df20800000000000000
+      internalID: 3445394714928461814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_111
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 45
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ba1b33dde14a180800000000000000
+      internalID: -9105118611232412890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_112
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bffd59c20ece6a0800000000000000
+      internalID: -6418508886812132596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_113
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 65
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee391a1868539140800000000000000
+      internalID: 4725217638179487457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_114
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 63
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a3dfe9b1fd6e2e0800000000000000
+      internalID: -2096743266769880475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_115
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 45
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2268c73587fe41fe0800000000000000
+      internalID: -1219086299034778078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_116
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 61
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49572e8ff23b4de50800000000000000
+      internalID: 6833283553248310676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_117
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 77
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5239994d8f45c4930800000000000000
+      internalID: 4128768386087359269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_118
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 63
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f5bbef13bd4db70800000000000000
+      internalID: 8922997769501368089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_119
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 15
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a3b673ecc163b30800000000000000
+      internalID: 4266629368998738469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_120
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 57
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494de6e433dd0ae50800000000000000
+      internalID: 6818693048267887764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_121
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 57
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca75c5771208cbcd0800000000000000
+      internalID: -2541015208518985812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_122
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 47
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2b603fa7fa94bb0800000000000000
+      internalID: -4951233372718976270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_123
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 49
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42153ebe6afcfaed0800000000000000
+      internalID: -2400471760536121052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_124
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 54
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf449e1cfa46e3060800000000000000
+      internalID: 6935091182232487164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_125
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 47
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fdbc007a2441810800000000000000
+      internalID: 1735085041484816181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_126
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 61
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01966c849badd3880800000000000000
+      internalID: -8629500821647234800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_127
+      rect:
+        serializedVersion: 2
+        x: 1623
+        y: 47
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f3db4f7f6ce8460800000000000000
+      internalID: 7245947618750971664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_128
+      rect:
+        serializedVersion: 2
+        x: 1778
+        y: 47
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26743e2d86880d0800000000000000
+      internalID: -3420368662022364443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_129
+      rect:
+        serializedVersion: 2
+        x: 1790
+        y: 48
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba87f5a80767c89e0800000000000000
+      internalID: -1617787940402923349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_130
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 47
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0ca3efdc1022d40800000000000000
+      internalID: 5558006874373800148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_131
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 33
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef0b77bd69272790800000000000000
+      internalID: -7555024298684248094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_132
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 19
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b648f7fc38de5030800000000000000
+      internalID: 3485460918001223351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_133
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 33
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4e62ff2a9dc7690800000000000000
+      internalID: -7602962776819571463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_134
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff42a361fc04d7c0800000000000000
+      internalID: -4047595934200999948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_135
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 39
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ae9247eabed23b0800000000000000
+      internalID: -5535509232462730693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_136
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 31
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31bec1620c5c61000800000000000000
+      internalID: 6409878551456531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_137
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c9fbf28c7ba9e00800000000000000
+      internalID: 1052355533366860859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_138
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c11676c6292de20800000000000000
+      internalID: 3373920065142463635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_139
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 36
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604ab6a02e7555100800000000000000
+      internalID: 96079595407385606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_140
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 41
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf01e7efab5f97760800000000000000
+      internalID: 7456260841570963708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_141
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 33
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5945e1e64d9c1840800000000000000
+      internalID: 5196200997841881435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_142
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 25
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc846a10152e92c0800000000000000
+      internalID: -4423057032938746701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_143
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 17
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59a575aaca0de3f0800000000000000
+      internalID: -870027287537014435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_144
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 33
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534e4a9ca21921210800000000000000
+      internalID: 1302262855221175349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_145
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 15
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a75a52a1c93fdbe60800000000000000
+      internalID: 7979801966549509498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_146
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 21
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3665e567eefcac0800000000000000
+      internalID: -3832582565712731174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_147
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 31
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e138ddaeed5e0f0800000000000000
+      internalID: -1088218634620035504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_148
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2b16b8a529fb720800000000000000
+      internalID: 2864168805614072520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_149
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 13
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e6cd0c9a6e1d8c0800000000000000
+      internalID: -3976143379231904105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_150
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 17
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45434a581cc74e7e0800000000000000
+      internalID: -1737126385645505452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_151
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 15
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7c5d3b2b6cabe50800000000000000
+      internalID: 6825986656057018327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_152
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ae319caa2adc550800000000000000
+      internalID: 6182776717851224660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_153
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 17
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a745a280317ae7de0800000000000000
+      internalID: -1333444739471879046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_154
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9ba96aa56c2bf20800000000000000
+      internalID: 3437027558281624001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_155
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 19
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be443975259b41870800000000000000
+      internalID: 8652744547393291499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_156
+      rect:
+        serializedVersion: 2
+        x: 1297
+        y: 15
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4716be35d4cfeb920800000000000000
+      internalID: 3008119010180686196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_157
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 15
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f153a21a2654ab0800000000000000
+      internalID: -5024501364924538996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_158
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 15
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57b8ad1f6d1c4390800000000000000
+      internalID: -7832853288827963558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_159
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 15
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b5ccefb7d644510800000000000000
+      internalID: 1532470152536021794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_160
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 15
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758b41fee9b5e5b60800000000000000
+      internalID: 7736721948043163735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_161
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46115263814e9bd00800000000000000
+      internalID: 989072385823281508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_162
+      rect:
+        serializedVersion: 2
+        x: 2003
+        y: 15
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d31140df5a54320800000000000000
+      internalID: 2541620070834060668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeNorth_163
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 17
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bae0c1f2d9554c60800000000000000
+      internalID: 7801740692023208630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ApprenticeNorth_0: -4306919735209576377
+      ApprenticeNorth_1: -7176256469724955958
+      ApprenticeNorth_10: 2391261610138218326
+      ApprenticeNorth_100: 368136688071189559
+      ApprenticeNorth_101: -588121730714095777
+      ApprenticeNorth_102: 6246890525179950178
+      ApprenticeNorth_103: 3316736532434519911
+      ApprenticeNorth_104: 1780997994588523861
+      ApprenticeNorth_105: 913630590130312089
+      ApprenticeNorth_106: 265447574846448768
+      ApprenticeNorth_107: 7476376241672967005
+      ApprenticeNorth_108: -1398720767255475140
+      ApprenticeNorth_109: -5707757615856638249
+      ApprenticeNorth_11: 4863187493431282679
+      ApprenticeNorth_110: 3445394714928461814
+      ApprenticeNorth_111: -9105118611232412890
+      ApprenticeNorth_112: -6418508886812132596
+      ApprenticeNorth_113: 4725217638179487457
+      ApprenticeNorth_114: -2096743266769880475
+      ApprenticeNorth_115: -1219086299034778078
+      ApprenticeNorth_116: 6833283553248310676
+      ApprenticeNorth_117: 4128768386087359269
+      ApprenticeNorth_118: 8922997769501368089
+      ApprenticeNorth_119: 4266629368998738469
+      ApprenticeNorth_12: 4203876161236140243
+      ApprenticeNorth_120: 6818693048267887764
+      ApprenticeNorth_121: -2541015208518985812
+      ApprenticeNorth_122: -4951233372718976270
+      ApprenticeNorth_123: -2400471760536121052
+      ApprenticeNorth_124: 6935091182232487164
+      ApprenticeNorth_125: 1735085041484816181
+      ApprenticeNorth_126: -8629500821647234800
+      ApprenticeNorth_127: 7245947618750971664
+      ApprenticeNorth_128: -3420368662022364443
+      ApprenticeNorth_129: -1617787940402923349
+      ApprenticeNorth_13: -8787100482880930623
+      ApprenticeNorth_130: 5558006874373800148
+      ApprenticeNorth_131: -7555024298684248094
+      ApprenticeNorth_132: 3485460918001223351
+      ApprenticeNorth_133: -7602962776819571463
+      ApprenticeNorth_134: -4047595934200999948
+      ApprenticeNorth_135: -5535509232462730693
+      ApprenticeNorth_136: 6409878551456531
+      ApprenticeNorth_137: 1052355533366860859
+      ApprenticeNorth_138: 3373920065142463635
+      ApprenticeNorth_139: 96079595407385606
+      ApprenticeNorth_14: 1227285651688308710
+      ApprenticeNorth_140: 7456260841570963708
+      ApprenticeNorth_141: 5196200997841881435
+      ApprenticeNorth_142: -4423057032938746701
+      ApprenticeNorth_143: -870027287537014435
+      ApprenticeNorth_144: 1302262855221175349
+      ApprenticeNorth_145: 7979801966549509498
+      ApprenticeNorth_146: -3832582565712731174
+      ApprenticeNorth_147: -1088218634620035504
+      ApprenticeNorth_148: 2864168805614072520
+      ApprenticeNorth_149: -3976143379231904105
+      ApprenticeNorth_15: 801200060883466116
+      ApprenticeNorth_150: -1737126385645505452
+      ApprenticeNorth_151: 6825986656057018327
+      ApprenticeNorth_152: 6182776717851224660
+      ApprenticeNorth_153: -1333444739471879046
+      ApprenticeNorth_154: 3437027558281624001
+      ApprenticeNorth_155: 8652744547393291499
+      ApprenticeNorth_156: 3008119010180686196
+      ApprenticeNorth_157: -5024501364924538996
+      ApprenticeNorth_158: -7832853288827963558
+      ApprenticeNorth_159: 1532470152536021794
+      ApprenticeNorth_16: 625416458571098697
+      ApprenticeNorth_160: 7736721948043163735
+      ApprenticeNorth_161: 989072385823281508
+      ApprenticeNorth_162: 2541620070834060668
+      ApprenticeNorth_163: 7801740692023208630
+      ApprenticeNorth_17: 5714674102062835622
+      ApprenticeNorth_18: -3084857331482717165
+      ApprenticeNorth_19: 8744928923521698872
+      ApprenticeNorth_2: -8498644835454115318
+      ApprenticeNorth_20: 6990719181604983485
+      ApprenticeNorth_21: -8099005761314851876
+      ApprenticeNorth_22: 475279732509615358
+      ApprenticeNorth_23: 3270906014555411037
+      ApprenticeNorth_24: -4474154740007653225
+      ApprenticeNorth_25: -7029386520294520051
+      ApprenticeNorth_26: -7958002151686964148
+      ApprenticeNorth_27: -5220493248753424415
+      ApprenticeNorth_28: 1617217616142474316
+      ApprenticeNorth_29: -3510811581357028394
+      ApprenticeNorth_3: 5297312935864101731
+      ApprenticeNorth_30: -44280089774039897
+      ApprenticeNorth_31: 4819523147885575836
+      ApprenticeNorth_32: 1492699017228880310
+      ApprenticeNorth_33: -7918150245594768308
+      ApprenticeNorth_34: -7436615301108678328
+      ApprenticeNorth_35: 2148286700191470378
+      ApprenticeNorth_36: 5003836267805981228
+      ApprenticeNorth_37: -6277425533274536871
+      ApprenticeNorth_38: -2273749484881891916
+      ApprenticeNorth_39: -6612323348216355855
+      ApprenticeNorth_4: 3498577570398035736
+      ApprenticeNorth_40: 3499809930589991830
+      ApprenticeNorth_41: 7136416698821542733
+      ApprenticeNorth_42: -7093517912753332055
+      ApprenticeNorth_43: 5918788756915736880
+      ApprenticeNorth_44: -75793601144937730
+      ApprenticeNorth_45: -2213864807280521082
+      ApprenticeNorth_46: 1164810250889805341
+      ApprenticeNorth_47: 3721796943983013061
+      ApprenticeNorth_48: -8492131731540916113
+      ApprenticeNorth_49: -6791699564321885808
+      ApprenticeNorth_5: 4134589435279860145
+      ApprenticeNorth_50: 4173596849386388684
+      ApprenticeNorth_51: -3862186056946744675
+      ApprenticeNorth_52: -4949102871859255066
+      ApprenticeNorth_53: 3590304917275769249
+      ApprenticeNorth_54: 982817063728496459
+      ApprenticeNorth_55: -5271809758647401181
+      ApprenticeNorth_56: 817013479571293741
+      ApprenticeNorth_57: -5516480247838714756
+      ApprenticeNorth_58: 1040595053851438857
+      ApprenticeNorth_59: -3465264031315134163
+      ApprenticeNorth_6: -982684649105394525
+      ApprenticeNorth_60: -4657963767328623185
+      ApprenticeNorth_61: 3182686336531343188
+      ApprenticeNorth_62: 7757880256930240114
+      ApprenticeNorth_63: -4292377376786546439
+      ApprenticeNorth_64: -3229171244047633181
+      ApprenticeNorth_65: -1540213915979880233
+      ApprenticeNorth_66: 4537572188264884196
+      ApprenticeNorth_67: 2649956322337358768
+      ApprenticeNorth_68: -8177096216675852237
+      ApprenticeNorth_69: 327404894075307193
+      ApprenticeNorth_7: 2434726392216088712
+      ApprenticeNorth_70: -3441035603077742947
+      ApprenticeNorth_71: -1257951800100509397
+      ApprenticeNorth_72: 7603324331772202168
+      ApprenticeNorth_73: -9072206283472361113
+      ApprenticeNorth_74: -4330755043804361433
+      ApprenticeNorth_75: -2141946243414745951
+      ApprenticeNorth_76: -926082871024848217
+      ApprenticeNorth_77: -8386591641958036645
+      ApprenticeNorth_78: 3482252253181703272
+      ApprenticeNorth_79: -5223867708519064358
+      ApprenticeNorth_8: 3899605591371866096
+      ApprenticeNorth_80: 8585603871000890883
+      ApprenticeNorth_81: 3351039821833113164
+      ApprenticeNorth_82: 6986006790559446541
+      ApprenticeNorth_83: -5988275410534187789
+      ApprenticeNorth_84: -5472794384451855295
+      ApprenticeNorth_85: 7322243259689518324
+      ApprenticeNorth_86: 7055769742104950384
+      ApprenticeNorth_87: -3623028906055923442
+      ApprenticeNorth_88: 6714311902152203300
+      ApprenticeNorth_89: 4075907186569220346
+      ApprenticeNorth_9: 7631692987328121639
+      ApprenticeNorth_90: 6319206994139875540
+      ApprenticeNorth_91: -7541615104283604458
+      ApprenticeNorth_92: 8214707687927384753
+      ApprenticeNorth_93: 691262174052838876
+      ApprenticeNorth_94: -8112093485750373405
+      ApprenticeNorth_95: 1061489483180707195
+      ApprenticeNorth_96: -3482554313609942487
+      ApprenticeNorth_97: 7459467794597009451
+      ApprenticeNorth_98: 7896175048985881840
+      ApprenticeNorth_99: -20033787885454416
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

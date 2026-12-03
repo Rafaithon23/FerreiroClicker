@@ -1,0 +1,2860 @@
+fileFormatVersion: 2
+guid: 22f0eeddab833074b8063a83d76d2a0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6013822098115791016
+    second: ApprenticeDash_0
+  - first:
+      213: -4663970878948361572
+    second: ApprenticeDash_1
+  - first:
+      213: -4348128756194897148
+    second: ApprenticeDash_2
+  - first:
+      213: 1124000775984132716
+    second: ApprenticeDash_3
+  - first:
+      213: -9019241618144490
+    second: ApprenticeDash_4
+  - first:
+      213: 2875553143317748802
+    second: ApprenticeDash_5
+  - first:
+      213: -3962532304619769774
+    second: ApprenticeDash_6
+  - first:
+      213: -1792911510609573220
+    second: ApprenticeDash_7
+  - first:
+      213: 7634885476146345215
+    second: ApprenticeDash_8
+  - first:
+      213: -1913979415603425434
+    second: ApprenticeDash_9
+  - first:
+      213: -1916896256277450726
+    second: ApprenticeDash_10
+  - first:
+      213: -8704666428287523721
+    second: ApprenticeDash_11
+  - first:
+      213: 1411632162916622794
+    second: ApprenticeDash_12
+  - first:
+      213: 4321819797281620587
+    second: ApprenticeDash_13
+  - first:
+      213: -6203284531575876377
+    second: ApprenticeDash_14
+  - first:
+      213: -2667680850746688950
+    second: ApprenticeDash_15
+  - first:
+      213: 7401414230170943853
+    second: ApprenticeDash_16
+  - first:
+      213: 1923982528935657310
+    second: ApprenticeDash_17
+  - first:
+      213: -230588391079250967
+    second: ApprenticeDash_18
+  - first:
+      213: 15301503199669444
+    second: ApprenticeDash_19
+  - first:
+      213: -7002408847889010835
+    second: ApprenticeDash_20
+  - first:
+      213: -6391046512470119159
+    second: ApprenticeDash_21
+  - first:
+      213: -6029585759253855752
+    second: ApprenticeDash_22
+  - first:
+      213: 7307705549837678185
+    second: ApprenticeDash_23
+  - first:
+      213: -8446456134122155078
+    second: ApprenticeDash_24
+  - first:
+      213: -8173652956810018122
+    second: ApprenticeDash_25
+  - first:
+      213: -8172319700692203668
+    second: ApprenticeDash_26
+  - first:
+      213: 6532086855539434049
+    second: ApprenticeDash_27
+  - first:
+      213: -6849596615821854503
+    second: ApprenticeDash_28
+  - first:
+      213: -2654954733724761338
+    second: ApprenticeDash_29
+  - first:
+      213: 3932134444048270049
+    second: ApprenticeDash_30
+  - first:
+      213: -7392001854209840317
+    second: ApprenticeDash_31
+  - first:
+      213: 6108162200983450937
+    second: ApprenticeDash_32
+  - first:
+      213: -61781248473005413
+    second: ApprenticeDash_33
+  - first:
+      213: -6517170034310483986
+    second: ApprenticeDash_34
+  - first:
+      213: 86088949182699745
+    second: ApprenticeDash_35
+  - first:
+      213: -7386884973472929673
+    second: ApprenticeDash_36
+  - first:
+      213: 2780185749836401721
+    second: ApprenticeDash_37
+  - first:
+      213: 179637585953169266
+    second: ApprenticeDash_38
+  - first:
+      213: -717560493896828921
+    second: ApprenticeDash_39
+  - first:
+      213: 4579317929357166202
+    second: ApprenticeDash_40
+  - first:
+      213: -2456179514860662260
+    second: ApprenticeDash_41
+  - first:
+      213: -539659343476079198
+    second: ApprenticeDash_42
+  - first:
+      213: 8549962809667115837
+    second: ApprenticeDash_43
+  - first:
+      213: 4148324573895329139
+    second: ApprenticeDash_44
+  - first:
+      213: -8342865741541866823
+    second: ApprenticeDash_45
+  - first:
+      213: -5617141041936028867
+    second: ApprenticeDash_46
+  - first:
+      213: 3704369440171322447
+    second: ApprenticeDash_47
+  - first:
+      213: -8468497518186783073
+    second: ApprenticeDash_48
+  - first:
+      213: 608800201526357770
+    second: ApprenticeDash_49
+  - first:
+      213: -4000558287873123279
+    second: ApprenticeDash_50
+  - first:
+      213: 1272485567164249938
+    second: ApprenticeDash_51
+  - first:
+      213: 6787314687003254113
+    second: ApprenticeDash_52
+  - first:
+      213: -7453002218953414933
+    second: ApprenticeDash_53
+  - first:
+      213: 2442990485556204260
+    second: ApprenticeDash_54
+  - first:
+      213: -2844165196687539477
+    second: ApprenticeDash_55
+  - first:
+      213: -5583416248738165447
+    second: ApprenticeDash_56
+  - first:
+      213: 2789449209146121125
+    second: ApprenticeDash_57
+  - first:
+      213: -1722058722494939764
+    second: ApprenticeDash_58
+  - first:
+      213: -3035928750920337163
+    second: ApprenticeDash_59
+  - first:
+      213: 356840410647930796
+    second: ApprenticeDash_60
+  - first:
+      213: -4442400587469685141
+    second: ApprenticeDash_61
+  - first:
+      213: -2286849067544585317
+    second: ApprenticeDash_62
+  - first:
+      213: 5315748077571097273
+    second: ApprenticeDash_63
+  - first:
+      213: 5059017996150136074
+    second: ApprenticeDash_64
+  - first:
+      213: -4448146647481748708
+    second: ApprenticeDash_65
+  - first:
+      213: -2154956712083220668
+    second: ApprenticeDash_66
+  - first:
+      213: 6882668782256856431
+    second: ApprenticeDash_67
+  - first:
+      213: -3572984445779480751
+    second: ApprenticeDash_68
+  - first:
+      213: -3794046651085591823
+    second: ApprenticeDash_69
+  - first:
+      213: 730419590603514655
+    second: ApprenticeDash_70
+  - first:
+      213: -4781744500704310380
+    second: ApprenticeDash_71
+  - first:
+      213: 7788972041706460506
+    second: ApprenticeDash_72
+  - first:
+      213: 1820021292838563581
+    second: ApprenticeDash_73
+  - first:
+      213: 7464404881335726478
+    second: ApprenticeDash_74
+  - first:
+      213: 65512644397414553
+    second: ApprenticeDash_75
+  - first:
+      213: -6555372322515551406
+    second: ApprenticeDash_76
+  - first:
+      213: 3400517960313359418
+    second: ApprenticeDash_77
+  - first:
+      213: 2381803261702131406
+    second: ApprenticeDash_78
+  - first:
+      213: -3662941720755050833
+    second: ApprenticeDash_79
+  - first:
+      213: 6415234209999815162
+    second: ApprenticeDash_80
+  - first:
+      213: 1275296574774239712
+    second: ApprenticeDash_81
+  - first:
+      213: -7528899756390927955
+    second: ApprenticeDash_82
+  - first:
+      213: -8046622442027478614
+    second: ApprenticeDash_83
+  - first:
+      213: -5991701482089140046
+    second: ApprenticeDash_84
+  - first:
+      213: -6199905841574271498
+    second: ApprenticeDash_85
+  - first:
+      213: 1980544156441589624
+    second: ApprenticeDash_86
+  - first:
+      213: -5441213489021216221
+    second: ApprenticeDash_87
+  - first:
+      213: -4068769958453965917
+    second: ApprenticeDash_88
+  - first:
+      213: -4585494911377890353
+    second: ApprenticeDash_89
+  - first:
+      213: -3746036689302248542
+    second: ApprenticeDash_90
+  - first:
+      213: -969068644090606124
+    second: ApprenticeDash_91
+  - first:
+      213: 361067062213307668
+    second: ApprenticeDash_92
+  - first:
+      213: 1766307218652673335
+    second: ApprenticeDash_93
+  - first:
+      213: 8335781622960413655
+    second: ApprenticeDash_94
+  - first:
+      213: -1221003771618509891
+    second: ApprenticeDash_95
+  - first:
+      213: -6776688416489136697
+    second: ApprenticeDash_96
+  - first:
+      213: -6030413257644188269
+    second: ApprenticeDash_97
+  - first:
+      213: 901951671278612585
+    second: ApprenticeDash_98
+  - first:
+      213: 8540520354221612027
+    second: ApprenticeDash_99
+  - first:
+      213: -4648344939960169103
+    second: ApprenticeDash_100
+  - first:
+      213: -6920886914887604369
+    second: ApprenticeDash_101
+  - first:
+      213: -6308408586434025100
+    second: ApprenticeDash_102
+  - first:
+      213: -3375701519074263091
+    second: ApprenticeDash_103
+  - first:
+      213: -1079979925357112685
+    second: ApprenticeDash_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ApprenticeDash_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1537
+        width: 191
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8069ce553657350800000000000000
+      internalID: 6013822098115791016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1509
+        width: 198
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a3485423f364fb0800000000000000
+      internalID: -4663970878948361572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_2
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1485
+        width: 253
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40397510fe758a3c0800000000000000
+      internalID: -4348128756194897148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_3
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1716
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c623cc320c0499f00800000000000000
+      internalID: 1124000775984132716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_4
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1523
+        width: 180
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613053b2c05ffdff0800000000000000
+      internalID: -9019241618144490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_5
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 1553
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c5638395408e720800000000000000
+      internalID: 2875553143317748802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_6
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1543
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250f0240dd14209c0800000000000000
+      internalID: -3962532304619769774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_7
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1531
+        width: 42
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a4868fa7c4e17e0800000000000000
+      internalID: -1792911510609573220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_8
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1533
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4fd72a3ef84f960800000000000000
+      internalID: 7634885476146345215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_9
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1515
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f4c89bcdd2075e0800000000000000
+      internalID: -1913979415603425434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_10
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1537
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a107e45d201d565e0800000000000000
+      internalID: -1916896256277450726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_11
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1515
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77467a5b000d23780800000000000000
+      internalID: -8704666428287523721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_12
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1293
+        width: 200
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1692819ff179310800000000000000
+      internalID: 1411632162916622794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_13
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1303
+        width: 219
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62c83825303afb30800000000000000
+      internalID: 4321819797281620587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_14
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1324
+        width: 185
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e49ebeb59189e9a0800000000000000
+      internalID: -6203284531575876377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_15
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1281
+        width: 238
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ab125766e7afad0800000000000000
+      internalID: -2667680850746688950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_16
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1418
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d614cd8270b17b660800000000000000
+      internalID: 7401414230170943853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_17
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1356
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f74479aeb53ba10800000000000000
+      internalID: 1923982528935657310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_18
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 1335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3746c7419ccccf0800000000000000
+      internalID: -230588391079250967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_19
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1317
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cceeb6d2ac563000800000000000000
+      internalID: 15301503199669444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_20
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1320
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fe581d04272de90800000000000000
+      internalID: -7002408847889010835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_21
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1323
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d2831ee017e47a0800000000000000
+      internalID: -6391046512470119159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_22
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1307
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f18be4b2bb925ca0800000000000000
+      internalID: -6029585759253855752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_23
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1096
+        width: 215
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966b93dca7f2a6560800000000000000
+      internalID: 7307705549837678185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1068
+        width: 185
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3dab2b5e828ca80800000000000000
+      internalID: -8446456134122155078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_25
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1051
+        width: 265
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2840011f9519e80800000000000000
+      internalID: -8173652956810018122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_26
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1295
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c678051f786169e80800000000000000
+      internalID: -8172319700692203668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_27
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1167
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1422d6af262a6aa50800000000000000
+      internalID: 6532086855539434049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_28
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1098
+        width: 166
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8783b2b2851f0a0800000000000000
+      internalID: -6849596615821854503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_29
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1148
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60308997cb4b72bd0800000000000000
+      internalID: -2654954733724761338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_30
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1122
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2439a817fb19630800000000000000
+      internalID: 3932134444048270049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_31
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1125
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b2bc46a755a6990800000000000000
+      internalID: -7392001854209840317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_32
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1094
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935361cc82d84c450800000000000000
+      internalID: 6108162200983450937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_33
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1104
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b928cf62842842ff0800000000000000
+      internalID: -61781248473005413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_34
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 1096
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef6a1c126c5e85a0800000000000000
+      internalID: -6517170034310483986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_35
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 1082
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e81f137179d13100800000000000000
+      internalID: 86088949182699745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_36
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 876
+        width: 181
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778a97701438c7990800000000000000
+      internalID: -7386884973472929673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_37
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1063
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c0a9c9534359620800000000000000
+      internalID: 2780185749836401721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_38
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1067
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f1c03ce633e7200800000000000000
+      internalID: 179637585953169266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_39
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 866
+        width: 225
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708fc685886ba06f0800000000000000
+      internalID: -717560493896828921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_40
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 870
+        width: 188
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7649ecf4610d8f30800000000000000
+      internalID: 4579317929357166202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_41
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 831
+        width: 201
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c029320aeb5e9edd0800000000000000
+      internalID: -2456179514860662260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_42
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 1006
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a54364bfaeb288f0800000000000000
+      internalID: -539659343476079198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_43
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 942
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b520130e197a670800000000000000
+      internalID: 8549962809667115837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_44
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 950
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3750e00a83fc19930800000000000000
+      internalID: 4148324573895329139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 632
+        width: 215
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b20f9a7fcf283c80800000000000000
+      internalID: -8342865741541866823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_46
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 870
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ba226bbf7eb02b0800000000000000
+      internalID: -5617141041936028867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_47
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 864
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c69361160986330800000000000000
+      internalID: 3704369440171322447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_48
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 644
+        width: 218
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e133f006ad97a80800000000000000
+      internalID: -8468497518186783073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_49
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 873
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f2a27ce84e27800800000000000000
+      internalID: 608800201526357770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_50
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 856
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cd31cde692b78c0800000000000000
+      internalID: -4000558287873123279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_51
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 646
+        width: 219
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257f2a4a1e6c8a110800000000000000
+      internalID: 1272485567164249938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_52
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 628
+        width: 204
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dde914fb2613e50800000000000000
+      internalID: 6787314687003254113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_53
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 854
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6651538fd919890800000000000000
+      internalID: -7453002218953414933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_54
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 853
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e29c3137ee37e120800000000000000
+      internalID: 2442990485556204260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_55
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 831
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be209e892de7788d0800000000000000
+      internalID: -2844165196687539477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_56
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 805
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d41d40188b382b0800000000000000
+      internalID: -5583416248738165447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_57
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 805
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab162ec64d16b620800000000000000
+      internalID: 2789449209146121125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_58
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 733
+        width: 50
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d735b37b40a18e0800000000000000
+      internalID: -1722058722494939764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_59
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 801
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f87ff5d2e63ed5d0800000000000000
+      internalID: -3035928750920337163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_60
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 783
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7ac2e7670c3f400800000000000000
+      internalID: 356840410647930796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_61
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 757
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ef1e9d33c6952c0800000000000000
+      internalID: -4442400587469685141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_62
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 755
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b521aa3ea7340e0800000000000000
+      internalID: -2286849067544585317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_63
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 749
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2471766b455c940800000000000000
+      internalID: 5315748077571097273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_64
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 711
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d56dc401e353640800000000000000
+      internalID: 5059017996150136074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_65
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 668
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13710001320542c0800000000000000
+      internalID: -4448146647481748708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_66
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 646
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4479feda94e0812e0800000000000000
+      internalID: -2154956712083220668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_67
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 363
+        width: 251
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d1711aac6248f50800000000000000
+      internalID: 6882668782256856431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_68
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 646
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f6159b3953a6ec0800000000000000
+      internalID: -3572984445779480751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_69
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 418
+        width: 223
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa68cc2ca6d85bc0800000000000000
+      internalID: -3794046651085591823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_70
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 422
+        width: 171
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13a8ea6fb8f22a00800000000000000
+      internalID: 730419590603514655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_71
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 426
+        width: 176
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b87dc16b4d3adb0800000000000000
+      internalID: -4781744500704310380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_72
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 584
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55dc5fddccf71c60800000000000000
+      internalID: 7788972041706460506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_73
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 573
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfe2a4319b3024910800000000000000
+      internalID: 1820021292838563581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_74
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 563
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8135b301b4e69760800000000000000
+      internalID: 7464404881335726478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_75
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 539
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998ba99276fb8e000800000000000000
+      internalID: 65512644397414553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_76
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 523
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b7802ca93a605a0800000000000000
+      internalID: -6555372322515551406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_77
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 467
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c40d47111113f20800000000000000
+      internalID: 3400517960313359418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_78
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 438
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece4f9a727ddd0120800000000000000
+      internalID: 2381803261702131406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_79
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 205
+        width: 225
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6ef6d79ed9a2dc0800000000000000
+      internalID: -3662941720755050833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_80
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 194
+        width: 199
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af109fd468d770950800000000000000
+      internalID: 6415234209999815162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_81
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 371
+        width: 22
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1e0ba5a73c2b110800000000000000
+      internalID: 1275296574774239712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_82
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 197
+        width: 205
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da13bc6bf89f38790800000000000000
+      internalID: -7528899756390927955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_83
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 213
+        width: 197
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa114459587a45090800000000000000
+      internalID: -8046622442027478614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_84
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 388
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b035e75f3339dca0800000000000000
+      internalID: -5991701482089140046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_85
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 393
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5a8105c7285f9a0800000000000000
+      internalID: -6199905841574271498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_86
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 327
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8773daaba6e4c7b10800000000000000
+      internalID: 1980544156441589624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_87
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 311
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a93d7192dec74b0800000000000000
+      internalID: -5441213489021216221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_88
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 309
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab0291b743d887c0800000000000000
+      internalID: -4068769958453965917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_89
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 305
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3a5ff4cac0d50c0800000000000000
+      internalID: -4585494911377890353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_90
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 250
+        width: 5
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a32f8a7a77630cc0800000000000000
+      internalID: -3746036689302248542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_91
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 245
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd820ad33d2d82f0800000000000000
+      internalID: -969068644090606124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_92
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 200
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d615f7494c20500800000000000000
+      internalID: 361067062213307668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_93
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 213
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735300c9e0f238810800000000000000
+      internalID: 1766307218652673335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_94
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 209
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbd8c1a835aea370800000000000000
+      internalID: 8335781622960413655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_95
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 209
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb3443f98f1e0fe0800000000000000
+      internalID: -1221003771618509891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_96
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 192
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd19a52acd54f1a0800000000000000
+      internalID: -6776688416489136697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_97
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 0
+        width: 175
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ddf49b71baf4ca0800000000000000
+      internalID: -6030413257644188269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_98
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 192
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960b12b2440648c00800000000000000
+      internalID: 901951671278612585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_99
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 0
+        width: 216
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb5f563306068670800000000000000
+      internalID: 8540520354221612027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_100
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 0
+        width: 206
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d8034b7e2cd7fb0800000000000000
+      internalID: -4648344939960169103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_101
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 189
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67a973f40214ff90800000000000000
+      internalID: -6920886914887604369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_102
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 0
+        width: 199
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 479639360d70478a0800000000000000
+      internalID: -6308408586434025100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_103
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 184
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcff4d78a591721d0800000000000000
+      internalID: -3375701519074263091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeDash_104
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 106
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3925988daf32301f0800000000000000
+      internalID: -1079979925357112685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ApprenticeDash_0: 6013822098115791016
+      ApprenticeDash_1: -4663970878948361572
+      ApprenticeDash_10: -1916896256277450726
+      ApprenticeDash_100: -4648344939960169103
+      ApprenticeDash_101: -6920886914887604369
+      ApprenticeDash_102: -6308408586434025100
+      ApprenticeDash_103: -3375701519074263091
+      ApprenticeDash_104: -1079979925357112685
+      ApprenticeDash_11: -8704666428287523721
+      ApprenticeDash_12: 1411632162916622794
+      ApprenticeDash_13: 4321819797281620587
+      ApprenticeDash_14: -6203284531575876377
+      ApprenticeDash_15: -2667680850746688950
+      ApprenticeDash_16: 7401414230170943853
+      ApprenticeDash_17: 1923982528935657310
+      ApprenticeDash_18: -230588391079250967
+      ApprenticeDash_19: 15301503199669444
+      ApprenticeDash_2: -4348128756194897148
+      ApprenticeDash_20: -7002408847889010835
+      ApprenticeDash_21: -6391046512470119159
+      ApprenticeDash_22: -6029585759253855752
+      ApprenticeDash_23: 7307705549837678185
+      ApprenticeDash_24: -8446456134122155078
+      ApprenticeDash_25: -8173652956810018122
+      ApprenticeDash_26: -8172319700692203668
+      ApprenticeDash_27: 6532086855539434049
+      ApprenticeDash_28: -6849596615821854503
+      ApprenticeDash_29: -2654954733724761338
+      ApprenticeDash_3: 1124000775984132716
+      ApprenticeDash_30: 3932134444048270049
+      ApprenticeDash_31: -7392001854209840317
+      ApprenticeDash_32: 6108162200983450937
+      ApprenticeDash_33: -61781248473005413
+      ApprenticeDash_34: -6517170034310483986
+      ApprenticeDash_35: 86088949182699745
+      ApprenticeDash_36: -7386884973472929673
+      ApprenticeDash_37: 2780185749836401721
+      ApprenticeDash_38: 179637585953169266
+      ApprenticeDash_39: -717560493896828921
+      ApprenticeDash_4: -9019241618144490
+      ApprenticeDash_40: 4579317929357166202
+      ApprenticeDash_41: -2456179514860662260
+      ApprenticeDash_42: -539659343476079198
+      ApprenticeDash_43: 8549962809667115837
+      ApprenticeDash_44: 4148324573895329139
+      ApprenticeDash_45: -8342865741541866823
+      ApprenticeDash_46: -5617141041936028867
+      ApprenticeDash_47: 3704369440171322447
+      ApprenticeDash_48: -8468497518186783073
+      ApprenticeDash_49: 608800201526357770
+      ApprenticeDash_5: 2875553143317748802
+      ApprenticeDash_50: -4000558287873123279
+      ApprenticeDash_51: 1272485567164249938
+      ApprenticeDash_52: 6787314687003254113
+      ApprenticeDash_53: -7453002218953414933
+      ApprenticeDash_54: 2442990485556204260
+      ApprenticeDash_55: -2844165196687539477
+      ApprenticeDash_56: -5583416248738165447
+      ApprenticeDash_57: 2789449209146121125
+      ApprenticeDash_58: -1722058722494939764
+      ApprenticeDash_59: -3035928750920337163
+      ApprenticeDash_6: -3962532304619769774
+      ApprenticeDash_60: 356840410647930796
+      ApprenticeDash_61: -4442400587469685141
+      ApprenticeDash_62: -2286849067544585317
+      ApprenticeDash_63: 5315748077571097273
+      ApprenticeDash_64: 5059017996150136074
+      ApprenticeDash_65: -4448146647481748708
+      ApprenticeDash_66: -2154956712083220668
+      ApprenticeDash_67: 6882668782256856431
+      ApprenticeDash_68: -3572984445779480751
+      ApprenticeDash_69: -3794046651085591823
+      ApprenticeDash_7: -1792911510609573220
+      ApprenticeDash_70: 730419590603514655
+      ApprenticeDash_71: -4781744500704310380
+      ApprenticeDash_72: 7788972041706460506
+      ApprenticeDash_73: 1820021292838563581
+      ApprenticeDash_74: 7464404881335726478
+      ApprenticeDash_75: 65512644397414553
+      ApprenticeDash_76: -6555372322515551406
+      ApprenticeDash_77: 3400517960313359418
+      ApprenticeDash_78: 2381803261702131406
+      ApprenticeDash_79: -3662941720755050833
+      ApprenticeDash_8: 7634885476146345215
+      ApprenticeDash_80: 6415234209999815162
+      ApprenticeDash_81: 1275296574774239712
+      ApprenticeDash_82: -7528899756390927955
+      ApprenticeDash_83: -8046622442027478614
+      ApprenticeDash_84: -5991701482089140046
+      ApprenticeDash_85: -6199905841574271498
+      ApprenticeDash_86: 1980544156441589624
+      ApprenticeDash_87: -5441213489021216221
+      ApprenticeDash_88: -4068769958453965917
+      ApprenticeDash_89: -4585494911377890353
+      ApprenticeDash_9: -1913979415603425434
+      ApprenticeDash_90: -3746036689302248542
+      ApprenticeDash_91: -969068644090606124
+      ApprenticeDash_92: 361067062213307668
+      ApprenticeDash_93: 1766307218652673335
+      ApprenticeDash_94: 8335781622960413655
+      ApprenticeDash_95: -1221003771618509891
+      ApprenticeDash_96: -6776688416489136697
+      ApprenticeDash_97: -6030413257644188269
+      ApprenticeDash_98: 901951671278612585
+      ApprenticeDash_99: 8540520354221612027
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

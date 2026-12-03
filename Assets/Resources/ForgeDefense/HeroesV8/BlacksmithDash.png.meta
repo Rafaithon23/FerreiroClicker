@@ -1,0 +1,4030 @@
+fileFormatVersion: 2
+guid: 2ae8275dec64b9f4b8641002e613c940
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7172379093834676011
+    second: BlacksmithDash_0
+  - first:
+      213: 6676081641435820933
+    second: BlacksmithDash_1
+  - first:
+      213: -5112435741054422769
+    second: BlacksmithDash_2
+  - first:
+      213: -628354336868278872
+    second: BlacksmithDash_3
+  - first:
+      213: 1262220898488503435
+    second: BlacksmithDash_4
+  - first:
+      213: 8044505441110018019
+    second: BlacksmithDash_5
+  - first:
+      213: 8258987837817420275
+    second: BlacksmithDash_6
+  - first:
+      213: 7787602921616087285
+    second: BlacksmithDash_7
+  - first:
+      213: 159556798323756022
+    second: BlacksmithDash_8
+  - first:
+      213: 4429210980699466997
+    second: BlacksmithDash_9
+  - first:
+      213: 5601889181480764039
+    second: BlacksmithDash_10
+  - first:
+      213: -6328188356176329194
+    second: BlacksmithDash_11
+  - first:
+      213: -8139014815105650717
+    second: BlacksmithDash_12
+  - first:
+      213: -7277802040079948391
+    second: BlacksmithDash_13
+  - first:
+      213: 1630107317044779191
+    second: BlacksmithDash_14
+  - first:
+      213: -864475287220636379
+    second: BlacksmithDash_15
+  - first:
+      213: -8006556863950358708
+    second: BlacksmithDash_16
+  - first:
+      213: 5503741973165845144
+    second: BlacksmithDash_17
+  - first:
+      213: -4552830265634151745
+    second: BlacksmithDash_18
+  - first:
+      213: -1023567268056268693
+    second: BlacksmithDash_19
+  - first:
+      213: 3130487733627864630
+    second: BlacksmithDash_20
+  - first:
+      213: 1702965340829568184
+    second: BlacksmithDash_21
+  - first:
+      213: -3089272447802025533
+    second: BlacksmithDash_22
+  - first:
+      213: -4111201780007188249
+    second: BlacksmithDash_23
+  - first:
+      213: -1245465717513387234
+    second: BlacksmithDash_24
+  - first:
+      213: 8375914341492981140
+    second: BlacksmithDash_25
+  - first:
+      213: -1974895623018538257
+    second: BlacksmithDash_26
+  - first:
+      213: 4444590431947869057
+    second: BlacksmithDash_27
+  - first:
+      213: 8790650523250214095
+    second: BlacksmithDash_28
+  - first:
+      213: 1166674124246817655
+    second: BlacksmithDash_29
+  - first:
+      213: 4332527244442502915
+    second: BlacksmithDash_30
+  - first:
+      213: 5913266726602070655
+    second: BlacksmithDash_31
+  - first:
+      213: 6187692163347117199
+    second: BlacksmithDash_32
+  - first:
+      213: 8664996757022333198
+    second: BlacksmithDash_33
+  - first:
+      213: -2844689174697436561
+    second: BlacksmithDash_34
+  - first:
+      213: 6303162252061962687
+    second: BlacksmithDash_35
+  - first:
+      213: 3483244870509296057
+    second: BlacksmithDash_36
+  - first:
+      213: -1698429303341705987
+    second: BlacksmithDash_37
+  - first:
+      213: 9055754599169889747
+    second: BlacksmithDash_38
+  - first:
+      213: 313203042614892778
+    second: BlacksmithDash_39
+  - first:
+      213: -3211202537235179880
+    second: BlacksmithDash_40
+  - first:
+      213: -3969147572366322709
+    second: BlacksmithDash_41
+  - first:
+      213: 6658806571014389957
+    second: BlacksmithDash_42
+  - first:
+      213: -7076486129733975983
+    second: BlacksmithDash_43
+  - first:
+      213: -4104148561093871667
+    second: BlacksmithDash_44
+  - first:
+      213: 15367845735026936
+    second: BlacksmithDash_45
+  - first:
+      213: 7894036431840254209
+    second: BlacksmithDash_46
+  - first:
+      213: -387766823874809745
+    second: BlacksmithDash_47
+  - first:
+      213: -2357060929492292293
+    second: BlacksmithDash_48
+  - first:
+      213: 9170288710451109782
+    second: BlacksmithDash_49
+  - first:
+      213: -2714297449405046966
+    second: BlacksmithDash_50
+  - first:
+      213: -4588606448335609313
+    second: BlacksmithDash_51
+  - first:
+      213: 7583651234123417472
+    second: BlacksmithDash_52
+  - first:
+      213: -1487996417785974347
+    second: BlacksmithDash_53
+  - first:
+      213: 9021159076904827824
+    second: BlacksmithDash_54
+  - first:
+      213: -1150061709366135885
+    second: BlacksmithDash_55
+  - first:
+      213: -5144487670653134165
+    second: BlacksmithDash_56
+  - first:
+      213: -4241932679179706761
+    second: BlacksmithDash_57
+  - first:
+      213: -4028140794554249532
+    second: BlacksmithDash_58
+  - first:
+      213: -5864364519755128367
+    second: BlacksmithDash_59
+  - first:
+      213: -3389365398153915167
+    second: BlacksmithDash_60
+  - first:
+      213: -2751372779278174073
+    second: BlacksmithDash_61
+  - first:
+      213: -2018025239061870271
+    second: BlacksmithDash_62
+  - first:
+      213: 8617263526876092938
+    second: BlacksmithDash_63
+  - first:
+      213: 7835907799553649369
+    second: BlacksmithDash_64
+  - first:
+      213: 4957826579025560741
+    second: BlacksmithDash_65
+  - first:
+      213: 5911489036009999142
+    second: BlacksmithDash_66
+  - first:
+      213: -6207164201346570275
+    second: BlacksmithDash_67
+  - first:
+      213: -5960886913532292076
+    second: BlacksmithDash_68
+  - first:
+      213: 5581796681007883259
+    second: BlacksmithDash_69
+  - first:
+      213: 4109113895174058953
+    second: BlacksmithDash_70
+  - first:
+      213: 6322502813072291007
+    second: BlacksmithDash_71
+  - first:
+      213: -4002684614270406322
+    second: BlacksmithDash_72
+  - first:
+      213: -8950494452289364681
+    second: BlacksmithDash_73
+  - first:
+      213: -7240671847691547459
+    second: BlacksmithDash_74
+  - first:
+      213: 6941176540396220189
+    second: BlacksmithDash_75
+  - first:
+      213: -8472027433089901837
+    second: BlacksmithDash_76
+  - first:
+      213: -5949242634716942941
+    second: BlacksmithDash_77
+  - first:
+      213: -2020182578502934433
+    second: BlacksmithDash_78
+  - first:
+      213: -3837520962472642343
+    second: BlacksmithDash_79
+  - first:
+      213: -1499263027900737966
+    second: BlacksmithDash_80
+  - first:
+      213: 3348464208557150507
+    second: BlacksmithDash_81
+  - first:
+      213: -8332131815473313624
+    second: BlacksmithDash_82
+  - first:
+      213: -5748138871023649529
+    second: BlacksmithDash_83
+  - first:
+      213: 4469218461416393298
+    second: BlacksmithDash_84
+  - first:
+      213: 3890406881653973204
+    second: BlacksmithDash_85
+  - first:
+      213: -2238104818690299478
+    second: BlacksmithDash_86
+  - first:
+      213: 2863460995531182722
+    second: BlacksmithDash_87
+  - first:
+      213: -6461694104696442359
+    second: BlacksmithDash_88
+  - first:
+      213: -2407245731958963492
+    second: BlacksmithDash_89
+  - first:
+      213: 2758176161766753738
+    second: BlacksmithDash_90
+  - first:
+      213: -6808900158511201000
+    second: BlacksmithDash_91
+  - first:
+      213: 1817804238165297
+    second: BlacksmithDash_92
+  - first:
+      213: -2836397777748845471
+    second: BlacksmithDash_93
+  - first:
+      213: -9200191350724308413
+    second: BlacksmithDash_94
+  - first:
+      213: -8352818635463175161
+    second: BlacksmithDash_95
+  - first:
+      213: -310338982482979924
+    second: BlacksmithDash_96
+  - first:
+      213: -3098037518886233463
+    second: BlacksmithDash_97
+  - first:
+      213: -891305814517893865
+    second: BlacksmithDash_98
+  - first:
+      213: 5199331669147367085
+    second: BlacksmithDash_99
+  - first:
+      213: -5492920425466681713
+    second: BlacksmithDash_100
+  - first:
+      213: -6683535239069262468
+    second: BlacksmithDash_101
+  - first:
+      213: 7082876613342376733
+    second: BlacksmithDash_102
+  - first:
+      213: -3452200228042101560
+    second: BlacksmithDash_103
+  - first:
+      213: -8121925344712596716
+    second: BlacksmithDash_104
+  - first:
+      213: 4412808678313639845
+    second: BlacksmithDash_105
+  - first:
+      213: -9009009264554182888
+    second: BlacksmithDash_106
+  - first:
+      213: -1444825913317186576
+    second: BlacksmithDash_107
+  - first:
+      213: 1939897147619938717
+    second: BlacksmithDash_108
+  - first:
+      213: 7846520517218643466
+    second: BlacksmithDash_109
+  - first:
+      213: -8031667371567680714
+    second: BlacksmithDash_110
+  - first:
+      213: -42294722334946950
+    second: BlacksmithDash_111
+  - first:
+      213: 8177092098824828627
+    second: BlacksmithDash_112
+  - first:
+      213: -3739469290868884137
+    second: BlacksmithDash_113
+  - first:
+      213: 9219201746765818190
+    second: BlacksmithDash_114
+  - first:
+      213: -5614835835926269407
+    second: BlacksmithDash_115
+  - first:
+      213: 4471374882884201875
+    second: BlacksmithDash_116
+  - first:
+      213: 1425946531530825062
+    second: BlacksmithDash_117
+  - first:
+      213: -4473130994671651409
+    second: BlacksmithDash_118
+  - first:
+      213: 4015550941212499292
+    second: BlacksmithDash_119
+  - first:
+      213: 7775557135840440287
+    second: BlacksmithDash_120
+  - first:
+      213: -2829300867415009276
+    second: BlacksmithDash_121
+  - first:
+      213: -2439887922764381153
+    second: BlacksmithDash_122
+  - first:
+      213: -8174596669880409247
+    second: BlacksmithDash_123
+  - first:
+      213: 3026018171348899962
+    second: BlacksmithDash_124
+  - first:
+      213: -6011207806772183826
+    second: BlacksmithDash_125
+  - first:
+      213: -4348030460388576492
+    second: BlacksmithDash_126
+  - first:
+      213: 6056023214640517932
+    second: BlacksmithDash_127
+  - first:
+      213: 4465624261584822775
+    second: BlacksmithDash_128
+  - first:
+      213: 3796731397071794021
+    second: BlacksmithDash_129
+  - first:
+      213: 7669613743780191843
+    second: BlacksmithDash_130
+  - first:
+      213: 4668800529458611565
+    second: BlacksmithDash_131
+  - first:
+      213: -8643345583212278769
+    second: BlacksmithDash_132
+  - first:
+      213: -3669867319049336685
+    second: BlacksmithDash_133
+  - first:
+      213: 8405573321376919131
+    second: BlacksmithDash_134
+  - first:
+      213: 952602935346475251
+    second: BlacksmithDash_135
+  - first:
+      213: -225416552530962770
+    second: BlacksmithDash_136
+  - first:
+      213: 5883220440171465175
+    second: BlacksmithDash_137
+  - first:
+      213: 8554079628880969205
+    second: BlacksmithDash_138
+  - first:
+      213: -7635473692441100041
+    second: BlacksmithDash_139
+  - first:
+      213: 3705435003898850361
+    second: BlacksmithDash_140
+  - first:
+      213: 2910035434239679546
+    second: BlacksmithDash_141
+  - first:
+      213: -1190265748897538361
+    second: BlacksmithDash_142
+  - first:
+      213: 9155336928920236701
+    second: BlacksmithDash_143
+  - first:
+      213: -6405326278864447294
+    second: BlacksmithDash_144
+  - first:
+      213: -2798657472474784148
+    second: BlacksmithDash_145
+  - first:
+      213: -5551227510209161183
+    second: BlacksmithDash_146
+  - first:
+      213: -2879635961367171022
+    second: BlacksmithDash_147
+  - first:
+      213: -4036654252174791846
+    second: BlacksmithDash_148
+  - first:
+      213: 1886562039187415953
+    second: BlacksmithDash_149
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlacksmithDash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1543
+        width: 229
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b273472f8c8698360800000000000000
+      internalID: 7172379093834676011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_1
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1525
+        width: 200
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583f949a1e436ac50800000000000000
+      internalID: 6676081641435820933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_2
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1535
+        width: 219
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01b075c7cafc09b0800000000000000
+      internalID: -5112435741054422769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_3
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1700
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8add3ed4f03a747f0800000000000000
+      internalID: -628354336868278872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_4
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1542
+        width: 191
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c4b7a383f448110800000000000000
+      internalID: 1262220898488503435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_5
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1652
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e74f0bb313d3af60800000000000000
+      internalID: 8044505441110018019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_6
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 1602
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9f0653ea1dd9270800000000000000
+      internalID: 8258987837817420275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_7
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1603
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f898b2c89f131c60800000000000000
+      internalID: 7787602921616087285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_8
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1515
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb069d001cd63200800000000000000
+      internalID: 159556798323756022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_9
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1321
+        width: 223
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fce9d38be7b77d30800000000000000
+      internalID: 4429210980699466997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_10
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 1521
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782c34dc788edbd40800000000000000
+      internalID: 5601889181480764039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_11
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1520
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616c85ed732cd28a0800000000000000
+      internalID: -6328188356176329194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_12
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1511
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef6cf3e5296c0f80800000000000000
+      internalID: -8139014815105650717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_13
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 1501
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995eb6f9a9d000b90800000000000000
+      internalID: -7277802040079948391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_14
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1317
+        width: 202
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8183ad7fd4f9610800000000000000
+      internalID: 1630107317044779191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_15
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1520
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5253c147e44c004f0800000000000000
+      internalID: -864475287220636379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_16
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1519
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47f54ae3fef2e090800000000000000
+      internalID: -8006556863950358708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_17
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 1305
+        width: 207
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a25fd1a28316c40800000000000000
+      internalID: 5503741973165845144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_18
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1518
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2aa3ecef811d0c0800000000000000
+      internalID: -4552830265634151745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_19
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1515
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b600ac72efe8bc1f0800000000000000
+      internalID: -1023567268056268693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_20
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1517
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6364b98f10ab17b20800000000000000
+      internalID: 3130487733627864630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1293
+        width: 199
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcc2fc64f522a710800000000000000
+      internalID: 1702965340829568184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_22
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 1501
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9db5e8313b025d0800000000000000
+      internalID: -3089272447802025533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_23
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 1499
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8c7be53c312f6c0800000000000000
+      internalID: -4111201780007188249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_24
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1272
+        width: 46
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1300b7578737bee0800000000000000
+      internalID: -1245465717513387234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_25
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1081
+        width: 237
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49df9c157b93d3470800000000000000
+      internalID: 8375914341492981140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_26
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1305
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea9181f4e2c794e0800000000000000
+      internalID: -1974895623018538257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_27
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 1098
+        width: 239
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b4a5c037b5ead30800000000000000
+      internalID: 4444590431947869057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_28
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1307
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc44ee6731aaef970800000000000000
+      internalID: 8790650523250214095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_29
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 1304
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b1f584febd03010800000000000000
+      internalID: 1166674124246817655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_30
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1302
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30782b8f29a302c30800000000000000
+      internalID: 4332527244442502915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_31
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1305
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ad04d02c4201250800000000000000
+      internalID: 5913266726602070655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_32
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 1288
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84f5cf1d391fd550800000000000000
+      internalID: 6187692163347117199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_33
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1271
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e095a3234a0404870800000000000000
+      internalID: 8664996757022333198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_34
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1277
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a92c57442a588d0800000000000000
+      internalID: -2844689174697436561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_35
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1106
+        width: 197
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1fdc33ca4597750800000000000000
+      internalID: 6303162252061962687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_36
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1277
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9786431c8f65030800000000000000
+      internalID: 3483244870509296057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_37
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 1277
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4143a1c87fd68e0800000000000000
+      internalID: -1698429303341705987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_38
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1291
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d591a814d08cad70800000000000000
+      internalID: 9055754599169889747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1031
+        width: 213
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8d1a10288b85400800000000000000
+      internalID: 313203042614892778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_40
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1271
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896934a5e448f63d0800000000000000
+      internalID: -3211202537235179880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_41
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1077
+        width: 52
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be35008ff41cae8c0800000000000000
+      internalID: -3969147572366322709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_42
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1085
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c08955eb45d86c50800000000000000
+      internalID: 6658806571014389957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_43
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1094
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1504a3b9b554bcd90800000000000000
+      internalID: -7076486129733975983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_44
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 1064
+        width: 47
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7b19ed0a22b07c0800000000000000
+      internalID: -4104148561093871667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_45
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 884
+        width: 192
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0dff969f8963000800000000000000
+      internalID: 15367845735026936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_46
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 880
+        width: 206
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10994d37f404d8d60800000000000000
+      internalID: 7894036431840254209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_47
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1069
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60b24fc0206e9af0800000000000000
+      internalID: -387766823874809745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_48
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1062
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3de8a7a2990a4fd0800000000000000
+      internalID: -2357060929492292293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_49
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1081
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f9632fef8634f70800000000000000
+      internalID: 9170288710451109782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_50
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1077
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f9679c9d0e45ad0800000000000000
+      internalID: -2714297449405046966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_51
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1025
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12a3e82fbef150c0800000000000000
+      internalID: -4588606448335609313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_52
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 852
+        width: 189
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08701661e9a8e3960800000000000000
+      internalID: 7583651234123417472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_53
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1061
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b130da4423995be0800000000000000
+      internalID: -1487996417785974347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_54
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 813
+        width: 237
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbf3316268913d70800000000000000
+      internalID: 9021159076904827824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_55
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1049
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3f377f7f82a00f0800000000000000
+      internalID: -1150061709366135885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_56
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1063
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baad75f58bb1b98b0800000000000000
+      internalID: -5144487670653134165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_57
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 1005
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e5f58f3b0a125c0800000000000000
+      internalID: -4241932679179706761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_58
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 858
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce85531a4b2918c0800000000000000
+      internalID: -4028140794554249532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_59
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 872
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1679e3a879d9ea0800000000000000
+      internalID: -5864364519755128367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_60
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 856
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e41905c02e86f0d0800000000000000
+      internalID: -3389365398153915167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_61
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 850
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788f17ed80921d9d0800000000000000
+      internalID: -2751372779278174073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_62
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 860
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149c1fdacb88ef3e0800000000000000
+      internalID: -2018025239061870271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_63
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 823
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a116f758ba69770800000000000000
+      internalID: 8617263526876092938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_64
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 640
+        width: 228
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9daab1590acbebc60800000000000000
+      internalID: 7835907799553649369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_65
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 846
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a40fc4810dbdc440800000000000000
+      internalID: 4957826579025560741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_66
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 631
+        width: 205
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b0ef435f3d90250800000000000000
+      internalID: 5911489036009999142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_67
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 840
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7673cbb09bbd9a0800000000000000
+      internalID: -6207164201346570275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_68
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 646
+        width: 201
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41412ac2feca64da0800000000000000
+      internalID: -5960886913532292076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 625
+        width: 183
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3edebf186867d40800000000000000
+      internalID: 5581796681007883259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_70
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 777
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3b87f0151860930800000000000000
+      internalID: 4109113895174058953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_71
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 808
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4f4987fca0eb750800000000000000
+      internalID: 6322502813072291007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_72
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 789
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e41bd7aec8b9378c0800000000000000
+      internalID: -4002684614270406322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_73
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 789
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d1037a7b479c380800000000000000
+      internalID: -8950494452289364681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_74
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 731
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc8c273157f38b90800000000000000
+      internalID: -7240671847691547459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_75
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 709
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f679d9943045060800000000000000
+      internalID: 6941176540396220189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_76
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 709
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fadf43bfef4d6a80800000000000000
+      internalID: -8472027433089901837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_77
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 676
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad661b185b007da0800000000000000
+      internalID: -5949242634716942941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_78
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 644
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5066e2f5aed6f3e0800000000000000
+      internalID: -2020182578502934433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_79
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 652
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8f3b544036ebac0800000000000000
+      internalID: -3837520962472642343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_80
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 648
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2569915383c813be0800000000000000
+      internalID: -1499263027900737966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_81
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 652
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21982ee472287e20800000000000000
+      internalID: 3348464208557150507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_82
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 215
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a88bf462425e5c80800000000000000
+      internalID: -8332131815473313624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_83
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 628
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d3509d6228a30b0800000000000000
+      internalID: -5748138871023649529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_84
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 426
+        width: 218
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a8750038ad50e30800000000000000
+      internalID: 4469218461416393298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_85
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 418
+        width: 233
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d068b452708df530800000000000000
+      internalID: 3890406881653973204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_86
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 632
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9efdf7687a0f0e0800000000000000
+      internalID: -2238104818690299478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_87
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 628
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28292daaa9e0db720800000000000000
+      internalID: 2863460995531182722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_88
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 448
+        width: 203
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902355282737356a0800000000000000
+      internalID: -6461694104696442359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_89
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 628
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2c28bc2ceb79ed0800000000000000
+      internalID: -2407245731958963492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_90
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 628
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5ce0e0b92074620800000000000000
+      internalID: 2758176161766753738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_91
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 620
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815c6d4816de181a0800000000000000
+      internalID: -6808900158511201000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_92
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 616
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13513e78845760000800000000000000
+      internalID: 1817804238165297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_93
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 590
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c929fbf3713a8d0800000000000000
+      internalID: -2836397777748845471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_94
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 569
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342d47216ba525080800000000000000
+      internalID: -9200191350724308413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_95
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 571
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70454f7c4b3d41c80800000000000000
+      internalID: -8352818635463175161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_96
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 571
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca35525f65471bbf0800000000000000
+      internalID: -310338982482979924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_97
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 572
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a14f96a4f8105d0800000000000000
+      internalID: -3098037518886233463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_98
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 555
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715bb63851271a3f0800000000000000
+      internalID: -891305814517893865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_99
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 555
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6b7f81b9cb72840800000000000000
+      internalID: 5199331669147367085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_100
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 513
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86229cc9f935c3b0800000000000000
+      internalID: -5492920425466681713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_101
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 523
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d98776c105f33a0800000000000000
+      internalID: -6683535239069262468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_102
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 515
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13b13ec0ce6b4260800000000000000
+      internalID: 7082876613342376733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_103
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 434
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc2702ee225710d0800000000000000
+      internalID: -3452200228042101560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_104
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 440
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413e9284eef194f80800000000000000
+      internalID: -8121925344712596716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_105
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 426
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af35a4ec127d3d30800000000000000
+      internalID: 4412808678313639845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_106
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 423
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8177b004ec199f280800000000000000
+      internalID: -9009009264554182888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_107
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 418
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f32372ac72f2fbe0800000000000000
+      internalID: -1444825913317186576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_108
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 196
+        width: 240
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d911ea08d26ebea10800000000000000
+      internalID: 1939897147619938717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_109
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 406
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ea1a776d074ec60800000000000000
+      internalID: 7846520517218643466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_110
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 410
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633fc934419c98090800000000000000
+      internalID: -8031667371567680714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_111
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 401
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a790a539c2db96ff0800000000000000
+      internalID: -42294722334946950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_112
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 227
+        width: 182
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d67b1690fdda7170800000000000000
+      internalID: 8177092098824828627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_113
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 392
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d37451e7cba1cc0800000000000000
+      internalID: -3739469290868884137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_114
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 404
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4923aca42f21ff70800000000000000
+      internalID: 9219201746765818190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_115
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 412
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1223b7f4e881412b0800000000000000
+      internalID: -5614835835926269407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_116
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 230
+        width: 221
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39daaeff3c38d0e30800000000000000
+      internalID: 4471374882884201875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_117
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 402
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d5890c0daf9c310800000000000000
+      internalID: 1425946531530825062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_118
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 195
+        width: 190
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa57ecc5f0f3ce1c0800000000000000
+      internalID: -4473130994671651409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_119
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 369
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5dd4744e4a1ab730800000000000000
+      internalID: 4015550941212499292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_120
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 321
+        width: 27
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfe584b40458eb60800000000000000
+      internalID: 7775557135840440287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_121
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 370
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4081603f9dd4cb8d0800000000000000
+      internalID: -2829300867415009276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_122
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 356
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f140ddf7cd6c32ed0800000000000000
+      internalID: -2439887922764381153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_123
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 332
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163efadb3affd8e80800000000000000
+      internalID: -8174596669880409247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_124
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 330
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78d02b8e739ef920800000000000000
+      internalID: 3026018171348899962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_125
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 338
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecf9463956e39ca0800000000000000
+      internalID: -6011207806772183826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_126
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 309
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413f5f74551b8a3c0800000000000000
+      internalID: -4348030460388576492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_127
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 311
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23da2c07015b0450800000000000000
+      internalID: 6056023214640517932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_128
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 231
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f121242b9519fd30800000000000000
+      internalID: 4465624261584822775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_129
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 240
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f6906f613b0b430800000000000000
+      internalID: 3796731397071794021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_130
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 194
+        width: 44
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ed87a8011ff6a60800000000000000
+      internalID: 7669613743780191843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_131
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 212
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65498d5859eac040800000000000000
+      internalID: 4668800529458611565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_132
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 209
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cc0b98cfaac0880800000000000000
+      internalID: -8643345583212278769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_133
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 159
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 398cf3bfd13021dc0800000000000000
+      internalID: -3669867319049336685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_134
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 196
+        width: 45
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eeb22b66896a470800000000000000
+      internalID: 8405573321376919131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_135
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 198
+        width: 72
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f032559253583d00800000000000000
+      internalID: 952602935346475251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_136
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 166
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea616ebf6d82fdcf0800000000000000
+      internalID: -225416552530962770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_137
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 196
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9ccb7d1d565a150800000000000000
+      internalID: 5883220440171465175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_138
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 198
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdfadbd91236b670800000000000000
+      internalID: 8554079628880969205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_139
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 196
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f045369129590690800000000000000
+      internalID: -7635473692441100041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_140
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 13
+        width: 242
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c60b9f0895c6330800000000000000
+      internalID: 3705435003898850361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_141
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 197
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3cd7a53fc5826820800000000000000
+      internalID: 2910035434239679546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_142
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 14
+        width: 184
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ced5a09b935b7fe0800000000000000
+      internalID: -1190265748897538361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_143
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 176
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d927e470e6a4e0f70800000000000000
+      internalID: 9155336928920236701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_144
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 14
+        width: 207
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c85fcdafa5bb17a0800000000000000
+      internalID: -6405326278864447294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_145
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 0
+        width: 223
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ed5215bdb2929d0800000000000000
+      internalID: -2798657472474784148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_146
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 142
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1285b9abdf316f2b0800000000000000
+      internalID: -5551227510209161183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_147
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 102
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230f440a95a7908d0800000000000000
+      internalID: -2879635961367171022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_148
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 50
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b2d02485ceaf7c0800000000000000
+      internalID: -4036654252174791846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlacksmithDash_149
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 67
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193a080ed2a6e2a10800000000000000
+      internalID: 1886562039187415953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlacksmithDash_0: 7172379093834676011
+      BlacksmithDash_1: 6676081641435820933
+      BlacksmithDash_10: 5601889181480764039
+      BlacksmithDash_100: -5492920425466681713
+      BlacksmithDash_101: -6683535239069262468
+      BlacksmithDash_102: 7082876613342376733
+      BlacksmithDash_103: -3452200228042101560
+      BlacksmithDash_104: -8121925344712596716
+      BlacksmithDash_105: 4412808678313639845
+      BlacksmithDash_106: -9009009264554182888
+      BlacksmithDash_107: -1444825913317186576
+      BlacksmithDash_108: 1939897147619938717
+      BlacksmithDash_109: 7846520517218643466
+      BlacksmithDash_11: -6328188356176329194
+      BlacksmithDash_110: -8031667371567680714
+      BlacksmithDash_111: -42294722334946950
+      BlacksmithDash_112: 8177092098824828627
+      BlacksmithDash_113: -3739469290868884137
+      BlacksmithDash_114: 9219201746765818190
+      BlacksmithDash_115: -5614835835926269407
+      BlacksmithDash_116: 4471374882884201875
+      BlacksmithDash_117: 1425946531530825062
+      BlacksmithDash_118: -4473130994671651409
+      BlacksmithDash_119: 4015550941212499292
+      BlacksmithDash_12: -8139014815105650717
+      BlacksmithDash_120: 7775557135840440287
+      BlacksmithDash_121: -2829300867415009276
+      BlacksmithDash_122: -2439887922764381153
+      BlacksmithDash_123: -8174596669880409247
+      BlacksmithDash_124: 3026018171348899962
+      BlacksmithDash_125: -6011207806772183826
+      BlacksmithDash_126: -4348030460388576492
+      BlacksmithDash_127: 6056023214640517932
+      BlacksmithDash_128: 4465624261584822775
+      BlacksmithDash_129: 3796731397071794021
+      BlacksmithDash_13: -7277802040079948391
+      BlacksmithDash_130: 7669613743780191843
+      BlacksmithDash_131: 4668800529458611565
+      BlacksmithDash_132: -8643345583212278769
+      BlacksmithDash_133: -3669867319049336685
+      BlacksmithDash_134: 8405573321376919131
+      BlacksmithDash_135: 952602935346475251
+      BlacksmithDash_136: -225416552530962770
+      BlacksmithDash_137: 5883220440171465175
+      BlacksmithDash_138: 8554079628880969205
+      BlacksmithDash_139: -7635473692441100041
+      BlacksmithDash_14: 1630107317044779191
+      BlacksmithDash_140: 3705435003898850361
+      BlacksmithDash_141: 2910035434239679546
+      BlacksmithDash_142: -1190265748897538361
+      BlacksmithDash_143: 9155336928920236701
+      BlacksmithDash_144: -6405326278864447294
+      BlacksmithDash_145: -2798657472474784148
+      BlacksmithDash_146: -5551227510209161183
+      BlacksmithDash_147: -2879635961367171022
+      BlacksmithDash_148: -4036654252174791846
+      BlacksmithDash_149: 1886562039187415953
+      BlacksmithDash_15: -864475287220636379
+      BlacksmithDash_16: -8006556863950358708
+      BlacksmithDash_17: 5503741973165845144
+      BlacksmithDash_18: -4552830265634151745
+      BlacksmithDash_19: -1023567268056268693
+      BlacksmithDash_2: -5112435741054422769
+      BlacksmithDash_20: 3130487733627864630
+      BlacksmithDash_21: 1702965340829568184
+      BlacksmithDash_22: -3089272447802025533
+      BlacksmithDash_23: -4111201780007188249
+      BlacksmithDash_24: -1245465717513387234
+      BlacksmithDash_25: 8375914341492981140
+      BlacksmithDash_26: -1974895623018538257
+      BlacksmithDash_27: 4444590431947869057
+      BlacksmithDash_28: 8790650523250214095
+      BlacksmithDash_29: 1166674124246817655
+      BlacksmithDash_3: -628354336868278872
+      BlacksmithDash_30: 4332527244442502915
+      BlacksmithDash_31: 5913266726602070655
+      BlacksmithDash_32: 6187692163347117199
+      BlacksmithDash_33: 8664996757022333198
+      BlacksmithDash_34: -2844689174697436561
+      BlacksmithDash_35: 6303162252061962687
+      BlacksmithDash_36: 3483244870509296057
+      BlacksmithDash_37: -1698429303341705987
+      BlacksmithDash_38: 9055754599169889747
+      BlacksmithDash_39: 313203042614892778
+      BlacksmithDash_4: 1262220898488503435
+      BlacksmithDash_40: -3211202537235179880
+      BlacksmithDash_41: -3969147572366322709
+      BlacksmithDash_42: 6658806571014389957
+      BlacksmithDash_43: -7076486129733975983
+      BlacksmithDash_44: -4104148561093871667
+      BlacksmithDash_45: 15367845735026936
+      BlacksmithDash_46: 7894036431840254209
+      BlacksmithDash_47: -387766823874809745
+      BlacksmithDash_48: -2357060929492292293
+      BlacksmithDash_49: 9170288710451109782
+      BlacksmithDash_5: 8044505441110018019
+      BlacksmithDash_50: -2714297449405046966
+      BlacksmithDash_51: -4588606448335609313
+      BlacksmithDash_52: 7583651234123417472
+      BlacksmithDash_53: -1487996417785974347
+      BlacksmithDash_54: 9021159076904827824
+      BlacksmithDash_55: -1150061709366135885
+      BlacksmithDash_56: -5144487670653134165
+      BlacksmithDash_57: -4241932679179706761
+      BlacksmithDash_58: -4028140794554249532
+      BlacksmithDash_59: -5864364519755128367
+      BlacksmithDash_6: 8258987837817420275
+      BlacksmithDash_60: -3389365398153915167
+      BlacksmithDash_61: -2751372779278174073
+      BlacksmithDash_62: -2018025239061870271
+      BlacksmithDash_63: 8617263526876092938
+      BlacksmithDash_64: 7835907799553649369
+      BlacksmithDash_65: 4957826579025560741
+      BlacksmithDash_66: 5911489036009999142
+      BlacksmithDash_67: -6207164201346570275
+      BlacksmithDash_68: -5960886913532292076
+      BlacksmithDash_69: 5581796681007883259
+      BlacksmithDash_7: 7787602921616087285
+      BlacksmithDash_70: 4109113895174058953
+      BlacksmithDash_71: 6322502813072291007
+      BlacksmithDash_72: -4002684614270406322
+      BlacksmithDash_73: -8950494452289364681
+      BlacksmithDash_74: -7240671847691547459
+      BlacksmithDash_75: 6941176540396220189
+      BlacksmithDash_76: -8472027433089901837
+      BlacksmithDash_77: -5949242634716942941
+      BlacksmithDash_78: -2020182578502934433
+      BlacksmithDash_79: -3837520962472642343
+      BlacksmithDash_8: 159556798323756022
+      BlacksmithDash_80: -1499263027900737966
+      BlacksmithDash_81: 3348464208557150507
+      BlacksmithDash_82: -8332131815473313624
+      BlacksmithDash_83: -5748138871023649529
+      BlacksmithDash_84: 4469218461416393298
+      BlacksmithDash_85: 3890406881653973204
+      BlacksmithDash_86: -2238104818690299478
+      BlacksmithDash_87: 2863460995531182722
+      BlacksmithDash_88: -6461694104696442359
+      BlacksmithDash_89: -2407245731958963492
+      BlacksmithDash_9: 4429210980699466997
+      BlacksmithDash_90: 2758176161766753738
+      BlacksmithDash_91: -6808900158511201000
+      BlacksmithDash_92: 1817804238165297
+      BlacksmithDash_93: -2836397777748845471
+      BlacksmithDash_94: -9200191350724308413
+      BlacksmithDash_95: -8352818635463175161
+      BlacksmithDash_96: -310338982482979924
+      BlacksmithDash_97: -3098037518886233463
+      BlacksmithDash_98: -891305814517893865
+      BlacksmithDash_99: 5199331669147367085
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

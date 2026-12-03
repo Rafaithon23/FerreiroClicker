@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 1a2d88d0ed947b84192ba2891bf47d46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 913661949265935931
+    second: ApprenticeWalk_0
+  - first:
+      213: 1877348304247802216
+    second: ApprenticeWalk_1
+  - first:
+      213: -6674422227131552853
+    second: ApprenticeWalk_2
+  - first:
+      213: -652610691542367001
+    second: ApprenticeWalk_3
+  - first:
+      213: -7877375863731045526
+    second: ApprenticeWalk_4
+  - first:
+      213: 5081172538328745698
+    second: ApprenticeWalk_5
+  - first:
+      213: 2911454497538353295
+    second: ApprenticeWalk_6
+  - first:
+      213: -2406549117621023678
+    second: ApprenticeWalk_7
+  - first:
+      213: 1894112158503787869
+    second: ApprenticeWalk_8
+  - first:
+      213: 684916759658793176
+    second: ApprenticeWalk_9
+  - first:
+      213: -2532019216729947403
+    second: ApprenticeWalk_10
+  - first:
+      213: -5663124255868884480
+    second: ApprenticeWalk_11
+  - first:
+      213: 2805315770555726477
+    second: ApprenticeWalk_12
+  - first:
+      213: 4652047664492081538
+    second: ApprenticeWalk_13
+  - first:
+      213: -3837999069962469527
+    second: ApprenticeWalk_14
+  - first:
+      213: 6568766652351560167
+    second: ApprenticeWalk_15
+  - first:
+      213: 6347060598017067512
+    second: ApprenticeWalk_16
+  - first:
+      213: -7332918781133081143
+    second: ApprenticeWalk_17
+  - first:
+      213: -3361827240145950464
+    second: ApprenticeWalk_18
+  - first:
+      213: -1161805970469311715
+    second: ApprenticeWalk_19
+  - first:
+      213: -3609389320305594826
+    second: ApprenticeWalk_20
+  - first:
+      213: -5959189552579214706
+    second: ApprenticeWalk_21
+  - first:
+      213: -4830136669242879723
+    second: ApprenticeWalk_22
+  - first:
+      213: 1638542903677567162
+    second: ApprenticeWalk_23
+  - first:
+      213: 8324970367578777321
+    second: ApprenticeWalk_24
+  - first:
+      213: -1440796990533309771
+    second: ApprenticeWalk_25
+  - first:
+      213: -7766279633898692161
+    second: ApprenticeWalk_26
+  - first:
+      213: 7134556491488650862
+    second: ApprenticeWalk_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ApprenticeWalk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 166
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e79cab3bafdac00800000000000000
+      internalID: 913661949265935931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_1
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 168
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8694f5a065ead0a10800000000000000
+      internalID: 1877348304247802216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_2
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 0
+        width: 167
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab2ad6d850bf53a0800000000000000
+      internalID: -6674422227131552853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_3
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 0
+        width: 158
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4cef1a80671f6f0800000000000000
+      internalID: -652610691542367001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_4
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 783
+        width: 170
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b33185360fda290800000000000000
+      internalID: -7877375863731045526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_5
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1084
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e60e8d9083f38640800000000000000
+      internalID: 5081172538328745698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_6
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 943
+        width: 136
+        height: 307
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88ac71a070976820800000000000000
+      internalID: 2911454497538353295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_7
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 475
+        width: 164
+        height: 779
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c4ba5f3583a9ed0800000000000000
+      internalID: -2406549117621023678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_8
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 0
+        width: 139
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ddd5409fc394a10800000000000000
+      internalID: 1894112158503787869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_9
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 998
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d88c200a20518900800000000000000
+      internalID: 684916759658793176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_10
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 980
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2495600f57cdcd0800000000000000
+      internalID: -2532019216729947403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_11
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 950
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a690a6e7a8861b0800000000000000
+      internalID: -5663124255868884480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_12
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 932
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a76c284db7ee620800000000000000
+      internalID: 2805315770555726477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_13
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 783
+        width: 122
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2817c3804b46f8040800000000000000
+      internalID: 4652047664492081538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_14
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 0
+        width: 152
+        height: 784
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f7b923e20bcbac0800000000000000
+      internalID: -3837999069962469527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_15
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 0
+        width: 162
+        height: 790
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9b8dda772f82b50800000000000000
+      internalID: 6568766652351560167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_16
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 644
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f98fa85cf9451850800000000000000
+      internalID: 6347060598017067512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_17
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 513
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5b5c3583d3c3a90800000000000000
+      internalID: -7332918781133081143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_18
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 532
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0096ed2dfe36851d0800000000000000
+      internalID: -3361827240145950464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_19
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 465
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1baf3810af60efe0800000000000000
+      internalID: -1161805970469311715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_20
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 0
+        width: 161
+        height: 476
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ea81b598fd8edc0800000000000000
+      internalID: -3609389320305594826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_21
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 320
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e820c41dca4bc4da0800000000000000
+      internalID: -5959189552579214706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_22
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 148
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511903d5a48e7fcb0800000000000000
+      internalID: -4830136669242879723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_23
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 176
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab040fae6164db610800000000000000
+      internalID: 1638542903677567162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_24
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 154
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6af25117c388370800000000000000
+      internalID: 8324970367578777321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_25
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba6fc155c2410ce0800000000000000
+      internalID: -1440796990533309771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_26
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 97
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb12e1b02d1a83490800000000000000
+      internalID: -7766279633898692161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ApprenticeWalk_27
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 10
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6663291459030360800000000000000
+      internalID: 7134556491488650862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ApprenticeWalk_0: 913661949265935931
+      ApprenticeWalk_1: 1877348304247802216
+      ApprenticeWalk_10: -2532019216729947403
+      ApprenticeWalk_11: -5663124255868884480
+      ApprenticeWalk_12: 2805315770555726477
+      ApprenticeWalk_13: 4652047664492081538
+      ApprenticeWalk_14: -3837999069962469527
+      ApprenticeWalk_15: 6568766652351560167
+      ApprenticeWalk_16: 6347060598017067512
+      ApprenticeWalk_17: -7332918781133081143
+      ApprenticeWalk_18: -3361827240145950464
+      ApprenticeWalk_19: -1161805970469311715
+      ApprenticeWalk_2: -6674422227131552853
+      ApprenticeWalk_20: -3609389320305594826
+      ApprenticeWalk_21: -5959189552579214706
+      ApprenticeWalk_22: -4830136669242879723
+      ApprenticeWalk_23: 1638542903677567162
+      ApprenticeWalk_24: 8324970367578777321
+      ApprenticeWalk_25: -1440796990533309771
+      ApprenticeWalk_26: -7766279633898692161
+      ApprenticeWalk_27: 7134556491488650862
+      ApprenticeWalk_3: -652610691542367001
+      ApprenticeWalk_4: -7877375863731045526
+      ApprenticeWalk_5: 5081172538328745698
+      ApprenticeWalk_6: 2911454497538353295
+      ApprenticeWalk_7: -2406549117621023678
+      ApprenticeWalk_8: 1894112158503787869
+      ApprenticeWalk_9: 684916759658793176
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

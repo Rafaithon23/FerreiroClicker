@@ -50,6 +50,7 @@ public class UIManager : MonoBehaviour
         if (staminaSlider != null) staminaSlider.SetValueWithoutNotify(targetStamina);
     }
 
+    // Monta o painel de ouro e a barra de resistência.
     private void BuildHud()
     {
         Canvas canvas = GetComponentInParent<Canvas>();
@@ -175,6 +176,7 @@ public class UIManager : MonoBehaviour
         rect.localScale = Vector3.one;
     }
 
+    // Ajusta o HUD à largura da tela.
     private void FitHud()
     {
         if (canvasRect == null || hud == null) return;
@@ -242,6 +244,7 @@ public class UIManager : MonoBehaviour
             staminaLabel.text = "RESISTÊNCIA   " + Mathf.CeilToInt(current) + " / " + Mathf.CeilToInt(staminaMax);
     }
 
+    // Atualiza os valores exibidos na interface.
     private void RefreshAll()
     {
         if (game == null) return;
@@ -284,8 +287,11 @@ public class UIManager : MonoBehaviour
         if (quitButton != null) quitButton.onClick.RemoveListener(OnQuitButtonClicked);
     }
 
+    // Abrevia os valores de ouro usando K, M, B e T.
     public static string FormatNumber(double value)
     {
+        if(double.IsNaN(value)||double.IsInfinity(value))return "0";
+        if(System.Math.Abs(value)>=1e18)return value.ToString("0.##E+0",System.Globalization.CultureInfo.InvariantCulture);
         if (value < 1000) return value.ToString("0");
         var suffixes = NumberSuffixes;
         int index = 0;
@@ -293,3 +299,4 @@ public class UIManager : MonoBehaviour
         return value.ToString("0.0") + suffixes[index];
     }
 }
+

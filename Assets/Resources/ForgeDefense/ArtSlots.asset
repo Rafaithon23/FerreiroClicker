@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d7f89c3361877c4eabe9727b12510df, type: 3}
+  m_Name: ArtSlots
+  m_EditorClassIdentifier: Assembly-CSharp::ForgeDefense.ForgeArtSlots
+  playerOne: {fileID: 7287107203126491909, guid: f95d4a020fd378c4d8a3790ee672ca92, type: 3}
+  playerTwo: {fileID: 1270444095021750872, guid: 4d80765e6dfd8254ab79473ec3c54147, type: 3}
+  enemy: {fileID: 7531372965602393783, guid: 1002ab4cf37d73f4a9432bb614a07cee, type: 3}
+  boss: {fileID: 2675800578747081235, guid: 94062961ec49e84458d97142e0660a77, type: 3}
+  forge: {fileID: 838391163143094011, guid: 37335054faeea164cbb319ed1fe2de7b, type: 3}
+  hammers:
+  - {fileID: 21300000, guid: 13266db46c97416494865ceb75e91807, type: 3}
+  - {fileID: 21300000, guid: 56ad5f0163c64fe8b60129371dff1993, type: 3}
+  - {fileID: 21300000, guid: b7af7b4a71c740c9a91fd5d06b69eb9c, type: 3}
+  paletteShader: {fileID: 4800000, guid: ee4dd7f523ef9334b9b280c335e23e00, type: 3}

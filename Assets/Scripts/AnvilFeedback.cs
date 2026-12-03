@@ -1,6 +1,5 @@
 using UnityEngine;
 
-/// <summary>Feedback visual e sonoro de golpes confirmados. O collider permanece imóvel.</summary>
 public class AnvilFeedback : MonoBehaviour
 {
     private const int SparkCount = 48;
@@ -75,6 +74,7 @@ public class AnvilFeedback : MonoBehaviour
         strike = CreateMetalStrike();
     }
 
+    // Toca o som e exibe as faíscas de um golpe confirmado.
     public void PlayHit(Vector3 point, bool critical)
     {
         if (!isActiveAndEnabled || visual == null) return;
@@ -119,7 +119,7 @@ public class AnvilFeedback : MonoBehaviour
             spark.renderer.transform.position = spark.position;
             spark.renderer.transform.rotation = Quaternion.Euler(0, 0, Mathf.Atan2(spark.velocity.y, spark.velocity.x) * Mathf.Rad2Deg);
             float scale = spark.size * Mathf.Clamp01(spark.remaining / spark.lifetime);
-            // Counteract the parent's scale so sparks keep a consistent world size.
+
             Vector3 parentScale = transform.lossyScale;
             spark.renderer.transform.localScale = new Vector3(scale / Mathf.Max(.001f, Mathf.Abs(parentScale.x)), scale * .5f / Mathf.Max(.001f, Mathf.Abs(parentScale.y)), 1);
             Color color = spark.renderer.color;
@@ -130,6 +130,7 @@ public class AnvilFeedback : MonoBehaviour
         }
     }
 
+    // Gera o som da martelada.
     private static AudioClip CreateMetalStrike()
     {
         const int rate = 22050;

@@ -22,6 +22,7 @@ public class CampaignGoalUI : MonoBehaviour
         if (game.CampaignCompleted) ShowVictory();
     }
 
+    // Monta a tela de vitória.
     private void BuildVictory()
     {
         victoryPanel = MakeRect("CampaignVictory", canvas.transform, Vector2.one * .5f, Vector2.zero).gameObject;
@@ -54,6 +55,7 @@ public class CampaignGoalUI : MonoBehaviour
         victoryPanel.SetActive(false);
     }
 
+    // Exibe a conclusão da campanha.
     private void ShowVictory()
     {
         ShopManager.Instance?.CloseShop();
