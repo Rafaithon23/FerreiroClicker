@@ -1,33 +1,30 @@
-QA — 03/12/2026
+FERREIRO CLICKER — CONFERÊNCIA DE QA, 03/12/2026
 
-Versão avaliada: cópia atual de Assets, Packages e ProjectSettings do FerreiroClicker, sem substituir seus visuais. Unity 6000.5.9f1, Windows, 1280x720. Progresso normal preservado com perfis isolados.
+Versão Windows x64, Unity 6000.5.9f1. Arte aprovada preservada. Backup anterior às alterações: Antes-RevisaoCompleta.zip (363 entradas, integridade conferida). O projeto original foi atualizado apenas após validação em cópia com importação limpa.
+
+MÉTODO
+Revisão de regras, partições e limites de valores, regressão automatizada, testes de entrada pelo Unity Input System, testes de transição entre cenas e inspeção visual de capturas reais do executável. Os perfis de teste usam nomes isolados e não substituem o progresso normal. Os cenários de vitória aceleram a simulação; não representam partidas completas jogadas por humanos.
+Fontes consultadas: https://unity.com/how-to/automated-tests-unity-test-framework ; https://github.com/Unity-Technologies/InputSystem/blob/develop/Packages/com.unity.inputsystem/Documentation~/Testing.md ; https://istqb.org/certifications/certified-tester-game-testing-ct-game/
 
 RESULTADOS
-- Compilação Development Windows: sucesso.
-- 16 verificações de regressão de economia/save: passaram (save inválido, valores não finitos, limites, compras, persistência e formatação).
-- 14 verificações de lógica local: passaram.
-- Testes de simulação, combate, direção, dash, reanimação e serialização: passaram. Não somados como casos individuais sem contador confiável.
-- 13 verificações no executável do ciclo local: passaram. Incluem entrada Start, dois movimentos independentes, reconexão, vitória, recompensa única, segundo encontro e derrota ao sair.
-- 9 verificações no executável do clicker: passaram. Incluem menu, cena, loja, produção, compra, bloqueio modal e salvamento.
-- Capturas do clicker e loja produzidas nesta rodada.
-- ZIP para distribuição: 227 arquivos, CRC íntegro; extraído em pasta nova e testado em 1600x900. O fluxo local passou novamente em 13 verificações. Esse resultado repete casos anteriores em outro contexto; não representa 13 casos inéditos.
+- Melhorias: 64 verificações de compras, custos, limites e persistência.
+- Economia: 16 regressões, incluindo dados inválidos e valores não finitos.
+- Simulação: combate em oito direções, preparação do golpe, combo, dash, reanimação, avisos de ataques e serialização aprovados.
+- Sessões variadas: 24 execuções de simulação, até 3 minutos simulados cada; 744.332 checagens repetidas de invariantes aprovadas. Esse número NÃO corresponde a funcionalidades diferentes.
+- Coop no executável: 26 verificações aprovadas. Inclui início solo, Start/F2, entradas independentes, limite de dois, reconexão de P1/P2, vitória, foco de interface, confirmação da recompensa pelo controle, bônus creditado uma vez, derrota, reanimação e abandono.
+- Tutoriais: 38 verificações aprovadas na versão final em 1024x768. Cinco etapas do clicker, cliques de mouse, resistência, loja, conclusão, F1, interrupção e retomada; três páginas da defesa, pausa, entrada do parceiro por teclado/controle durante a pausa, repetição e persistência. Todas as páginas capturadas foram inspecionadas.
+- Menu/configurações: 35 verificações em 1280x720 e 1024x768; 36 em 1600x900 incluindo saída a partir do clicker. Alinhamento central, raycast, bloqueio de navegação de fundo, volume com limites e salvamento, tela cheia e retorno. O processo encerrou pelo botão Sair, sem falha posterior.
+- Mouse no clicker: 11 verificações finais em 1024x768, incluindo botões inteiramente dentro da janela, pegar/devolver martelo, ouro por golpe, abrir/fechar loja e bloquear golpes atrás dela.
+- Campanha: 12 verificações aprovadas: conclusão, retorno ao menu, persistência, novo jogo e preservação de volume.
+- Arte/apresentação da defesa: 24 verificações, direções, costas, caminhada, dash, ajuda e ordenação dos rótulos sob a interface. As cinco capturas do mundo da arena usam exatamente quatro cores cada; a interface usa suavização de fontes.
+- Capturas de divulgação: 11 verificações no fluxo menu/loja/clicker. Substituídas imagens antigas da loja.
+- Compilação pública: aprovada sem Development Build e sem classes/atalhos de QA. Referências das cenas verificadas antes de compilar. ZIP íntegro, 225 arquivos. Hashes no arquivo resultados-qa.json.
 
-ACHADOS
-1. O teste ReviewGameSmoke estava desatualizado: exigia botão COOP no menu e hordas antigas. O cenário foi atualizado para o fluxo atual; o teste local cobre o ciclo substituto.
-2. Faltava README principal com instruções e imagens. Preparado e adicionado.
-3. Há documentação legada do modo online, e muitas alterações locais ainda não estão no último commit. Antes de apresentar, usar a documentação atual de coop local e enviar a versão correta ao GitHub.
-4. Hospedagem pública ausente. É um entregável obrigatório e continua pendente até publicar e testar o download sem login.
+CORREÇÕES DESTA REVISÃO
+Opções de volume/tela cheia; botões do menu alinhados; navegação restrita aos painéis; foco de recompensa e retorno para controle; reconexão de P1; entrada de P2 mesmo em tutorial pausado; tutoriais com progresso e repetição; botão Novo Jogo ao concluir a campanha; proteção contra interação com martelo após vitória/atrás de modais; suporte oculto na loja; rótulos da arena sob a interface; Sair/Loja ancorados à borda para não cortar em 4:3.
+A imagem anterior da loja foi produzida por uma captura que alterava o modo do Canvas. A inspeção anterior não detectou o defeito. A captura agora registra o quadro real sem reposicionar a interface; as imagens novas foram abertas e conferidas.
 
-LIMITES
-Não foi feito teste físico com dois controles reais, matriz de outros computadores/GPUs, ensaio prolongado de várias horas, teste de todos os níveis de campanha via gameplay humano, medição formal de FPS/latência, auditoria de licenças de assets, nem publicação pública verificada. As entradas de controle do teste são dispositivos simulados. O teste do golpe chama a regra diretamente; não comprova sozinho a precisão de todos os pixels do cursor.
-Não declarar que todo bug possível foi eliminado. Não foram alteradas sprites ou regras de gameplay nesta rodada.
-
-EVIDÊNCIAS
-Pasta irmã qa-dec03: build-final.log, clicker.log, local.log, local-result.txt e clicker/passed.txt. Backup do teste anterior em qa-dec03/backup.
-
-CRITÉRIOS DO PROFESSOR
-PDF (2,0): preparado com capa, integrantes, data, GDD, controles, tecnologias e conclusão.
-GitHub (2,5): repositório informado; README e screenshots preparados localmente. Push e clone externo da versão atual ainda precisam ser verificados.
-Hospedagem (3,5): pacote preparado; página pública não concluída.
-Apresentação (2,0): roteiro de 5 minutos e perguntas técnicas preparados; vídeo precisa ser gravado pelo grupo.
-Prazo: sexta-feira, 04/12/2026. Percentual de multa do enunciado não está preenchido; confirmar com o professor se necessário.
+LIMITES E PENDÊNCIAS
+Não há garantia de ausência total de bugs. Controles foram simulados no Input System; falta teste humano com controles físicos e avaliação de diversão/dificuldade. Não foi feita matriz de GPUs/sistemas nem teste prolongado de horas. As capturas de gameplay incluem cenários preparados para inspeção visual.
+A página Itch.io está em rascunho, aguardando conclusão do envio e verificação pública. Não considerar a hospedagem entregue até haver download público confirmado. O navegador solicitou confirmação manual ao substituir screenshots.
+A apresentação de cinco minutos precisa ser gravada e ensaiada pelos integrantes; o roteiro entregue não substitui o vídeo.

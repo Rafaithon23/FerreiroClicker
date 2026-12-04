@@ -42,7 +42,10 @@ PUBLICAÇÃO E ENTREGA
 6. Até 04/12/2026, enviar Documentacao_FerreiroClicker.pdf, link GitHub e link público de hospedagem; incluir o vídeo conforme o canal combinado com o professor.
 
 PENDÊNCIAS REAIS
-- Página pública ainda não criada/verificada.
+- Página Itch.io criada em rascunho; publicação e download público ainda precisam ser concluídos e verificados.
 - Vídeo ainda precisa ser gravado pelos integrantes.
-- Alterações locais do projeto precisam ser versionadas e enviadas ao GitHub; o histórico existente não prova que a versão atual já foi enviada.
+- Conferir a versão final no GitHub e usar as screenshots desta revisão.
 - Conferir créditos/licenças de sprites e áudio antes de publicar; este material não faz uma auditoria jurídica dos assets.
+
+AJUSTES DA VERSÃO FINAL
+Mostrem brevemente Opções (volume/tela cheia), F1 no clicker e o tutorial da primeira defesa. ESC/Select pausa e abre ajuda; a ajuda permite rever o tutorial. Ao concluir a campanha, Novo Jogo reinicia a progressão e preserva o volume.

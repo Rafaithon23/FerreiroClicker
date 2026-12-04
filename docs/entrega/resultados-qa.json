@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "unity": "6000.5.9f1",
+  "platform": "Windows x64",
+  "tests": {
+    "upgrade_checks": 64,
+    "economy_checks": 16,
+    "simulation_runs": 24,
+    "repeated_invariant_checks": 744332,
+    "local_coop_checks": 26,
+    "tutorial_checks": 38,
+    "menu_checks_1280": 35,
+    "menu_checks_1600": 36,
+    "mouse_checks_1024": 11,
+    "campaign_checks": 12,
+    "hero_visual_checks": 24
+  },
+  "distribution": {
+    "files": 225,
+    "bytes": 104781797,
+    "sha256": "9380c6926d4cb558651525aa8ee081348e1ddeda26ae8a8711f2aed410c39c08",
+    "assembly_sha256": "5baec4b387707c384c4cb29ed65cb2bd13a6033905b032d69f7130e548b225bc",
+    "public_without_qa_hooks": true,
+    "crc_verified": true
+  },
+  "limits": [
+    "Virtual Input System controllers; physical controllers not tested",
+    "No extended soak or hardware matrix",
+    "Victory scenarios use accelerated simulation",
+    "Itch publication not yet publicly verified",
+    "Video must be recorded by the students"
+  ]
+}
