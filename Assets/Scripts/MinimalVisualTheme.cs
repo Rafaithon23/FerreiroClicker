@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -97,10 +97,10 @@ public class MinimalVisualTheme : MonoBehaviour
                 if (text.name.StartsWith("Header"))
                 {
                     text.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-                    text.fontStyle = FontStyle.Bold; text.fontSize = 28;
-                    text.resizeTextForBestFit = false; text.horizontalOverflow = HorizontalWrapMode.Overflow;
+                    text.fontStyle = FontStyle.Bold;
+                    // ShopManager owns category geometry and font size.
+                    text.resizeTextForBestFit = false; text.horizontalOverflow = HorizontalWrapMode.Wrap;
                     text.verticalOverflow = VerticalWrapMode.Truncate;
-                    text.rectTransform.sizeDelta = new Vector2(520, 54);
                 }
                 if (parentButton != null && parentButton.name.StartsWith("Card_"))
                 { text.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf"); text.lineSpacing = 1f; }

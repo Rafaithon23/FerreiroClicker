@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Reflection;
 using UnityEditor;
@@ -33,8 +33,8 @@ public static class ReviewRegressionTests
                 var reward=new ForgeState{phase=MatchPhase.Victory,matchId=Guid.NewGuid().ToString("N"),reward=625};ForgeProgress.RecordReward(reward);ForgeProgress.RecordReward(reward);
                 Check(ProgressPrefs.GetInt("forge_pending_gold")==625,"coop receipt credited once");before=game.Gold;ForgeProgress.ApplyPending(game);ForgeProgress.ApplyPending(game);Check(game.Gold==before+625&&!ProgressPrefs.HasKey("forge_pending_gold"),"pending coop gold applied once");
                 ProgressPrefs.SetInt("review_unrelated_setting",42);game.ResetProgress();Check(ProgressPrefs.GetInt("review_unrelated_setting")==42&&game.Gold==0,"reset preserves unrelated preferences");
-                hordeObject=new GameObject("Pending horde test");var horde=hordeObject.AddComponent<HordeManager>();ProgressPrefs.SetInt("bc_next_horde",1);Call(horde,"InitThresholdState",10000d);
-                Check((double)typeof(HordeManager).GetField("nextThreshold",Flags).GetValue(horde)<=10000,"reload does not skip pending horde");
+                hordeObject=new GameObject("Pending horde test");var horde=hordeObject.AddComponent<HordeManager>();ProgressPrefs.SetInt("bc_next_horde",1);Call(horde,"InitThresholdState");
+                Check((double)typeof(HordeManager).GetField("nextThreshold",Flags).GetValue(horde)==100,"reload does not skip pending horde");
                 anvil=new GameObject("Anvil collision test");anvil.transform.position=new Vector3(1000,1000,0);var box=anvil.AddComponent<BoxCollider2D>();box.size=Vector2.one*2;var clicker=anvil.AddComponent<AnvilClicker>();typeof(AnvilClicker).GetField("anvilCollider",Flags).SetValue(clicker,box);
                 other=new GameObject("Overlapping collider");other.transform.position=new Vector3(1001.1f,1000,-10);other.AddComponent<BoxCollider2D>().size=Vector2.one*2;Physics2D.SyncTransforms();
                 Check((bool)Call(clicker,"IsHammerHeadTouchingAnvil",new Vector3(1001.1f,1000,0)),"anvil contact survives overlapping collider");box.enabled=false;

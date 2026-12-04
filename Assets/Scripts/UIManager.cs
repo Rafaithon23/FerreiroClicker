@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 
 public class UIManager : MonoBehaviour
@@ -14,6 +14,8 @@ public class UIManager : MonoBehaviour
     public Button quitButton;
 
     public static UIManager Instance { get; private set; }
+    private Text defenseProgress;
+    private float nextDefenseRefresh;
     private Text staminaLabel;
     private Text staminaHint;
     private Image staminaFill;
@@ -91,6 +93,14 @@ public class UIManager : MonoBehaviour
         Image line = divider.gameObject.AddComponent<Image>();
         line.color = new Color(.68f, .40f, .16f, .75f);
         line.raycastTarget = false;
+
+        var defenseBadge = NewRect("DefenseProgressBadge", hud);
+        Place(defenseBadge, Vector2.zero, new Vector2(0, 1), new Vector2(0, -8), new Vector2(600, 64));
+        var badgeImage = defenseBadge.gameObject.AddComponent<Image>();
+        badgeImage.color = new Color(.10f, .09f, .14f, .94f);
+        badgeImage.raycastTarget = false;
+        defenseProgress = NewText("DefenseProgress", defenseBadge, 20, MinimalVisualTheme.Cream);
+        Place(defenseProgress.rectTransform, Vector2.one * .5f, Vector2.one * .5f, Vector2.zero, new Vector2(580, 60));
 
         if (staminaSlider == null) return;
         RectTransform sliderRect = staminaSlider.transform as RectTransform;
@@ -192,6 +202,18 @@ public class UIManager : MonoBehaviour
     private void Update()
     {
         FitHud();
+        if (defenseProgress != null && Time.unscaledTime >= nextDefenseRefresh)
+        {
+            nextDefenseRefresh = Time.unscaledTime + .2f;
+            var horde = HordeManager.Instance;
+            if (game.CampaignCompleted) defenseProgress.text = "CAMPANHA CONCLUÍDA";
+            else if (horde != null)
+            {
+                double remaining = System.Math.Max(0, horde.NextThreshold - game.TotalGoldEarned);
+                defenseProgress.text = "PRÓXIMA DEFESA: " + FormatNumber(horde.NextThreshold) + " OURO ACUMULADO\n" +
+                    "Faltam " + FormatNumber(System.Math.Ceiling(remaining)) + " • Ganhos: " + FormatNumber(game.TotalGoldEarned);
+            }
+        }
         if (goldDirty && Time.unscaledTime >= nextGoldRefresh)
         {
             goldDirty = false;

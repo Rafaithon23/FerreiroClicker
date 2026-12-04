@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -68,6 +68,16 @@ public class HammerFollowMouse : MonoBehaviour
         rectTransform = GetComponent<RectTransform>();
         image = GetComponent<Image>();
         restRotation = rectTransform.localRotation;
+
+        // Runtime dialogs can be created after this object. Draw the cursor in its
+        // own non-interactive canvas so sibling order cannot hide it behind buttons.
+        var cursorCanvas = GetComponent<Canvas>();
+        if (cursorCanvas == null) cursorCanvas = gameObject.AddComponent<Canvas>();
+        cursorCanvas.overrideSorting = true;
+        cursorCanvas.sortingOrder = 32000;
+        foreach (var graphic in GetComponentsInChildren<Graphic>(true))
+            graphic.raycastTarget = false;
+
 
         if (impactBurst != null)
         {

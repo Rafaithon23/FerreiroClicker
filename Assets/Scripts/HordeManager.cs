@@ -204,15 +204,15 @@ public class HordeManager : MonoBehaviour
 
         if (GameManager.Instance != null)
         {
-            InitThresholdState(GameManager.Instance.Gold);
-            GameManager.Instance.OnGoldChanged += HandleGoldChanged;
+            InitThresholdState();
+            GameManager.Instance.OnTotalGoldEarnedChanged += HandleGoldChanged;
 
             if(ForgeDefense.LocalHordeFlow.Pending)
             {
                 CurrentState=State.Resolving;
                 StartCoroutine(ResumeLocalHorde());
             }
-            else HandleGoldChanged(GameManager.Instance.Gold);
+            else HandleGoldChanged(GameManager.Instance.TotalGoldEarned);
         }
     }
 
@@ -224,11 +224,11 @@ public class HordeManager : MonoBehaviour
         if (overlay != null) Destroy(overlay.gameObject);
         if (GameManager.Instance != null)
         {
-            GameManager.Instance.OnGoldChanged -= HandleGoldChanged;
+            GameManager.Instance.OnTotalGoldEarnedChanged -= HandleGoldChanged;
         }
     }
 
-    private void InitThresholdState(double currentGold)
+    private void InitThresholdState()
     {
         hordeNumber = Mathf.Clamp(ProgressPrefs.GetInt(NextHordeKey, 1), 1, 10000);
         nextThreshold = GetThresholdForHorde(hordeNumber);
@@ -271,10 +271,28 @@ public class HordeManager : MonoBehaviour
         if (CurrentState != State.Idle || (GameManager.Instance != null && GameManager.Instance.CampaignCompleted)) return;
         if (currentGold >= nextThreshold)
         {
-            CurrentState=State.Darkening;
+            CurrentState = State.Darkening;
             ShopManager.Instance?.CloseShop();
-            ForgeDefense.LocalHordeFlow.Begin(hordeNumber,GetEnemyTier(currentGold));
+            StartCoroutine(EnterLocalDefense(currentGold));
         }
+    }
+
+    private void Update()
+    {
+        // ResetProgress also resets the next milestone; keep a live scene in sync.
+        if (CurrentState != State.Idle || GameManager.Instance == null) return;
+        int savedNumber = Mathf.Clamp(ProgressPrefs.GetInt(NextHordeKey, 1), 1, 10000);
+        if (savedNumber != hordeNumber) InitThresholdState();
+        HandleGoldChanged(GameManager.Instance.TotalGoldEarned);
+    }
+
+    private IEnumerator EnterLocalDefense(double earnedGold)
+    {
+        // Finish the gold event and save all its changes before unloading the scene.
+        yield return null;
+        while (SceneTransition.Instance != null && SceneTransition.Instance.IsTransitioning)
+            yield return null;
+        ForgeDefense.LocalHordeFlow.Begin(hordeNumber, GetEnemyTier(earnedGold));
     }
 
     private IEnumerator ResumeLocalHorde()
@@ -304,7 +322,7 @@ public class HordeManager : MonoBehaviour
         nextThreshold=GetThresholdForHorde(hordeNumber);ProgressPrefs.SetInt(NextHordeKey,hordeNumber);
         ForgeDefense.LocalHordeFlow.Clear();
         CurrentState=State.Cooldown;yield return new WaitForSeconds(cooldownAfterHorde);
-        CurrentState=State.Idle;if(GameManager.Instance!=null)HandleGoldChanged(GameManager.Instance.Gold);
+        CurrentState=State.Idle;if(GameManager.Instance!=null)HandleGoldChanged(GameManager.Instance.TotalGoldEarned);
     }
 
     // Controla o aviso, o combate e o resultado da horda.
@@ -382,7 +400,7 @@ public class HordeManager : MonoBehaviour
 
         if (GameManager.Instance != null)
         {
-            HandleGoldChanged(GameManager.Instance.Gold);
+            HandleGoldChanged(GameManager.Instance.TotalGoldEarned);
         }
     }
 

@@ -77,10 +77,10 @@ public class ShopManager : MonoBehaviour
         }
 
         SetHeading("ShopTitle", "LOJA", 465f, 64);
-        SetHeading("HeaderMartelo", "MARTELO", 345f, 30);
-        SetHeading("HeaderOficina", "OFICINA", 130f, 30);
-        SetHeading("HeaderResistencia", "RESISTÊNCIA", -85f, 30);
-        SetHeading("HeaderMarteloLendario", "MARTELO LENDÁRIO", -300f, 30);
+        SetHeading("HeaderMartelo", "MARTELO", 357.5f, 24);
+        SetHeading("HeaderOficina", "OFICINA", 142.5f, 24);
+        SetHeading("HeaderResistencia", "RESISTÊNCIA", -72.5f, 24);
+        SetHeading("HeaderMarteloLendario", "MARTELO LENDÁRIO", -287.5f, 24);
         var goldBadge = EnsureImage(window, "ShopGoldBadge", VisibleSprite(categoryPlaque, plaqueCrop));
         Place(goldBadge.rectTransform, new Vector2(455f, 465f), new Vector2(240f, 62f));
         var goldLabel = goldBadge.transform.Find("Value");
@@ -246,11 +246,11 @@ public class ShopManager : MonoBehaviour
         var heading = window.Find(objectName);
         if (heading == null) return;
         bool isTitle = objectName == "ShopTitle";
-        Vector2 plaqueSize = isTitle ? new Vector2(600f, 112f) : new Vector2(440f, 66f);
+        Vector2 plaqueSize = isTitle ? new Vector2(600f, 112f) : new Vector2(440f, 48f);
         var plaque = EnsureImage(window, objectName + "_Plaque", VisibleSprite(categoryPlaque, plaqueCrop));
         Place(plaque.rectTransform, new Vector2(0f, y), plaqueSize);
         plaque.transform.SetSiblingIndex(heading.GetSiblingIndex());
-        Place(heading as RectTransform, new Vector2(0f, y), new Vector2(isTitle ? plaqueSize.x - 40f : 520f, plaqueSize.y - 12f));
+        Place(heading as RectTransform, new Vector2(0f, y), new Vector2(plaqueSize.x - 32f, plaqueSize.y - 12f));
         var text = heading.GetComponent<Text>();
         if (text == null) return;
         text.text = label;
