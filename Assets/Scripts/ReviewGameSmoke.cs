@@ -1,4 +1,4 @@
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+﻿#if UNITY_EDITOR || DEVELOPMENT_BUILD || QA_CAPTURE
 using System;
 using System.Collections;
 using System.IO;
@@ -8,15 +8,18 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using UnityEngine.Rendering;
 using System.Collections.Generic;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
 public sealed class ReviewGameSmoke:MonoBehaviour
 {
-    string folder;int passed;
+    string folder;int passed;Mouse captureMouse;
     static readonly BindingFlags Flags=BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic;
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     static void Launch()
     {
         var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,"-reviewSmoke");if(i<0)return;
         if(Array.IndexOf(args,"-reviewProfile")<0)throw new Exception("Review smoke requires isolated -reviewProfile");
+        ProgressPrefs.SetInt("bc_intro_complete",1);
         Application.runInBackground=true;Application.targetFrameRate=60;
         var go=new GameObject("Isolated clicker review");DontDestroyOnLoad(go);go.AddComponent<ReviewGameSmoke>().folder=i+1<args.Length?args[i+1]:Application.persistentDataPath;
     }
@@ -38,38 +41,32 @@ public sealed class ReviewGameSmoke:MonoBehaviour
     static IEnumerator Wait(Func<bool> condition,float seconds=12){float end=Time.realtimeSinceStartup+seconds;while(!condition()&&Time.realtimeSinceStartup<end)yield return null;}
     IEnumerator Capture(string name)
     {
-        yield return null;
-        var camera=Camera.main;if(camera==null)throw new Exception("Missing capture camera");
-        var target=new RenderTexture(1280,720,24);target.Create();var image=new Texture2D(1280,720,TextureFormat.RGB24,false);
-        var changed=new List<(Canvas canvas,Camera camera,float distance)>();var oldTarget=camera.targetTexture;var oldActive=RenderTexture.active;
-        try
-        {
-            foreach(var canvas in FindObjectsByType<Canvas>(FindObjectsSortMode.None))
-            {
-                if(canvas.renderMode!=RenderMode.ScreenSpaceOverlay||!canvas.isRootCanvas)continue;
-                changed.Add((canvas,canvas.worldCamera,canvas.planeDistance));canvas.renderMode=RenderMode.ScreenSpaceCamera;canvas.worldCamera=camera;canvas.planeDistance=camera.nearClipPlane+.5f;
-            }
-            camera.targetTexture=target;Canvas.ForceUpdateCanvases();RenderPipeline.SubmitRenderRequest(camera,new RenderPipeline.StandardRequest{destination=target});
-            RenderTexture.active=target;image.ReadPixels(new Rect(0,0,1280,720),0,0);image.Apply();File.WriteAllBytes(Path.Combine(folder,name+".png"),image.EncodeToPNG());
-        }
-        finally
-        {
-            foreach(var item in changed){item.canvas.renderMode=RenderMode.ScreenSpaceOverlay;item.canvas.worldCamera=item.camera;item.canvas.planeDistance=item.distance;}
-            camera.targetTexture=oldTarget;RenderTexture.active=oldActive;Destroy(image);target.Release();Destroy(target);
-        }
+        // Move the cursor into the scene margin so the screenshot never covers shop text.
+        if(captureMouse==null)captureMouse=InputSystem.AddDevice<Mouse>();
+        InputSystem.QueueStateEvent(captureMouse,new MouseState{position=new Vector2(Screen.width+200,Screen.height*.5f)});
+        yield return null;yield return null;
+        // Capture the real player frame, including overlay canvases, without moving UI planes.
+        yield return new WaitForSecondsRealtime(.9f);yield return new WaitForEndOfFrame();
+        var image=ScreenCapture.CaptureScreenshotAsTexture();
+        try { File.WriteAllBytes(Path.Combine(folder,name+".png"),image.EncodeToPNG()); }
+        finally { Destroy(image); }
     }
     IEnumerator Scenario()
     {
         yield return Wait(()=>SceneTransition.Instance==null||!SceneTransition.Instance.IsTransitioning);
         Check(Button("CoopButton")==null,"coop absent from menu");yield return Capture("01-menu");
         Button("StartButton").onClick.Invoke();yield return Wait(()=>GameManager.Instance!=null&&UIManager.Instance!=null);yield return new WaitForSecondsRealtime(.5f);
-        Check(SceneManager.GetActiveScene().name=="SampleScene","clicker scene opens");Check(GameObject.Find("Defesa da Forja • Entrada")==null,"no online overlay in clicker");
+        Check(SceneManager.GetActiveScene().name=="SampleScene","clicker scene opens");Check(GameObject.Find("Defesa da Forja Ã¢â‚¬Â¢ Entrada")==null,"no online overlay in clicker");
         var game=GameManager.Instance;game.ResetProgress();HammerFollowMouse.Instance.PickUp();yield return null;
         double gold=game.Gold;Call(AnvilClicker.Instance,"HandleHit");Check(game.Gold>gold&&game.Stamina<game.MaxStamina,"anvil awards gold and consumes stamina");
         game.AddBonusGold(60);Check(game.TryBuyUpgrade("hammer")&&game.TryBuyUpgrade("assistant"),"clicker upgrades purchasable");
         gold=game.Gold;yield return new WaitForSecondsRealtime(.3f);Check(game.Gold>gold,"worker production increases gold");
         HammerFollowMouse.Instance.PutDown();UIManager.Instance.shopButton.onClick.Invoke();yield return null;
-        Check(ShopManager.Instance.IsShopOpen,"shop opens through hud");yield return Capture("02-shop");ShopManager.Instance.CloseShop();
+        Check(ShopManager.Instance.IsShopOpen,"shop opens through hud");
+        var stand=FindAnyObjectByType<HammerPickup>();
+        Check(stand!=null&&!stand.visual.enabled,"workshop stand cannot overlay shop");
+        yield return Capture("02-shop");ShopManager.Instance.CloseShop();yield return new WaitForEndOfFrame();yield return null;
+        Check(stand.visual.enabled,"workshop stand returns after shop closes");
         var ui=UIManager.Instance;var canvas=ui.GetComponentInParent<Canvas>();
         var fixture=new GameObject("Review hammer target",typeof(RectTransform),typeof(Image),typeof(Button),typeof(HammerClickTarget));fixture.transform.SetParent(canvas.transform,false);fixture.GetComponent<RectTransform>().sizeDelta=new Vector2(100,60);var target=fixture.GetComponent<HammerClickTarget>();
         var blocker=new GameObject("Review modal blocker",typeof(RectTransform),typeof(Image));blocker.transform.SetParent(canvas.transform,false);

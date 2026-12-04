@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
@@ -27,7 +27,7 @@ namespace ForgeDefense
         void UpdateLocal()
         {
             bool focused=Application.isFocused||TestInput!=null;
-            if(!focused||LocalPaused)return;
+            if(!focused)return;
             if(focused)
             {
                 foreach(var pad in Gamepad.all)
@@ -36,10 +36,11 @@ namespace ForgeDefense
                     // Keyboard is P1 by default. Two controllers can also claim P1 and P2.
                     if(State.players.Count<2)JoinLocal(pad);
                     else if(secondPad!=null&&!secondPad.added&&pad!=firstPad)secondPad=pad;
-                    else if(firstPad==null&&pad!=secondPad)firstPad=pad;
+                    else if((firstPad==null||!firstPad.added)&&pad!=secondPad)firstPad=pad;
                 }
                 if(Keyboard.current!=null&&Keyboard.current.f2Key.wasPressedThisFrame)JoinLocal(null,true);
             }
+            if(LocalPaused)return;
             localClock=Mathf.Min(localClock+Time.unscaledDeltaTime,.2f);
             while(localClock>=Step)
             {
@@ -52,7 +53,7 @@ namespace ForgeDefense
         }
         void ReadLocal(ulong id,Gamepad pad,bool keyboardTwo,bool focused)
         {
-            if(id==0&&pad==null)
+            if(id==0&&(pad==null||!pad.added))
                 foreach(var available in Gamepad.all)if(available!=secondPad){pad=available;break;}
             Vector2 move=Vector2.zero,aim=Vector2.zero;bool attack=false,dash=false,revive=false;
             var kb=Keyboard.current;

@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class AnvilClicker : MonoBehaviour
@@ -33,6 +33,8 @@ public class AnvilClicker : MonoBehaviour
 
     private void OnMouseDown()
     {
+        if(GameManager.Instance!=null&&GameManager.Instance.CampaignCompleted)return;
+        if(SceneTransition.Instance!=null&&SceneTransition.Instance.IsTransitioning)return;
         if (HammerFollowMouse.Instance != null && HammerFollowMouse.Instance.IsHolding) return;
         if (ShopManager.Instance != null && ShopManager.Instance.IsShopOpen) return;
 

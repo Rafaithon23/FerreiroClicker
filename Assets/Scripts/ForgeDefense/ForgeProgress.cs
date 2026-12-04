@@ -1,4 +1,4 @@
-using System.Globalization;
+﻿using System.Globalization;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -10,7 +10,7 @@ namespace ForgeDefense
         const string Receipt = "forge_last_reward", Pending = "forge_pending_gold";
         public static void RecordReward(ForgeState state)
         {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEVELOPMENT_BUILD || QA_CAPTURE
             if (System.Array.IndexOf(System.Environment.GetCommandLineArgs(), "-forgeSmoke") >= 0) return;
 #endif
             if ((state.phase != MatchPhase.Victory && state.phase != MatchPhase.Defeat) || state.reward <= 0 || string.IsNullOrEmpty(state.matchId) || ProgressPrefs.GetString(Receipt, "") == state.matchId) return;

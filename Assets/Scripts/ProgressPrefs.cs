@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using UnityEngine;
 
 // Production keys are unchanged. Development tests use a separate namespace.
@@ -7,7 +7,7 @@ public static class ProgressPrefs
     static string prefix="";
     static ProgressPrefs()
     {
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEVELOPMENT_BUILD || QA_CAPTURE
         var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,"-reviewProfile");
         if(i>=0&&i+1<args.Length)prefix="review_"+args[i+1]+"_";
 #endif
@@ -19,7 +19,7 @@ public static class ProgressPrefs
     public static void SetInt(string key,int value)=>PlayerPrefs.SetInt(prefix+key,value);
     public static void DeleteKey(string key)=>PlayerPrefs.DeleteKey(prefix+key);
     public static void Save()=>PlayerPrefs.Save();
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEVELOPMENT_BUILD || QA_CAPTURE
     public static IDisposable TestProfile(string name)
     {var scope=new Scope(prefix);prefix="review_"+name+"_";return scope;}
     sealed class Scope:IDisposable

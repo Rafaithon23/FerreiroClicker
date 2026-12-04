@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -39,18 +39,20 @@ namespace ForgeDefense
             Label(help,"WASD — mover\nMouse — mirar\nClique / Espaço — martelar\nShift esquerdo / botão direito — dash\nE — reanimar parceiro",-220,-17,380,150,17,2,TextAnchor.MiddleCenter,textFont);
             Label(help,"P2  •  APRENDIZ",220,77,380,32,17,3,TextAnchor.MiddleCenter,pixelFont);
             Label(help,"START no controle / F2 — entrar\nAnalógicos — mover / mirar\nA ou RT — martelar • B — dash\nX — reanimar parceiro\nTeclado: setas, Enter, Shift dir., Ctrl dir.",220,-17,390,150,17,2,TextAnchor.MiddleCenter,textFont);
-            Button(help,"CONTINUAR",0,-163,320,42,ToggleHelp,true);
+            Button(help,"CONTINUAR",-175,-163,300,42,ToggleHelp,true);
+            Button(help,"REVER TUTORIAL",175,-163,300,42,()=>{help.gameObject.SetActive(false);BeginOnboarding();});
             help.gameObject.SetActive(false);
         }
         void PolishInput()
         {
-            if(session.IsLocal&&Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame)ToggleHelp();
+            if(session.IsLocal&&((Keyboard.current!=null&&Keyboard.current.escapeKey.wasPressedThisFrame)||(Gamepad.current!=null&&Gamepad.current.selectButton.wasPressedThisFrame)))ToggleHelp();
         }
         void ToggleHelp()
         {
             if(help==null||!session.IsLocal)return;
+            if(OnboardingOpen){CloseOnboarding();return;}
             bool open=!help.gameObject.activeSelf;help.gameObject.SetActive(open);session.LocalPaused=open;
-            if(open)help.SetAsLastSibling();
+            if(open){help.SetAsLastSibling();var options=help.GetComponentsInChildren<UnityEngine.UI.Button>();if(options.Length>0&&UnityEngine.EventSystems.EventSystem.current!=null)UnityEngine.EventSystems.EventSystem.current.SetSelectedGameObject(options[0].gameObject);}
         }
         void AnimateForge(Actor forge)
         {

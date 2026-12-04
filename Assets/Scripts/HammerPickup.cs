@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 public class HammerPickup : MonoBehaviour
 {
@@ -37,6 +37,13 @@ public class HammerPickup : MonoBehaviour
         SetVisualState(!startsHolding);
     }
 
+    // The stand belongs to the workshop, never to the modal shop surface.
+    private void LateUpdate()
+    {
+        if (visual != null)
+            visual.enabled = (ShopManager.Instance == null || !ShopManager.Instance.IsShopOpen)&&(GameManager.Instance==null||!GameManager.Instance.CampaignCompleted);
+    }
+
     private void OnDestroy()
     {
         if (GameManager.Instance != null)
@@ -54,6 +61,8 @@ public class HammerPickup : MonoBehaviour
     private void OnMouseDown()
     {
         if (HammerFollowMouse.Instance == null) return;
+        if(GameManager.Instance!=null&&GameManager.Instance.CampaignCompleted)return;
+        if(SceneTransition.Instance!=null&&SceneTransition.Instance.IsTransitioning)return;
 
         if (ShopManager.Instance != null && ShopManager.Instance.IsShopOpen)
         {
@@ -91,7 +100,7 @@ public class HammerPickup : MonoBehaviour
             {
                 visual.sprite = target;
             }
-            visual.enabled = true;
+            visual.enabled = (ShopManager.Instance == null || !ShopManager.Instance.IsShopOpen)&&(GameManager.Instance==null||!GameManager.Instance.CampaignCompleted);
         }
 
         Collider2D col = GetComponent<Collider2D>();

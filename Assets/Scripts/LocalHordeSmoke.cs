@@ -1,4 +1,4 @@
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+﻿#if UNITY_EDITOR || DEVELOPMENT_BUILD || QA_CAPTURE
 using System;
 using System.Collections;
 using System.IO;
@@ -18,6 +18,7 @@ public sealed class LocalHordeSmoke:MonoBehaviour
     {
         var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,"-localHordeSmoke");if(i<0)return;
         if(Array.IndexOf(args,"-reviewProfile")<0)throw new Exception("An isolated review profile is required");
+        ProgressPrefs.SetInt("fc_defense_tutorial_v1",1);
         Application.runInBackground=true;
         InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;
         var go=new GameObject("Local horde smoke");DontDestroyOnLoad(go);go.AddComponent<LocalHordeSmoke>().resultFile=args[i+1];
@@ -60,10 +61,18 @@ public sealed class LocalHordeSmoke:MonoBehaviour
         var replacement=InputSystem.AddDevice<Gamepad>();InputSystem.QueueStateEvent(replacement,new GamepadState().WithButton(GamepadButton.Start));yield return null;yield return null;
         Check(session.State.players.Count==2,"controller reconnection preserves two-player limit");
         InputSystem.QueueStateEvent(replacement,new GamepadState());
+        var firstController=InputSystem.AddDevice<Gamepad>();InputSystem.QueueStateEvent(firstController,new GamepadState().WithButton(GamepadButton.Start));yield return null;yield return null;
+        var firstField=typeof(ForgeDefenseSession).GetField("firstPad",BindingFlags.Instance|BindingFlags.NonPublic);Check((Gamepad)firstField.GetValue(session)==firstController,"additional controller claims player one");
+        InputSystem.RemoveDevice(firstController);var restoredFirst=InputSystem.AddDevice<Gamepad>();InputSystem.QueueStateEvent(restoredFirst,new GamepadState().WithButton(GamepadButton.Start));yield return null;yield return null;
+        Check((Gamepad)firstField.GetValue(session)==restoredFirst&&session.State.players.Count==2,"player one controller reconnects without duplicating players");InputSystem.RemoveDevice(restoredFirst);
+
         var sim=(ForgeSimulation)typeof(ForgeDefenseSession).GetField("simulation",BindingFlags.Instance|BindingFlags.NonPublic).GetValue(session);
         for(int i=0;i<15000&&sim.State.phase<MatchPhase.Victory;i++)
         {foreach(var enemy in sim.State.enemies)enemy.health=0;sim.Tick(.05f);}
-        Check(session.State.phase==MatchPhase.Victory,"local encounter reaches victory");InputSystem.RemoveDevice(replacement);session.Return();
+        Check(session.State.phase==MatchPhase.Victory,"local encounter reaches victory");yield return null;yield return null;
+        var resultView=FindAnyObjectByType<ForgeDefenseView>();var resultPanel=(RectTransform)typeof(ForgeDefenseView).GetField("result",BindingFlags.Instance|BindingFlags.NonPublic).GetValue(resultView);var selected=UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject;
+        Check(selected!=null&&selected.transform.IsChildOf(resultPanel),"result focuses return action for controller");
+        var detail=(Text)typeof(ForgeDefenseView).GetField("resultDetail",BindingFlags.Instance|BindingFlags.NonPublic).GetValue(resultView);Check(!detail.text.Contains("OURO")&&detail.text.Contains("melhoria"),"local result promises the actual permanent reward");InputSystem.RemoveDevice(replacement);session.Return();
         yield return Wait(()=>Button("HordeChoiceButtonA")!=null);Check(Button("HordeChoiceButtonA")!=null,"victory returns to clicker reward choice");
         Button("HordeChoiceButtonA").onClick.Invoke();yield return Wait(()=>ProgressPrefs.GetInt("bc_next_horde")==2);
         Check(GameManager.Instance.GoldPerClickBonusPercent>0&&ProgressPrefs.GetInt("bc_next_horde")==2,"permanent bonus credited and milestone advanced once");
@@ -71,10 +80,25 @@ public sealed class LocalHordeSmoke:MonoBehaviour
         yield return new WaitForSecondsRealtime(3.2f);game=GameManager.Instance;
         game.AddBonusGold(HordeManager.Instance.NextThreshold+1-game.Gold);
         yield return Wait(()=>Session()!=null);session=Session();Check(session.State.players.Count==1,"next encounter resets to solo");
+        session.TestInput=()=> (Vector2.zero,false);
+        var keyboard=InputSystem.AddDevice<Keyboard>();InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.F2));yield return null;yield return null;
+        Check(session.State.players.Count==2,"F2 joins second keyboard player");InputSystem.QueueStateEvent(keyboard,new KeyboardState());
+        yield return new WaitForSecondsRealtime(3.3f);var second=session.State.players[1];var secondBefore=second.position;
+        InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.RightArrow,Key.RightShift));yield return new WaitForSecondsRealtime(.2f);
+        Check(second.position.x>secondBefore.x&&second.dashCooldown>0,"second keyboard movement and dash work");
+        InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.Enter));yield return new WaitForSecondsRealtime(.5f);Check(second.attackId>0,"second keyboard attacks independently");
+        session.State.enemies.Clear();session.State.players[0].health=0;second.position=session.State.players[0].position+Vector2.right*.5f;
+        InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.RightCtrl));yield return new WaitForSecondsRealtime(1.8f);Check(session.State.players[0].health>0,"keyboard partner reanimates fallen player");
+        InputSystem.QueueStateEvent(keyboard,new KeyboardState());
+        var view=FindAnyObjectByType<ForgeDefenseView>();typeof(ForgeDefenseView).GetMethod("ToggleHelp",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(view,null);
+        var frozen=second.position;InputSystem.QueueStateEvent(keyboard,new KeyboardState(Key.RightArrow));yield return new WaitForSecondsRealtime(.3f);Check(session.LocalPaused&&second.position==frozen,"help blocks live keyboard movement");
+        typeof(ForgeDefenseView).GetMethod("ToggleHelp",BindingFlags.Instance|BindingFlags.NonPublic).Invoke(view,null);InputSystem.QueueStateEvent(keyboard,new KeyboardState());
+        session.State.players[0].health=0;second.health=0;yield return new WaitForSecondsRealtime(.2f);Check(session.State.phase==MatchPhase.Defeat,"both fallen players resolve defeat");InputSystem.RemoveDevice(keyboard);
         session.Return();yield return Wait(()=>GameManager.Instance!=null&&SceneManager.GetActiveScene().name=="SampleScene");
         yield return Wait(()=>ProgressPrefs.GetInt("bc_next_horde")==3);
         Check(GameManager.Instance.Gold<251&&ProgressPrefs.GetInt("bc_next_horde")==3,"leaving defense applies defeat penalty and advances milestone");
         Check(!LocalHordeFlow.Pending,"defeat outcome consumed once");
+        yield return new WaitForSecondsRealtime(3.2f);game=GameManager.Instance;game.AddBonusGold(HordeManager.Instance.NextThreshold+1-game.Gold);yield return Wait(()=>Session()!=null);session=Session();session.Return();yield return Wait(()=>GameManager.Instance!=null);yield return Wait(()=>ProgressPrefs.GetInt("bc_next_horde")==4);Check(ProgressPrefs.GetInt("bc_next_horde")==4&&!LocalHordeFlow.Pending,"abandoning a new encounter resolves once");
     }
 }
 #endif

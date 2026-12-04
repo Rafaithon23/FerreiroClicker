@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
@@ -96,6 +96,7 @@ namespace ForgeDefense
             CreateCurtains();
             session.ScreenToWorld = ScreenToWorld;
             CreatePolish();
+            CreateOnboarding();
             UpdatePalette(0);
         }
         Sprite MakeSprite(Texture2D texture, Rect rect, Vector2 pivot, float ppu)
@@ -253,7 +254,9 @@ namespace ForgeDefense
             PaletteTransition(wave);
             bool battle=state.phase==MatchPhase.Fighting || state.phase==MatchPhase.Intermission;
             lobby.gameObject.SetActive(state.phase==MatchPhase.Waiting);
-            result.gameObject.SetActive(state.phase>=MatchPhase.Victory);
+            bool showResult=state.phase>=MatchPhase.Victory;bool focusResult=showResult&&!result.gameObject.activeSelf;
+            result.gameObject.SetActive(showResult);
+            if(focusResult&&EventSystem.current!=null){var buttons=result.GetComponentsInChildren<UnityEngine.UI.Button>();if(buttons.Length>0)EventSystem.current.SetSelectedGameObject(buttons[0].gameObject);}
             hud.gameObject.SetActive(battle || state.phase>=MatchPhase.Victory);
             UpdateInterface();
             var alive=new HashSet<string>{"forge"};
@@ -372,7 +375,7 @@ namespace ForgeDefense
             for(int i=ghosts.Count-1;i>=0;i--)if(Time.unscaledTime>=ghosts[i].until){if(ghosts[i].sprite!=null)Destroy(ghosts[i].sprite.gameObject);ghosts.RemoveAt(i);}
             foreach(var label in labels) if(label.text!=null&&label.target!=null)
             {
-                label.text.gameObject.SetActive(battle);
+                label.text.gameObject.SetActive(battle&&!OnboardingOpen&&(help==null||!help.gameObject.activeSelf));
                 var view=worldCamera.WorldToViewportPoint(label.target.position+Vector3.up*label.y);
                 var rect=worldImage.rectTransform.rect;
                 label.text.rectTransform.position=worldImage.rectTransform.TransformPoint(new Vector3(rect.x+view.x*rect.width,rect.y+view.y*rect.height,0));
@@ -431,7 +434,7 @@ namespace ForgeDefense
             Box(outer,"Aresta",0,h/2-3,w-6,2,primary?2:2);
             var text=Label(outer,value,0,0,w-18,h-6,15,primary?0:3,TextAnchor.MiddleCenter,pixelFont);
             var button=image.gameObject.AddComponent<Button>();button.targetGraphic=image;button.onClick.AddListener(()=>{PlayTone(220,.035f);action();});
-            button.navigation=new Navigation{mode=Navigation.Mode.None};return button;
+            button.navigation=new Navigation{mode=Navigation.Mode.Automatic};return button;
         }
         void Portrait(Transform parent,Sprite sprite,float x,float y,float w,float h)
         {
@@ -492,7 +495,7 @@ namespace ForgeDefense
                 playerDetails[i]=Label(card,"",22,-3,198,22,12,2);
                 var hp=Box(card,"Vida",20,-22,194,9,1);playerFills[i]=Box(hp.transform,"Vida restante",0,0,190,5,3);playerFills[i].type=Image.Type.Filled;playerFills[i].fillMethod=Image.FillMethod.Horizontal;
             }
-            Label(hud,"WASD  MOVER  •  CLIQUE / ESPAÇO  MARTELAR  •  SHIFT  DASH\nP2: START NO CONTROLE / F2  •  ESC: CONTROLES",0,-316,560,44,12,3,TextAnchor.MiddleCenter,pixelFont);
+            Label(hud,"P1: WASD | ESPACO | SHIFT\nP2: START/F2 | ESC/SELECT: AJUDA",0,-316,560,44,12,3,TextAnchor.MiddleCenter,pixelFont);
             comboText=Label(hud,"",0,-258,600,28,13,3,TextAnchor.MiddleCenter,pixelFont);
             Button(hud,"SAIR",535,222,96,32,()=>session.Return());
             banner=Frame(canvas.transform,"Próxima onda",0,156,600,98);
@@ -504,7 +507,7 @@ namespace ForgeDefense
             resultDetail=Label(result,"",0,3,570,90,20,2,TextAnchor.MiddleCenter);
             Button(result,"VOLTAR AO CLICKER",0,-93,480,48,()=>session.Return(),true);
             rematchButton=Button(result,"JOGAR NOVAMENTE",0,-151,320,36,()=>session.Rematch());
-            Label(canvas.transform,"DEFESA DA FORJA  /  v6",0,-353,600,18,9,2,TextAnchor.MiddleCenter,pixelFont);
+            Label(canvas.transform,"DEFESA DA FORJA  /  COOP LOCAL",0,-353,600,18,9,2,TextAnchor.MiddleCenter,pixelFont);
             lobby.SetAsLastSibling();debug.SetAsLastSibling();result.SetAsLastSibling();
             CreateAudio();
         }
@@ -548,12 +551,12 @@ namespace ForgeDefense
             bool intermission=state.phase==MatchPhase.Intermission;
             banner.gameObject.SetActive(intermission || session.NetworkStale);
             if(intermission)
-            {int next=Mathf.Clamp(state.wave,0,4);bannerTitle.text=waveNames[next];bannerSubtitle.text="ONDA "+(next+1)+"  EM  "+Mathf.CeilToInt(state.countdown)+"   •   +30 HP PARA A DUPLA";}
+            {int next=Mathf.Clamp(state.wave,0,4);bannerTitle.text=waveNames[next];bannerSubtitle.text="ONDA "+(next+1)+"  EM  "+Mathf.CeilToInt(state.countdown)+"   •   +30 HP POR JOGADOR";}
             else if(session.NetworkStale) {bannerTitle.text="SINAL INSTÁVEL";bannerSubtitle.text="Aguardando o host. Seus comandos serão retomados.";}
             resultTitle.text=state.phase==MatchPhase.Victory?"A FORJA RESISTIU":state.phase==MatchPhase.Defeat?"A CHAMA SE APAGOU":"CONEXÃO ENCERRADA";
             resultDetail.text=state.phase==MatchPhase.Aborted?session.Status:state.completedWaves+" / 5 ondas defendidas\n\n+ "+state.reward+" OURO PARA SEU CLICKER";
+            if(session.IsLocal)resultDetail.text=state.completedWaves+" / 5 ondas defendidas\n\n"+(state.phase==MatchPhase.Victory?"Volte ao clicker e escolha sua melhoria permanente.":"A derrota ser\u00e1 aplicada ao retornar ao clicker.");
             rematchButton.transform.parent.gameObject.SetActive(!session.IsLocal&&connected&&session.Net!=null&&session.Net.IsServer&&state.players.Count==2);
-            if(session.IsLocal)resultDetail.text=state.phase==MatchPhase.Victory?"Forja protegida!\nVolte ao clicker para escolher seu bônus.":"A defesa terminou.\nVolte ao clicker para continuar a progressão.";
             if(state.wave!=lastWave) {lastWave=state.wave;if(lastWave>0)PlayTone(330+state.wave*60,.14f);}
             if(comboText!=null&&Time.unscaledTime>comboUntil)comboText.text="";
         }

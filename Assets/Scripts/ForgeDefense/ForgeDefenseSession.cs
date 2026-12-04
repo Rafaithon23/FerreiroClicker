@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Threading.Tasks;
@@ -67,7 +67,7 @@ namespace ForgeDefense
             Application.targetFrameRate = 60;
             BeginLocal();
             gameObject.AddComponent<ForgeDefenseView>().session = this;
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+#if UNITY_EDITOR || DEVELOPMENT_BUILD || QA_CAPTURE
             testLag = ReadArg("-forgeLag") / 1000f; testLoss = ReadArg("-forgeLoss");
 #endif
         }

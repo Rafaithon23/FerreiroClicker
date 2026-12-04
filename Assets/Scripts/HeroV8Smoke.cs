@@ -1,4 +1,4 @@
-#if UNITY_EDITOR || DEVELOPMENT_BUILD
+﻿#if UNITY_EDITOR || DEVELOPMENT_BUILD || QA_CAPTURE
 using System;
 using System.Collections;
 using System.IO;
@@ -16,6 +16,7 @@ public sealed class HeroV8Smoke:MonoBehaviour
     {
         var args=Environment.GetCommandLineArgs();int i=Array.IndexOf(args,"-heroV8Smoke");if(i<0)return;
         if(Array.IndexOf(args,"-reviewProfile")<0)throw new Exception("Visual smoke requires an isolated profile");
+        ProgressPrefs.SetInt("fc_defense_tutorial_v1",1);
         Application.runInBackground=true;var go=new GameObject("Visual smoke");DontDestroyOnLoad(go);go.AddComponent<HeroV8Smoke>().folder=args[i+1];
     }
     IEnumerator Start()
