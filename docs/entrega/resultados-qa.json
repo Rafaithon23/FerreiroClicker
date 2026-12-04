@@ -13,13 +13,14 @@
     "menu_checks_1600": 36,
     "mouse_checks_1024": 11,
     "campaign_checks": 12,
-    "hero_visual_checks": 24
+    "hero_visual_checks": 24,
+    "reported_bugs_checks_per_resolution": 55
   },
   "distribution": {
     "files": 225,
-    "bytes": 104781797,
-    "sha256": "9380c6926d4cb558651525aa8ee081348e1ddeda26ae8a8711f2aed410c39c08",
-    "assembly_sha256": "5baec4b387707c384c4cb29ed65cb2bd13a6033905b032d69f7130e548b225bc",
+    "bytes": 104782430,
+    "sha256": "c2f0dd3e403bb66a5abc06e60e882257e691b0eaddf92b9568457e565aa0ed3d",
+    "assembly_sha256": "b285105e71ad28646d78a4d05d79ca06fc320fe634ff7366bf397cd8c8ae628c",
     "public_without_qa_hooks": true,
     "crc_verified": true
   },
@@ -29,5 +30,10 @@
     "Victory scenarios use accelerated simulation",
     "Itch publication not yet publicly verified",
     "Video must be recorded by the students"
-  ]
+  ],
+  "reported_bug_resolutions": [
+    "1280x720",
+    "1024x768"
+  ],
+  "gold_trigger": "Cumulative earned gold; spending does not reset progress; existing saves rechecked"
 }

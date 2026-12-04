@@ -28,7 +28,7 @@ O menu **Opções** oferece volume geral, tela cheia e ajuda de controles.
 
 ## Como jogar
 
-No clicker, pegue o martelo no suporte e clique na bigorna. Golpes rendem ouro e consomem resistência, que se recupera. Devolva o martelo para abrir a loja e adquirir melhorias. Marcos de ouro iniciam a Defesa da Forja automaticamente. Vença as cinco ondas, proteja a forja e escolha uma recompensa ao retornar. O tutorial inicial tem cinco etapas; use F1 para repeti-lo. A primeira defesa apresenta um tutorial pausado de três páginas, inclusive solo. A ajuda permite revê-lo. Ao obter o Martelo Lendário e vencer os Cavaleiros Negros, a campanha oferece retorno ao menu ou novo jogo.
+No clicker, pegue o martelo no suporte e clique na bigorna. Golpes rendem ouro e consomem resistência, que se recupera. Devolva o martelo para abrir a loja e adquirir melhorias. Marcos de **ouro acumulado** iniciam a Defesa da Forja automaticamente: **100, 250, 500, 1.000, 5.000, 10.000, 20.000 e 40.000**. O indicador abaixo do ouro mostra o próximo marco e quanto falta; gastar na loja não reduz esse progresso. Saves já acima do próximo marco são verificados ao entrar no clicker. Vença as cinco ondas, proteja a forja e escolha uma recompensa ao retornar. O tutorial inicial tem cinco etapas; use F1 para repeti-lo. A primeira defesa apresenta um tutorial pausado de três páginas, inclusive solo. A ajuda permite revê-lo. Ao obter o Martelo Lendário e vencer os Cavaleiros Negros, a campanha oferece retorno ao menu ou novo jogo.
 
 | Ação | Jogador 1 | Jogador 2 no teclado |
 |---|---|---|
