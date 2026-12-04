@@ -60,6 +60,7 @@ public sealed class HeroV8Smoke:MonoBehaviour
         yield return Wait(()=>FindAnyObjectByType<ForgeDefenseSession>()!=null);yield return null;
         var session=FindAnyObjectByType<ForgeDefenseSession>();var view=FindAnyObjectByType<ForgeDefenseView>();
         session.TestInput=()=>(Vector2.zero,false);session.LocalPaused=true;session.JoinLocal(null,true);
+        var worldLabels=(RectTransform)typeof(ForgeDefenseView).GetField("worldLabels",Flags).GetValue(view);var hud=(RectTransform)typeof(ForgeDefenseView).GetField("hud",Flags).GetValue(view);Check(worldLabels.GetSiblingIndex()<hud.GetSiblingIndex(),"world labels remain behind every HUD panel");
         var state=session.State;state.phase=MatchPhase.Fighting;state.wave=1;
         var p=state.players[0];p.position=new Vector2(-2,-1.6f);state.players[1].position=new Vector2(2,-1.6f);state.players[1].facing=Vector2.up;
         state.enemies.Add(new Invader{id=991,kind=0,health=6,maxHealth=6,position=new Vector2(-5,-1.5f)});

@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.UI;
 
 public class ShopManager : MonoBehaviour
@@ -323,6 +323,7 @@ public class ShopManager : MonoBehaviour
         if (shopPanel != null)
         {
             shopPanel.SetActive(false);
+            if(shopPanel.GetComponent<ModalNavigationScope>()==null)shopPanel.AddComponent<ModalNavigationScope>();
         }
 
         RefreshCards();

@@ -42,6 +42,7 @@ namespace ForgeDefense
             Button(help,"CONTINUAR",-175,-163,300,42,ToggleHelp,true);
             Button(help,"REVER TUTORIAL",175,-163,300,42,()=>{help.gameObject.SetActive(false);BeginOnboarding();});
             help.gameObject.SetActive(false);
+            help.gameObject.AddComponent<ModalNavigationScope>();
         }
         void PolishInput()
         {

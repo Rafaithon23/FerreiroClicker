@@ -74,7 +74,9 @@ public sealed class LocalHordeSmoke:MonoBehaviour
         Check(selected!=null&&selected.transform.IsChildOf(resultPanel),"result focuses return action for controller");
         var detail=(Text)typeof(ForgeDefenseView).GetField("resultDetail",BindingFlags.Instance|BindingFlags.NonPublic).GetValue(resultView);Check(!detail.text.Contains("OURO")&&detail.text.Contains("melhoria"),"local result promises the actual permanent reward");InputSystem.RemoveDevice(replacement);session.Return();
         yield return Wait(()=>Button("HordeChoiceButtonA")!=null);Check(Button("HordeChoiceButtonA")!=null,"victory returns to clicker reward choice");
-        Button("HordeChoiceButtonA").onClick.Invoke();yield return Wait(()=>ProgressPrefs.GetInt("bc_next_horde")==2);
+        Check(UnityEngine.EventSystems.EventSystem.current.currentSelectedGameObject==Button("HordeChoiceButtonA").gameObject,"returning to clicker focuses reward for controller");
+        var rewardPad=InputSystem.AddDevice<Gamepad>();InputSystem.QueueStateEvent(rewardPad,new GamepadState().WithButton(GamepadButton.South));yield return new WaitForSecondsRealtime(.2f);InputSystem.QueueStateEvent(rewardPad,new GamepadState());
+        yield return Wait(()=>ProgressPrefs.GetInt("bc_next_horde")==2);Check(ProgressPrefs.GetInt("bc_next_horde")==2,"controller confirms reward after scene transition");InputSystem.RemoveDevice(rewardPad);
         Check(GameManager.Instance.GoldPerClickBonusPercent>0&&ProgressPrefs.GetInt("bc_next_horde")==2,"permanent bonus credited and milestone advanced once");
         Check(!LocalHordeFlow.Pending&&ProgressPrefs.GetInt("forge_pending_gold")==0,"no stale encounter or duplicate online gold reward");
         yield return new WaitForSecondsRealtime(3.2f);game=GameManager.Instance;

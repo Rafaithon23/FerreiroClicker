@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -393,7 +393,14 @@ public class HordeManager : MonoBehaviour
         if (choiceTitle != null) choiceTitle.text = "VITÓRIA! ESCOLHA SUA RECOMPENSA";
         if (buffTextA != null) buffTextA.text = ClickRewardPreview();
         if (buffTextB != null) buffTextB.text = WorkerRewardPreview();
-        if (choicePanel != null) choicePanel.SetActive(true);
+        if (choicePanel != null)
+        {
+            choicePanel.SetActive(true);
+            // Returning from the arena replaces the EventSystem: restore controller focus explicitly.
+            var firstChoice=choicePanel.GetComponentInChildren<Button>();
+            if(firstChoice!=null&&UnityEngine.EventSystems.EventSystem.current!=null)
+                UnityEngine.EventSystems.EventSystem.current.SetSelectedGameObject(firstChoice.gameObject);
+        }
 
         yield return new WaitUntil(() => choiceMade);
 
@@ -604,6 +611,7 @@ public class HordeManager : MonoBehaviour
         });
 
         choicePanel.SetActive(false);
+        choicePanel.AddComponent<ModalNavigationScope>();
     }
 
     private Button CreateChoiceButton(Transform parent, string name, Vector2 anchoredPos, string label, out Text labelText)

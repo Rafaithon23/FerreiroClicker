@@ -89,6 +89,8 @@ namespace ForgeDefense
             backgroundPalette=new Material(palette);backgroundPalette.SetFloat("_Backdrop",1);
             inkMaterial=new Material(palette);forgeProperties=new MaterialPropertyBlock();
             CreateCameras();
+            // World labels stay below every HUD, banner and modal regardless of spawn order.
+            worldLabels=Rect(canvas.transform,"World labels",0,0,1200,720);
             var background = Renderer("Oficina de Cinzas", backgroundSprite, Vector2.zero, 1, -1000); background.transform.SetParent(transform);
             background.sharedMaterial=backgroundPalette;
             var forge = CreateActor("forge", forgeSprite, Vector2.zero, 2.6f, false); forge.hp = 250;
@@ -117,6 +119,7 @@ namespace ForgeDefense
             for(int y=0;y<16;y++) for(int x=0;x<32;x++) texture.SetPixel(x,y,Mathf.Pow((x-15.5f)/16f,2)+Mathf.Pow((y-7.5f)/8f,2)<1 ? Color.black : Color.clear);
             texture.Apply(); return MakeSprite(texture,new Rect(0,0,32,16),Vector2.one*.5f,32);
         }
+        RectTransform worldLabels;
         void CreateCameras()
         {
             var go = new GameObject("Forge Camera"); go.transform.SetParent(transform); go.tag="MainCamera";
@@ -169,7 +172,7 @@ namespace ForgeDefense
                 var edge=new GameObject("Contorno do aviso");edge.transform.SetParent(root.transform,false);
                 a.warningEdge=edge.AddComponent<LineRenderer>();a.warningEdge.sharedMaterial=inkMaterial;a.warningEdge.useWorldSpace=true;
                 a.warningEdge.positionCount=33;a.warningEdge.sortingOrder=-401;a.warningEdge.enabled=false;
-                a.hpText=Label(canvas.transform,"",0,0,100,20,10,3,TextAnchor.MiddleCenter,pixelFont);
+                a.hpText=Label(worldLabels,"",0,0,100,20,10,3,TextAnchor.MiddleCenter,pixelFont);
                 labels.Add((a.hpText,root.transform,height+.1f));
             }
             actors.Add(key,a); return a;
@@ -256,6 +259,7 @@ namespace ForgeDefense
             lobby.gameObject.SetActive(state.phase==MatchPhase.Waiting);
             bool showResult=state.phase>=MatchPhase.Victory;bool focusResult=showResult&&!result.gameObject.activeSelf;
             result.gameObject.SetActive(showResult);
+            if(focusResult&&result.GetComponent<ModalNavigationScope>()==null)result.gameObject.AddComponent<ModalNavigationScope>();
             if(focusResult&&EventSystem.current!=null){var buttons=result.GetComponentsInChildren<UnityEngine.UI.Button>();if(buttons.Length>0)EventSystem.current.SetSelectedGameObject(buttons[0].gameObject);}
             hud.gameObject.SetActive(battle || state.phase>=MatchPhase.Victory);
             UpdateInterface();
@@ -395,13 +399,13 @@ namespace ForgeDefense
         }
         void AddWorldLabel(Transform target,string value,float y)
         {
-            var text=Label(canvas.transform,value,0,0,180,28,14,3,TextAnchor.MiddleCenter,pixelFont);
+            var text=Label(worldLabels,value,0,0,180,28,14,3,TextAnchor.MiddleCenter,pixelFont);
             var outline=text.gameObject.AddComponent<Outline>();outline.effectDistance=new Vector2(2,-2);outline.effectColor=colors[0];textOutlines.Add(outline);
             labels.Add((text,target,y));
         }
         void DamageLabel(Vector3 position,int damage)
         {
-            var text=Label(canvas.transform,"−"+damage,0,0,90,28,18,3,TextAnchor.MiddleCenter,pixelFont);
+            var text=Label(worldLabels,"−"+damage,0,0,90,28,18,3,TextAnchor.MiddleCenter,pixelFont);
             var outline=text.gameObject.AddComponent<Outline>();outline.effectDistance=new Vector2(2,-2);outline.effectColor=colors[0];textOutlines.Add(outline);
             var view=worldCamera.WorldToViewportPoint(position); var rect=worldImage.rectTransform.rect;
             text.rectTransform.position=worldImage.rectTransform.TransformPoint(new Vector3(rect.x+view.x*rect.width,rect.y+view.y*rect.height));

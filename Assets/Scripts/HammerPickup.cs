@@ -63,6 +63,7 @@ public class HammerPickup : MonoBehaviour
         if (HammerFollowMouse.Instance == null) return;
         if(GameManager.Instance!=null&&GameManager.Instance.CampaignCompleted)return;
         if(SceneTransition.Instance!=null&&SceneTransition.Instance.IsTransitioning)return;
+        if(HordeManager.Instance!=null&&HordeManager.Instance.IsHordeInProgress)return;
 
         if (ShopManager.Instance != null && ShopManager.Instance.IsShopOpen)
         {
