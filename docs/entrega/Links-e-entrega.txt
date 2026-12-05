@@ -1,4 +1,20 @@
-﻿GitHub: https://github.com/Rafaithon23/FerreiroClicker
-Itch.io (página pública, acesso sem login confirmado): https://rafaithon.itch.io/ferreiro-clicker
+﻿FERREIRO CLICKER - ENTREGA DO PROJETO
 
-Atualização e prazo: 04/12/2026. Página pública e upload Windows concluídos; acesso sem login confirmado. Falta validar a transferência completa do ZIP, gravar o vídeo e realizar a submissão ao professor.
+Integrantes:
+Rafael Bernardes Mota
+Luiz Felipe de Faria
+Yuri Ogrizio Medeiros
+
+DOCUMENTAÇÃO
+Documentacao_FerreiroClicker.pdf (anexo)
+
+REPOSITÓRIO GITHUB
+https://github.com/Rafaithon23/FerreiroClicker
+
+JOGO - PÁGINA PÚBLICA NO ITCH.IO
+https://rafaithon.itch.io/ferreiro-clicker
+Versão Windows. Use o botão Download, extraia todo o ZIP e abra FerreiroClicker.exe.
+
+APRESENTAÇÃO
+O vídeo já foi gravado pelo grupo. Anexar o arquivo do vídeo ou informar seu link pelo canal indicado pelo professor.
+Este ZIP contém o PDF e os links; o vídeo deve ser anexado separadamente.

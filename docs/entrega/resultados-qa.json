@@ -28,8 +28,7 @@
     "Virtual Input System controllers; physical controllers not tested",
     "No extended soak or hardware matrix",
     "Victory scenarios use accelerated simulation",
-    "Full download from public Itch page not yet verified",
-    "Video must be recorded by the students"
+    "Full download from public Itch page not yet verified"
   ],
   "reported_bug_resolutions": [
     "1280x720",
@@ -47,5 +46,9 @@
     "status_updated": "2026-12-04",
     "anonymous_page_access_verified": true,
     "download_link_visible_without_login": true
+  },
+  "presentation": {
+    "recorded_reported_by_user": true,
+    "reported_date": "2026-12-04"
   }
 }
