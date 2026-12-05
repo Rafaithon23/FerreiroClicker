@@ -28,12 +28,24 @@
     "Virtual Input System controllers; physical controllers not tested",
     "No extended soak or hardware matrix",
     "Victory scenarios use accelerated simulation",
-    "Itch publication not yet publicly verified",
+    "Full download from public Itch page not yet verified",
     "Video must be recorded by the students"
   ],
   "reported_bug_resolutions": [
     "1280x720",
     "1024x768"
   ],
-  "gold_trigger": "Cumulative earned gold; spending does not reset progress; existing saves rechecked"
+  "gold_trigger": "Cumulative earned gold; spending does not reset progress; existing saves rechecked",
+  "documentation_updated": "2026-12-04",
+  "deployment": {
+    "url": "https://rafaithon.itch.io/ferreiro-clicker",
+    "windows_upload_completed": true,
+    "windows_platform_selected": true,
+    "last_observed_visibility": "public",
+    "public_page_verified": true,
+    "anonymous_download_verified": false,
+    "status_updated": "2026-12-04",
+    "anonymous_page_access_verified": true,
+    "download_link_visible_without_login": true
+  }
 }

@@ -26,7 +26,7 @@ A imagem anterior da loja foi produzida por uma captura que alterava o modo do C
 
 LIMITES E PENDÊNCIAS
 Não há garantia de ausência total de bugs. Controles foram simulados no Input System; falta teste humano com controles físicos e avaliação de diversão/dificuldade. Não foi feita matriz de GPUs/sistemas nem teste prolongado de horas. As capturas de gameplay incluem cenários preparados para inspeção visual.
-A página Itch.io está em rascunho, aguardando conclusão do envio e verificação pública. Não considerar a hospedagem entregue até haver download público confirmado. O navegador solicitou confirmação manual ao substituir screenshots.
+ATUALIZAÇÃO DA ENTREGA - 04/12/2026: página publicada em https://rafaithon.itch.io/ferreiro-clicker . O acesso sem login foi confirmado, inclusive após recarregar a página. O ZIP Windows está listado para download, com a plataforma Windows selecionada. A transferência completa do arquivo pelo site ainda não foi confirmada: a tentativa automatizada de acompanhar o download terminou sem fornecer um arquivo local verificável. Capa, novas screenshots e instruções foram salvas; a retirada da imagem antiga não foi confirmada. Falta gravar o vídeo e realizar a submissão final. Os testes de gameplay acima continuam datados de 03/12/2026.
 A apresentação de cinco minutos precisa ser gravada e ensaiada pelos integrantes; o roteiro entregue não substitui o vídeo.
 
 REGRESSÃO APÓS RELATO DE CURSOR, TÍTULOS E DEFESA

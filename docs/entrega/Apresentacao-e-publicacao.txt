@@ -1,51 +1,94 @@
-FERREIRO CLICKER — APRESENTAÇÃO DE 5 MINUTOS
+﻿FERREIRO CLICKER - ROTEIRO PARA UM APRESENTADOR
+Duração-alvo: 5 minutos | Material preparado em 04/12/2026
+Integrantes: Rafael Bernardes Mota; Luiz Felipe de Faria; Yuri Ogrizio Medeiros.
 
-0:00–0:35 | Rafael — pitch
-"E se a oficina que você melhora também precisasse ser defendida? Ferreiro Clicker combina a satisfação de evoluir uma produção com encontros de defesa que podem ser jogados em dupla, no mesmo computador. Cada melhoria ajuda a preparar a oficina para o próximo desafio."
+ANTES DE GRAVAR
+1. Apresentação para uma pessoa, com duração-alvo de cinco minutos. As falas abaixo são prontas para ensaiar; as ações indicam o que mostrar na tela.
+2. Extraia o ZIP do jogo inteiro e abra FerreiroClicker.exe. Não abra somente o executável de dentro do arquivo compactado. Unity não é necessário para jogar.
+3. Teste o jogo no computador que vai gravar. Configure volume e tamanho da janela antes. Leia o PDF e pratique pegar/devolver o martelo, abrir a loja, atacar e usar dash.
+4. Prepare legitimamente um save de 20 a 30 de ouro acumulado abaixo do próximo marco, sem produção automática. Feche o jogo para salvar. Durante o ensaio, confira o indicador; se já estiver acima de um marco, a defesa poderá abrir ao entrar.
+5. Deixe GitHub e PDF abertos antes da gravação. Se mostrar código, use uma aba já carregada; não importar o projeto Unity durante os cinco minutos.
+6. Para demonstrar a dupla, combine com outra pessoa o uso de F2 e das setas. Se estiver sozinho, demonstre o modo solo e explique a entrada do P2. Não alegue ter usado um controle físico se estiver usando teclado.
+7. Ensaie com cronômetro. Há aproximadamente um minuto reservado a cliques, movimentação e trocas de tela; ajuste pausas ao seu ritmo. O roteiro não garante duração exata sem ensaio.
+8. Não é necessário completar a campanha ou as cinco ondas no vídeo. Caso use um trecho previamente gravado, identifique-o como gravação da mesma versão. Não use atalhos de QA como se fossem gameplay normal.
 
-0:35–1:15 | Luiz — escolhas de design
-Mostre o clicker: pegar martelo, golpear e gastar resistência. Explique o equilíbrio entre ação manual e produção automática. Mostre a loja. Fale da ambientação medieval e das quatro cores por onda na arena, usadas para diferenciar as etapas.
+0:00 - 0:35 | ABERTURA E PROPOSTA
+NA TELA: Mostrar o menu. Apresentar a ideia antes de começar a jogar.
 
-1:15–2:00 | Yuri — arquitetura
-Mostre MainMenu, SampleScene e ForgeDefense no projeto. Explique que GameManager cuida da economia, LocalHordeFlow transporta o resultado e ForgeSimulation calcula o combate separadamente da apresentação. O modo atual é local: não apresentem salas online como funcionalidade pronta.
+FALA: "Olá! Vou apresentar o Ferreiro Clicker, um jogo de oficina medieval que mistura evolução incremental e defesa de uma forja. O projeto é de Rafael Bernardes Mota, Luiz Felipe de Faria e Yuri Ogrizio Medeiros. A proposta é simples: transformar marteladas em ouro, melhorar a produção e usar essa evolução para enfrentar inimigos. O diferencial é alternar o ritmo tranquilo da oficina com combates que podem ser jogados sozinho ou em dupla."
 
-2:00–4:20 | Gameplay da versão final
-Execute a build, pegue o martelo, mostre ouro e resistência, compre uma melhoria e avance até a defesa. Prepare antes um progresso legítimo próximo de um marco para não gastar a gravação clicando. Mostre P1 e P2, entrada com Start/F2, movimento independente, martelada e dash. Se houver tempo, demonstre vitória e escolha de bônus; não prometa mostrar uma partida inteira dentro desse intervalo.
+0:35 - 1:20 | CLICKER E PROGRESSÃO
+NA TELA: Clicar em Jogar, pegar o martelo, golpear algumas vezes e mostrar ouro e resistência. Devolver o martelo e abrir a loja. Comprar uma melhoria manual; evitar produção automática antes da hora da defesa.
 
-4:20–5:00 | Fechamento
-Mostre o link público e o GitHub. Explique que foram executados testes de economia, salvamento, combate e fluxo local, e cite os limites da validação. Finalize convidando a testar o jogo. Cronometrem e ensaiem: o arquivo precisa ter cinco minutos; este roteiro não é uma gravação.
+FALA: "Na oficina, eu pego o martelo no suporte e clico na bigorna. Cada golpe válido aumenta o ouro e consome resistência, que se recupera com o tempo. Ao devolver o martelo, posso abrir a loja. Aqui, as melhorias aumentam o ganho por golpe, a produção automática e a eficiência da resistência. Isso cria uma escolha entre melhorar a ação manual ou investir na produção. O progresso fica salvo localmente, permitindo continuar a partida depois."
 
-Q&A — RESPOSTAS PARA ESTUDAR
-- Por que separar simulação e visual? Para testar as regras de combate sem depender de câmera, sprites ou interface.
-- Como evitam recompensa duplicada? O resultado do encontro é guardado e consumido uma única vez; há testes específicos.
-- Como o parceiro entra? Start em controle disponível ou F2 no teclado durante a defesa local.
-- Onde fica o save? Preferências locais do Unity; testes usam perfis próprios para não alterar o progresso normal.
-- O que acontece ao sair da defesa? O fluxo trata como derrota e aplica o resultado ao retornar ao clicker.
-- Por que há código de rede? É legado de uma etapa anterior; o modo entregue usa coop local.
-- Dá para garantir zero bugs? Não. Os testes cobrem caminhos e condições definidos, com evidências e limitações registradas.
+1:20 - 1:55 | ESCOLHAS DE DESIGN
+NA TELA: Fechar a loja. Apontar o indicador da próxima defesa. Manter a tela da oficina enquanto explica, sem clicar o suficiente para iniciar a defesa ainda.
 
-TEXTO PARA A PÁGINA ITCH.IO
-Título: Ferreiro Clicker
-Resumo: Evolua sua oficina medieval e proteja a forja em batalhas solo ou cooperativas locais.
-Descrição: Pegue o martelo, transforme golpes em ouro e invista em melhorias. Ao alcançar marcos de progresso, defenda a forja em cinco ondas de inimigos. Jogue sozinho ou chame um amigo para entrar na mesma máquina. As ondas usam paletas de quatro cores e personagens com ataques de martelo e dash.
-Plataforma do pacote: Windows. Não anunciar versão Web, Linux ou macOS sem compilação e teste próprios.
-Instalação: baixe e extraia todo o ZIP; execute FerreiroClicker.exe sem separar os arquivos acompanhantes.
-Controles: mouse no clicker. Defesa P1: WASD, Espaço/clique, Shift, E. P2: F2 para entrar, setas, Enter, Shift direito e Ctrl direito. Controle: Start para entrar; analógico esquerdo para mover; botões inferior/direito/esquerdo para atacar/dash/reanimar.
-Autores: Rafael Bernardes Mota, Luiz Felipe de Faria e Yuri Ogrizio Medeiros.
+FALA: "A ambientação medieval conecta a oficina, os equipamentos e os inimigos. Na defesa, usamos poucas cores e paletas diferentes entre as ondas para distinguir as etapas. O mundo da arena trabalha com quatro cores; a interface tem sua própria apresentação. Também incluímos tutoriais que podem ser revistos. O painel abaixo do ouro mostra quanto falta para a próxima defesa. Esse progresso considera todo o ouro ganho: gastar na loja não faz o jogador voltar para trás."
 
-PUBLICAÇÃO E ENTREGA
-1. Entrar na conta Itch.io e criar um projeto para download, plataforma Windows.
-2. Usar o título e texto acima, enviar o ZIP completo e imagens atuais da gameplay.
-3. Marcar acesso público, salvar e abrir o endereço em uma sessão sem login para conferir o download.
-4. Inserir o link público na entrega e na documentação; conferir também acesso público ao GitHub.
-5. Gravar a apresentação de cinco minutos. Não apresentar este roteiro como vídeo pronto.
-6. Até 04/12/2026, enviar Documentacao_FerreiroClicker.pdf, link GitHub e link público de hospedagem; incluir o vídeo conforme o canal combinado com o professor.
+1:55 - 2:35 | ARQUITETURA E TECNOLOGIAS
+NA TELA: Mostrar rapidamente o GitHub ou as três cenas no Unity, se já estiver aberto. Não esperar uma importação do projeto durante o vídeo. Voltar ao jogo.
 
-PENDÊNCIAS REAIS
-- Página Itch.io criada em rascunho; publicação e download público ainda precisam ser concluídos e verificados.
-- Vídeo ainda precisa ser gravado pelos integrantes.
-- Conferir a versão final no GitHub e usar as screenshots desta revisão.
-- Conferir créditos/licenças de sprites e áudio antes de publicar; este material não faz uma auditoria jurídica dos assets.
+FALA: "O jogo foi desenvolvido em Unity, com C#. A estrutura tem três cenas principais: menu, oficina e defesa. O GameManager cuida do ouro e das melhorias. O HordeManager verifica os marcos de progresso, e o LocalHordeFlow leva o resultado da defesa de volta para a oficina. As regras do combate ficam na ForgeSimulation, separadas dos sprites e da interface. Essa organização facilita testar as regras sem depender de todos os elementos visuais. A versão apresentada usa cooperativo local, no mesmo computador."
 
-AJUSTES DA VERSÃO FINAL
-Mostrem brevemente Opções (volume/tela cheia), F1 no clicker e o tutorial da primeira defesa. ESC/Select pausa e abre ajuda; a ajuda permite rever o tutorial. Ao concluir a campanha, Novo Jogo reinicia a progressão e preserva o volume.
+2:35 - 4:15 | DEMONSTRAÇÃO DA DEFESA
+NA TELA: Alcançar o marco indicado. Mostrar brevemente o tutorial e concluir em Jogar. Demonstrar movimento, ataque e dash. Para mostrar P2 sem controle físico, usar F2 e as setas; idealmente outra pessoa opera essas teclas. Perto de 4:15, abrir a ajuda com ESC para pausar.
+
+FALA: "Agora vou alcançar o marco e entrar na Defesa da Forja. A primeira defesa começa com cem de ouro acumulado. O objetivo é proteger a forja durante cinco ondas de inimigos, com um chefe na última. A barra no topo mostra a vida da forja. Aqui posso me movimentar, atacar com o martelo e usar o dash para reposicionar o personagem. A partida começa solo, mas o segundo jogador entra com F2 no teclado ou Start no controle. Cada um controla seu próprio personagem. Se um parceiro cair, o outro pode se aproximar e reanimá-lo. Vencer permite escolher uma melhoria permanente ao voltar ao clicker. Se a forja for destruída, todos caírem ou a defesa for abandonada, ocorre derrota e há uma penalidade."
+
+4:15 - 5:00 | TESTES E FECHAMENTO
+NA TELA: Com a defesa pausada, mostrar o GitHub, a página pública do Itch.io e o PDF. Usar os segundos finais para encerrar; não tentar completar cinco ondas neste trecho.
+
+FALA: "A revisão incluiu testes da economia, das compras, do salvamento, das transições entre cenas e do cooperativo. Também verificamos os tutoriais, o cursor sobre a interface e o início da defesa por ouro acumulado. Os testes combinam verificações automatizadas e inspeção visual, mas não significam que nenhum bug possa existir. O repositório reúne código, instruções e screenshots; a página pública do Itch.io apresenta o jogo, e o PDF explica o design e a arquitetura. O Ferreiro Clicker reúne produção, evolução e cooperação em um ciclo de preparação e defesa. Obrigado!"
+
+PERGUNTAS TÉCNICAS PARA ESTUDAR
+
+Quando os inimigos aparecem?
+A primeira defesa começa com 100 de ouro acumulado. Os próximos marcos são 250, 500, 1.000, 5.000, 10.000, 20.000 e 40.000. Comprar melhorias não reduz esse total. O painel mostra o próximo marco.
+
+O multiplayer é online?
+A versão atual é coop local para até duas pessoas no mesmo computador. Começa solo; o P2 entra com F2 ou Start no controle. Há código legado de rede, mas ele não faz parte do fluxo apresentado.
+
+Por que separar simulação e apresentação?
+A ForgeSimulation calcula movimento e combate; a apresentação mostra sprites, efeitos e interface. Essa separação permite testar regras sem depender de toda a renderização.
+
+Como evitam duplicar a recompensa?
+O resultado do encontro é registrado entre as cenas e consumido uma única vez. Na vitória, o jogador escolhe um bônus permanente de produção. Há testes específicos de retorno e recompensa.
+
+Como funciona a derrota e a reanimação?
+A defesa termina se a forja for destruída ou todos os personagens caírem. Um parceiro próximo pode segurar E no P1, Ctrl direito no P2 ou o botão esquerdo do controle para reanimar. Abandonar também conta como derrota.
+
+Como são salvos os dados?
+O progresso é salvo localmente usando preferências do Unity, acessadas por ProgressPrefs. Os testes usam perfis separados para não substituir o progresso normal.
+
+Como termina a campanha?
+É preciso obter o Martelo Lendário e vencer o encontro dos Cavaleiros Negros. A vitória oferece retorno ao menu ou novo jogo, que reinicia a progressão e preserva o volume.
+
+O que foi testado? Há limitações?
+Foram testados economia, melhorias, combate, transições, entrada de P2, reconexão, tutoriais e interface. Entradas de controle foram simuladas no Input System; controles físicos e uma matriz extensa de hardware não foram validados.
+
+Houve uso de inteligência artificial?
+Sim. Houve apoio de IA em código, textos e sprites. Isso deve ser informado com transparência. A defesa técnica precisa explicar o funcionamento real do projeto e as limitações dos testes.
+
+Onde o jogo está publicado?
+O código está no GitHub e a página do jogo foi publicada no Itch.io. O acesso sem login foi confirmado e o ZIP Windows aparece listado para download. A transferência completa pelo site ainda não foi confirmada pela ferramenta de validação.
+
+CONTROLES RÁPIDOS
+Ação | P1 no teclado/mouse | P2 no teclado
+Entrar na defesa | Automático pelo marco | F2
+Mover | WASD | Setas
+Atacar | Espaço / clique esquerdo | Enter
+Dash | Shift esquerdo / clique direito | Shift direito
+Reanimar | E | Ctrl direito
+Ajuda e pausa | ESC; Select no controle | ESC; Select no controle
+Controle: Start entra; analógico/direcional move; botão inferior ataca; botão direito faz dash; botão esquerdo reanima.
+Clicker: mouse; devolver o martelo para abrir a loja. F1 repete o tutorial inicial. A ajuda da defesa permite rever o tutorial.
+
+ENTREGA E SITUAÇÃO ATUAL
+PDF e GitHub atualizados. Itch.io publicado em 04/12/2026, com acesso sem login confirmado e ZIP Windows listado. Transferência completa pelo site ainda não validada. Vídeo: falta gravar. Submissão ao professor: pendente.
+GitHub: https://github.com/Rafaithon23/FerreiroClicker
+Página pública do Itch.io: https://rafaithon.itch.io/ferreiro-clicker
+Antes de enviar: conferir a transferência completa do ZIP pelo botão Download, gravar o vídeo e realizar a submissão. O link da página pública já está no PDF e neste pacote.
+Prazo informado: sexta-feira, 04/12/2026. Um integrante envia o PDF, link do GitHub e link público da hospedagem; entregar também o vídeo pelo canal indicado pelo professor.
+Versão do código neste pacote: 039bfa5362535ac97d554c34f43a06a05ba67429

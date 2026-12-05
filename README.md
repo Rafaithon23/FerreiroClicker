@@ -63,12 +63,14 @@ Não versione `Library`, `Temp`, `Logs` ou `Builds`. Não substitua os arquivos 
 
 Rafael Bernardes Mota, Luiz Felipe de Faria e Yuri Ogrizio Medeiros.
 
-Projeto acadêmico. A página pública de download será informada após a publicação. Consulte os créditos e licenças dos recursos antes de redistribuí-los separadamente.
+Projeto acadêmico. **[Página pública do jogo no Itch.io](https://rafaithon.itch.io/ferreiro-clicker)**, publicada em 04/12/2026. O acesso sem login foi confirmado e o ZIP Windows está listado para download. A transferência completa do arquivo pelo site ainda não foi confirmada pela ferramenta de validação. Consulte os créditos e licenças dos recursos antes de redistribuí-los separadamente.
 
 ## Documentação da entrega
 
 - [PDF do jogo](docs/entrega/Documentacao_FerreiroClicker.pdf)
-- [Roteiro de apresentação](docs/entrega/Apresentacao-e-publicacao.txt)
+- [Roteiro de cinco minutos para um apresentador - PDF](docs/entrega/Roteiro_Apresentador_FerreiroClicker.pdf)
+- [Falas e instruções editáveis - TXT](docs/entrega/Apresentacao-e-publicacao.txt)
+- [Links e situação da entrega](docs/entrega/Links-e-entrega.txt)
 - [Resultados de QA e limites](docs/entrega/QA-e-pendencias.txt)
 
 A pasta `docs/historico` registra etapas anteriores e decisões antigas, incluindo o modo online substituído pelo coop local. Para jogar a versão atual, use as instruções deste README.
